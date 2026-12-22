@@ -1,0 +1,1630 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PANCAKE · Karyotype Evolution</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f7f7f7;
+    --surface-hover: #efefef;
+    --border: #d9d9d9;
+    --border-strong: #b0b0b0;
+    --ink: #1a1a1a;
+    --ink-2: #4a4a4a;
+    --ink-3: #6e6e6e;
+    --accent: #1d4f7a;
+    --accent-soft: #eef4f9;
+    --ok: #1f7a3f;
+    --warn: #b4690e;
+    --fail: #b82e24;
+    --unknown: #d9d9d9;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-width: 1120px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  .mono { font-family: var(--mono); }
+  .nowrap { white-space: nowrap; }
+  .muted { color: var(--ink-3); }
+  .num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .sw { display: inline-block; width: 10px; height: 10px; flex: 0 0 10px; vertical-align: middle; }
+  .status-icon { flex: 0 0 14px; width: 14px; height: 14px; display: inline-block; vertical-align: middle; }
+
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 20px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border-strong);
+  }
+  .brand { font-weight: 700; font-size: 14px; white-space: nowrap; }
+  .brand span { color: var(--ink-2); font-weight: 400; margin-left: 8px; }
+  .topbar-meta {
+    margin-left: auto;
+    color: var(--ink-2);
+    font-size: 11.5px;
+    font-family: var(--mono);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .shell {
+    display: grid;
+    grid-template-columns: 232px minmax(0, 1fr);
+    min-height: calc(100vh - 40px);
+  }
+
+  aside.sidebar {
+    position: sticky;
+    top: 40px;
+    height: calc(100vh - 40px);
+    overflow-y: auto;
+    background: var(--surface);
+    border-right: 1px solid var(--border-strong);
+    padding-bottom: 20px;
+  }
+  .sidebar-title {
+    padding: 10px 14px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-2);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.nav { display: flex; flex-direction: column; }
+  nav.nav a, .branch-nav button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    padding: 7px 12px 7px 11px;
+    border: 0;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid var(--border);
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12.5px;
+    text-align: left;
+    cursor: pointer;
+  }
+  nav.nav a:hover, .branch-nav button:hover { background: var(--surface-hover); text-decoration: none; }
+  nav.nav a.active, .branch-nav button.active {
+    background: var(--accent-soft);
+    border-left-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .branch-nav button { flex-direction: column; align-items: flex-start; gap: 2px; font-size: 11.5px; }
+  .branch-nav .bsub { font-family: var(--mono); font-size: 10.5px; color: var(--ink-3); font-weight: 400; }
+
+  main.content {
+    padding: 18px 28px 56px;
+    min-width: 0;
+    max-width: 1420px;
+  }
+  section.module {
+    scroll-margin-top: 52px;
+    padding: 20px 0 22px;
+    border-top: 1px solid var(--border-strong);
+  }
+  section.module:first-child { padding-top: 0; border-top: 0; }
+
+  .mod-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 6px;
+    margin: 0 0 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .mod-head h2 { margin: 0; font-size: 16px; font-weight: 700; }
+  .mod-stat {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  h3.subhead { margin: 14px 0 6px; font-size: 13px; font-weight: 700; }
+
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    margin: 0 0 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 12px;
+  }
+  .toolbar label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; }
+  .toolbar .sep { width: 1px; height: 14px; background: var(--border-strong); }
+  .toolbar .right { margin-left: auto; display: inline-flex; align-items: center; gap: 8px; }
+  .zoom-group { display: inline-flex; align-items: center; gap: 4px; }
+  .zoom-group .btn { min-width: 28px; padding: 3px 7px; }
+  .zoom-pct {
+    min-width: 40px;
+    text-align: center;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+  button.btn:disabled { opacity: 0.4; cursor: default; }
+
+  select, button.btn {
+    font: inherit;
+    font-size: 12px;
+    padding: 3px 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  button.btn:hover { background: var(--surface-hover); }
+  button.btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  input[type="checkbox"] { accent-color: var(--accent); margin: 0; }
+
+  .canvas-box {
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    padding: 10px;
+    overflow-x: auto;
+  }
+  .canvas-box svg:not(.sw) { display: block; width: 100%; height: auto; }
+  .canvas-box [data-branch] { cursor: pointer; }
+  .canvas-box [data-tip] { cursor: pointer; }
+  #tree-svg-host { cursor: grab; user-select: none; touch-action: none; }
+  #tree-svg-host.dragging, #tree-svg-host.dragging * { cursor: grabbing !important; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 14px;
+    margin: 8px 0 0;
+    font-size: 11.5px;
+    color: var(--ink-2);
+  }
+  .legend .item { display: inline-flex; align-items: center; gap: 5px; font-family: var(--mono); font-size: 11px; }
+
+  .kv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+    margin-bottom: 12px;
+  }
+  table.kv {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 12px;
+  }
+  table.kv th, table.kv td { padding: 5px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+  table.kv thead th {
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  table.kv thead th.num { text-align: right; }
+  table.kv tbody tr:last-child td { border-bottom: 0; }
+  table.kv tbody tr:nth-child(even) { background: var(--surface); }
+  table.kv td.k { color: var(--ink-2); width: 46%; white-space: nowrap; }
+  table.kv td.v { font-family: var(--mono); font-variant-numeric: tabular-nums; text-align: right; }
+
+  .table-wrap {
+    border: 1px solid var(--border-strong);
+    overflow: auto;
+    max-height: 44vh;
+    background: var(--bg);
+  }
+  table.data { border-collapse: separate; border-spacing: 0; width: 100%; font-size: 12px; }
+  table.data th, table.data td {
+    padding: 4px 8px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  table.data th.num, table.data td.num { text-align: right; }
+  table.data thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  table.data tbody tr:hover { background: var(--surface-hover); }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  td.empty-cell { text-align: center; color: var(--ink-3); padding: 14px; }
+
+  .st { font-family: var(--mono); font-weight: 600; font-size: 11.5px; }
+  .st-ok { color: var(--ok); }
+  .st-warn { color: var(--warn); }
+  .st-fail { color: var(--fail); }
+  .st-unknown { color: var(--ink-3); }
+
+  .ev-badges { display: inline-flex; flex-wrap: wrap; gap: 3px; align-items: center; }
+  .ev-tag {
+    display: inline-block;
+    padding: 0 4px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    font-family: var(--mono);
+    font-size: 10px;
+    line-height: 1.5;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .ev-tag.ok { border-color: #9ec9ae; background: #eef7f1; color: var(--ok); }
+  .ev-tag.warn { border-color: #e0be8f; background: #fdf6ec; color: var(--warn); }
+  .ev-tag.accent { border-color: #adc5db; background: var(--accent-soft); color: var(--accent); }
+
+  .filmstrip-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(340px, 1fr);
+    gap: 14px;
+    align-items: start;
+  }
+  #node-table th, #node-table td, #branch-event-table th, #branch-event-table td {
+    padding: 4px 6px;
+    font-size: 11.5px;
+  }
+
+  .tooltip {
+    position: fixed;
+    z-index: 90;
+    pointer-events: none;
+    max-width: 340px;
+    background: var(--ink);
+    color: #ffffff;
+    border: 1px solid #000000;
+    padding: 6px 8px;
+    font-size: 11.5px;
+    line-height: 1.4;
+    opacity: 0;
+  }
+  .tooltip.show { opacity: 1; }
+  .tooltip b { color: #ffffff; }
+  .tooltip .k { color: #cccccc; font-family: var(--mono); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">PANCAKE <span>Karyotype Evolution</span></div>
+  <div class="topbar-meta" id="top-meta"></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="Karyotype Views">
+    <div class="sidebar-title">Summary</div>
+    <nav class="nav" id="sidebar-nav"></nav>
+    <div class="sidebar-title" style="margin-top:8px">Branches</div>
+    <div class="branch-nav" id="branch-nav"></div>
+  </aside>
+
+  <main class="content">
+    <section class="module" id="tree-view">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="tree-view"></span>
+        <h2>Unrooted Karyotype Tree</h2>
+        <span class="mod-stat" id="stat-tree"></span>
+      </div>
+      <div class="toolbar">
+        <label>Center
+          <select id="ctrl-center"></select>
+        </label>
+        <label>Color frame
+          <select id="ctrl-frame"></select>
+        </label>
+        <span class="sep"></span>
+        <label><input type="checkbox" id="ctrl-inter" checked> Intermediates</label>
+        <label><input type="checkbox" id="ctrl-hi" checked> Highlight changed</label>
+        <label><input type="checkbox" id="ctrl-ev" checked> Sequence markers</label>
+        <span class="right">
+          <span class="zoom-group" role="group" aria-label="Tree zoom and pan">
+            <button type="button" class="btn" id="btn-zoom-out" title="Zoom out" aria-label="Zoom out">−</button>
+            <span class="zoom-pct" id="tree-zoom-pct" aria-live="polite">100%</span>
+            <button type="button" class="btn" id="btn-zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+            <button type="button" class="btn" id="btn-tree-home" title="Restore the original view">Home</button>
+          </span>
+          <button type="button" class="btn" id="btn-export-svg">Export SVG</button>
+        </span>
+      </div>
+      <div class="canvas-box">
+        <div id="tree-svg-host"></div>
+        <div class="legend" id="tree-legend"></div>
+      </div>
+    </section>
+
+    <section class="module" id="intermediates">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="intermediates"></span>
+        <h2>Branch Intermediates</h2>
+        <span class="mod-stat" id="stat-inter"></span>
+      </div>
+      <div class="toolbar" id="branch-tabs"></div>
+      <div class="filmstrip-grid">
+        <div class="canvas-box">
+          <div id="filmstrip-svg-host"></div>
+        </div>
+        <div>
+          <div class="table-wrap" style="max-height:420px">
+            <table class="data" id="branch-event-table">
+              <thead>
+                <tr><th>Event</th><th>MSUs</th><th>Evidence</th><th>Detail</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="module" id="nodes">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="nodes"></span>
+        <h2>Nodes</h2>
+        <span class="mod-stat" id="stat-nodes"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="node-table">
+          <thead>
+            <tr>
+              <th>Node</th>
+              <th>Kind</th>
+              <th>Phase</th>
+              <th class="num">Chrs</th>
+              <th class="num">MSUs</th>
+              <th class="num">Adj</th>
+              <th class="num">Ploidy</th>
+              <th>Cen / Frag / Telo</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="events">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="events"></span>
+        <h2>Branch Events &amp; Evidence</h2>
+        <span class="mod-stat" id="stat-events"></span>
+      </div>
+      <div class="kv-grid">
+        <table class="kv" id="kv-run">
+          <thead><tr><th>Reconstruction Summary</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <table class="kv" id="kv-pending">
+          <thead><tr><th>Evidence Channels</th><th class="num">Status</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="toolbar">
+        <label>Branch
+          <select id="event-branch-filter"></select>
+        </label>
+        <label>Kind
+          <select id="event-kind-filter">
+            <option value="all">All</option>
+            <option value="wgd">WGD</option>
+            <option value="fission">Fission</option>
+            <option value="fusion">Fusion</option>
+            <option value="family_loss">Family loss</option>
+            <option value="ambiguous">Ambiguous tie</option>
+          </select>
+        </label>
+        <label>Evidence
+          <select id="event-ev-filter">
+            <option value="all">All</option>
+            <option value="corroborated">ITS or CEN corroborated</option>
+            <option value="its">ITS scar present</option>
+            <option value="cen">Centromere proximity</option>
+            <option value="tel">Telomere ends consumed</option>
+          </select>
+        </label>
+        <span class="right mono muted" id="event-filter-count"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="all-events-table">
+          <thead>
+            <tr><th>Branch</th><th>Kind</th><th>MSUs / Character</th><th>Evidence</th><th>Detail</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="msu-map">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="msu-map"></span>
+        <h2>Macro-Syntenic Units (MSU)</h2>
+        <span class="mod-stat" id="stat-msu"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="msu-table">
+          <thead><tr id="msu-head"></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="tooltip" id="tooltip" role="tooltip"></div>
+<script>window.KARYO = __KARYO_DATA__;</script>
+<script>
+(() => {
+  "use strict";
+  const D = window.KARYO || {};
+  const NODES = D.nodes || {};
+  const BRANCHES = D.branches || [];
+  const MSUS = D.msus || [];
+  const META = D.meta || {};
+
+  const NF = new Intl.NumberFormat("en-US");
+  const fmt = n => (n == null ? "–" : NF.format(n));
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[c]));
+
+  const ACCENT = "#1d4f7a";
+  const TREE_LINE = "#555555";
+  const BAR_EDGE = "#333333";
+  const UNKNOWN_COLOR = "#d9d9d9";
+
+  function swatchSvg(fill, stroke) {
+    const st = stroke ? ` stroke="${stroke}" stroke-width="1.4"` : "";
+    return `<svg class="sw" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect x="0.75" y="0.75" width="8.5" height="8.5" fill="${fill}"${st}/></svg>`;
+  }
+  function cenMarkerSvg() {
+    return `<svg class="sw" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="3.2" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.4"/></svg>`;
+  }
+  function teloCapSvg() {
+    return `<svg class="sw" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect x="3" y="2.5" width="4" height="6.5" fill="${UNKNOWN_COLOR}" stroke="${BAR_EDGE}" stroke-width="0.7"/><line x1="1.5" y1="2.2" x2="8.5" y2="2.2" stroke="#1a1a1a" stroke-width="1.6"/></svg>`;
+  }
+  function acentricSvg() {
+    return `<svg class="sw" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect x="1.2" y="1.2" width="7.6" height="7.6" fill="${UNKNOWN_COLOR}" stroke="${BAR_EDGE}" stroke-width="1.1" stroke-dasharray="2.2 1.4"/></svg>`;
+  }
+  function isEvLoaded(val) {
+    return val === "loaded" || val === "provided";
+  }
+  function hasSeqEvidence() {
+    return isEvLoaded(META.sequence_evidence_input);
+  }
+  function nodeLabel(nd) {
+    if (nd.kind === "intermediate") {
+      return `${nd.step_label || nd.phase} (n=${nd.n_chromosomes})`;
+    }
+    if (
+      (nd.kind === "root" || nd.kind === "internal") &&
+      nd.n_monocentric != null &&
+      nd.n_acentric_fragments != null &&
+      nd.n_acentric_fragments > 0
+    ) {
+      return `${nd.label} (n=${nd.n_monocentric}+${nd.n_acentric_fragments}f)`;
+    }
+    return `${nd.label} (n=${nd.n_chromosomes})`;
+  }
+  function evidenceBadgeHtml(ev) {
+    const info = ev && ev.evidence;
+    if (!info) return `<span class="muted mono">unknown</span>`;
+    const tags = [];
+    if (info.its_scar === "present") {
+      const units = info.its_max_units ? `${fmt(info.its_max_units)}u` : "";
+      const hits = info.its_hits > 1 ? ` ×${fmt(info.its_hits)}` : "";
+      const prefix = info.its_head_to_head ? "H2H-ITS" : "ITS";
+      tags.push(`<span class="ev-tag ok">${prefix}${units ? " " + units : ""}${hits}</span>`);
+    }
+    if (info.donor_centromere === "present") {
+      tags.push(`<span class="ev-tag ok">DONOR-CEN</span>`);
+    } else if (info.centromere_proximity === "present") {
+      const hits = info.cen_hits > 1 ? ` ×${fmt(info.cen_hits)}` : "";
+      tags.push(`<span class="ev-tag accent">CEN${hits}</span>`);
+    }
+    if (info.telomere_ends_consumed === "present") {
+      tags.push(`<span class="ev-tag warn">TEL</span>`);
+    }
+    if (info.telomere_healing === "present") {
+      tags.push(`<span class="ev-tag ok">TEL-HEAL</span>`);
+    }
+    const hint = info.mechanism_hint;
+    const okHints = new Set([
+      "centromeric_fusion_supported",
+      "eej_supported",
+      "eej_head_to_head_its_supported",
+      "ncf_cen_and_its_supported",
+      "ncf_its_supported",
+      "ncf_donor_centromere_supported",
+      "centric_fission_supported",
+      "fission_telomere_healed",
+      "its_breakpoint_corroborated",
+    ]);
+    const accentHints = new Set([
+      "ncf_or_centric_candidate",
+      "centric_fission_candidate",
+      "ncf_flanking_supported",
+      "ncf_graph_topology",
+      "whole_arm_centric_rct_candidate",
+      "pericentromeric_inversion_candidate",
+    ]);
+    if (hint && hint !== "unknown") {
+      const cls = okHints.has(hint)
+        ? "ok"
+        : (accentHints.has(hint)
+          ? "accent"
+          : (hint === "eej_telomere_ends_candidate" ? "warn" : ""));
+      tags.push(`<span class="ev-tag${cls ? " " + cls : ""}">${esc(hint)}</span>`);
+    }
+    if (!tags.length) return `<span class="muted mono">unknown</span>`;
+    const genomes = info.genomes || [];
+    const tipAttr = genomes.length
+      ? ` data-tip="${esc(`<b>Sequence evidence</b><br><span class="k">genomes</span> ${esc(genomes.join(", "))}`)}"`
+      : "";
+    return `<span class="ev-badges"${tipAttr}>${tags.join("")}</span>`;
+  }
+  function matchesEvFilter(ev) {
+    const f = state.eventEvFilter;
+    if (f === "all") return true;
+    const info = ev && ev.evidence;
+    if (!info) return false;
+    if (f === "corroborated") {
+      return (
+        info.its_scar === "present" ||
+        info.centromere_proximity === "present" ||
+        info.donor_centromere === "present" ||
+        info.telomere_healing === "present"
+      );
+    }
+    if (f === "its") return info.its_scar === "present";
+    if (f === "cen") return info.centromere_proximity === "present" || info.donor_centromere === "present";
+    if (f === "tel") return info.telomere_ends_consumed === "present" || info.telomere_healing === "present";
+    return true;
+  }
+  function statusSvg(kind) {
+    if (kind === "pass") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="pass"><circle cx="8" cy="8" r="7" fill="#1f7a3f"/><path d="M4.6 8.3l2.2 2.2 4.6-4.8" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="square"/></svg>`;
+    }
+    if (kind === "warn") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="warn"><circle cx="8" cy="8" r="7" fill="#b4690e"/><rect x="7.2" y="4.2" width="1.6" height="4.8" fill="#ffffff"/><rect x="7.2" y="10.2" width="1.6" height="1.6" fill="#ffffff"/></svg>`;
+    }
+    if (kind === "unknown") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="unknown"><circle cx="8" cy="8" r="7" fill="#6e6e6e"/><text x="8" y="11.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">?</text></svg>`;
+    }
+    return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="info"><circle cx="8" cy="8" r="7" fill="#6e6e6e"/><rect x="7.2" y="4.2" width="1.6" height="1.6" fill="#ffffff"/><rect x="7.2" y="7" width="1.6" height="4.8" fill="#ffffff"/></svg>`;
+  }
+  function statusSpan(text, kind) {
+    const cls = kind === "ok" ? "st-ok" : kind === "warn" ? "st-warn" : kind === "fail" ? "st-fail" : "st-unknown";
+    return `<span class="st ${cls}">${esc(text)}</span>`;
+  }
+  function kvRows(rows) {
+    return rows.map(([k, v]) => `<tr><td class="k">${esc(k)}</td><td class="v">${v}</td></tr>`).join("");
+  }
+
+  // Allopolyploids are split into subgenome leaves by copy-slot parent_genome
+  // so a hybridisation does not vote as an independent third lineage.
+  function subgenomeSummary() {
+    const leaves = META.subgenome_decomposition || {};
+    const withheld = META.withheld_chromosomes || {};
+    const parts = Object.keys(leaves).sort().map((k) => {
+      const v = leaves[k];
+      return `${esc(v.genome)} → ${esc(v.parent_genome)} (${fmt((v.chromosomes || []).length)} chr)`;
+    });
+    Object.keys(withheld).sort().forEach((k) => {
+      parts.push(`${esc(k)}: ${fmt(withheld[k].length)} chr withheld (parent unresolved)`);
+    });
+    return parts.length ? parts.join("<br>") : "none";
+  }
+
+  // ---------- tooltip ----------
+  const tip = document.getElementById("tooltip");
+  function showTip(event, html) {
+    tip.innerHTML = html;
+    tip.classList.add("show");
+    const pad = 12;
+    let x = event.clientX + pad, y = event.clientY + pad;
+    const box = tip.getBoundingClientRect();
+    if (x + box.width > window.innerWidth - 8) x = event.clientX - box.width - pad;
+    if (y + box.height > window.innerHeight - 8) y = event.clientY - box.height - pad;
+    tip.style.left = Math.max(8, x) + "px";
+    tip.style.top = Math.max(8, y) + "px";
+  }
+  function hideTip() { tip.classList.remove("show"); }
+  document.addEventListener("mouseover", e => {
+    const n = e.target.closest("[data-tip]");
+    if (n) showTip(e, n.getAttribute("data-tip"));
+  });
+  document.addEventListener("mousemove", e => {
+    if (tip.classList.contains("show")) showTip(e, tip.innerHTML);
+  });
+  document.addEventListener("mouseout", e => {
+    if (e.target.closest("[data-tip]")) hideTip();
+  });
+
+  // ---------- state ----------
+  const realNodes = Object.values(NODES).filter(n => n.kind !== "intermediate");
+  const defaultHub = (() => {
+    if (D.display_root && NODES[D.display_root]) return D.display_root;
+    // Prefer an internal non-root node if present (e.g. Nicotiana hub), else root
+    const internal = realNodes.find(n => n.kind === "internal");
+    return internal ? internal.node_id : D.root;
+  })();
+
+  const state = {
+    center: defaultHub,
+    frame: "primary",
+    showIntermediates: true,
+    highlightChanged: true,
+    showEvidence: true,
+    selectedBranch: BRANCHES.length ? 0 : -1,
+    eventBranchFilter: "all",
+    eventKindFilter: "all",
+    eventEvFilter: "all"
+  };
+
+  function currentPalette() {
+    const palettes = D.color_frame_palettes || {};
+    return palettes[state.frame] || D.key_colors || {};
+  }
+  function currentMsuMap() {
+    const frames = D.color_frames || {};
+    return frames[state.frame] || {};
+  }
+  function blockColor(blk) {
+    const pal = currentPalette();
+    const map = currentMsuMap();
+    const key = blk.msu_id && blk.msu_id !== "unknown" ? (map[blk.msu_id] || blk.color_key || "unknown") : "unknown";
+    return { key, hex: pal[key] || UNKNOWN_COLOR };
+  }
+
+  // ---------- parse tree & radial layout ----------
+  function parseNewick(nwk) {
+    const s = nwk.trim().replace(/;$/, "");
+    let i = 0;
+    function parseNode() {
+      const node = { name: "", children: [] };
+      if (s[i] === "(") {
+        i++;
+        while (true) {
+          node.children.push(parseNode());
+          if (s[i] === ",") { i++; continue; }
+          if (s[i] === ")") { i++; break; }
+          break;
+        }
+      }
+      let start = i;
+      while (i < s.length && !",():;".includes(s[i])) i++;
+      node.name = s.slice(start, i).trim();
+      if (s[i] === ":") {
+        i++;
+        while (i < s.length && !",();".includes(s[i])) i++;
+      }
+      return node;
+    }
+    const root = parseNode();
+    // Mirror TreeNode.ensure_node_names(): assign deterministic N01.. to any unnamed internal node
+    const used = new Set();
+    (function collectNames(n) {
+      if (n.name) used.add(n.name);
+      for (const ch of n.children) collectNames(ch);
+    })(root);
+    let idx = 1;
+    (function assignNames(n) {
+      if (n.children.length && !n.name) {
+        while (used.has(`N${String(idx).padStart(2, "0")}`)) idx++;
+        n.name = `N${String(idx).padStart(2, "0")}`;
+        used.add(n.name);
+        idx++;
+      }
+      for (const ch of n.children) assignNames(ch);
+    })(root);
+    return root;
+  }
+
+  const cladeLeavesByNode = (() => {
+    const out = new Map();
+    const base = parseNewick(D.tree_newick || "");
+    function walk(n) {
+      if (!n.children.length) {
+        const arr = n.name ? [n.name] : [];
+        if (n.name) out.set(n.name, arr);
+        return arr;
+      }
+      const arr = [];
+      for (const ch of n.children) arr.push(...walk(ch));
+      arr.sort();
+      if (n.name) out.set(n.name, arr);
+      return arr;
+    }
+    walk(base);
+    return out;
+  })();
+
+  function buildExpandedTree(showInter) {
+    const base = parseNewick(D.tree_newick || "");
+    const branchByEdge = new Map(BRANCHES.map((b, idx) => [`${b.parent}|${b.child}`, { b, idx }]));
+    const edgeLabels = new Map();
+    const edgeBranchIdx = new Map();
+    const originalParent = new Map();
+
+    function clone(node) {
+      const copy = { name: node.name, children: [] };
+      for (const ch of node.children) {
+        const rec = branchByEdge.get(`${node.name}|${ch.name}`);
+        const childClone = clone(ch);
+        const inters = (showInter && rec) ? (rec.b.intermediate_ids || []) : [];
+        if (!inters.length) {
+          copy.children.push(childClone);
+          originalParent.set(ch.name, node.name);
+          if (rec) {
+            const coupledLabel = rec.b.coupled_summary_label
+              ? `${rec.b.summary_label} ⟨${rec.b.coupled_summary_label}⟩`
+              : rec.b.summary_label;
+            edgeLabels.set(`${node.name}|${ch.name}`, coupledLabel);
+            edgeBranchIdx.set(`${node.name}|${ch.name}`, rec.idx);
+          }
+        } else {
+          let cur = copy;
+          let prev = node.name;
+          let appliedFus = 0;
+          for (const iid of inters) {
+            const hop = { name: iid, children: [] };
+            cur.children.push(hop);
+            originalParent.set(iid, prev);
+            const idata = NODES[iid] || {};
+            appliedFus += idata.applied_fusions || 0;
+            edgeLabels.set(`${prev}|${iid}`, idata.step_label || idata.phase || "");
+            edgeBranchIdx.set(`${prev}|${iid}`, rec.idx);
+            cur = hop;
+            prev = iid;
+          }
+          cur.children.push(childClone);
+          originalParent.set(ch.name, prev);
+          const remParts = [];
+          const remFus = Math.max(0, (rec.b.n_fusions || 0) - appliedFus);
+          if (remFus) remParts.push(`+${remFus} FUS`);
+          if (rec.b.n_family_losses) remParts.push(`-${rec.b.n_family_losses} LOSS`);
+          if ((rec.b.ambiguous_characters || []).length) remParts.push(`?${rec.b.ambiguous_characters.length} ambig`);
+          edgeLabels.set(`${prev}|${ch.name}`, remParts.join(" · "));
+          edgeBranchIdx.set(`${prev}|${ch.name}`, rec.idx);
+        }
+      }
+      return copy;
+    }
+    return { root: clone(base), edgeLabels, edgeBranchIdx, originalParent };
+  }
+
+  function reroot(root, centerName) {
+    const adj = new Map();
+    function walk(n) {
+      if (!adj.has(n.name)) adj.set(n.name, []);
+      for (const c of n.children) {
+        adj.get(n.name).push(c.name);
+        if (!adj.has(c.name)) adj.set(c.name, []);
+        adj.get(c.name).push(n.name);
+        walk(c);
+      }
+    }
+    walk(root);
+    const start = adj.has(centerName) ? centerName : root.name;
+    const seen = new Set([start]);
+    function build(name) {
+      const node = { name, children: [] };
+      for (const nb of adj.get(name) || []) {
+        if (seen.has(nb)) continue;
+        seen.add(nb);
+        node.children.push(build(nb));
+      }
+      return node;
+    }
+    return build(start);
+  }
+
+  function panelGeom(ndata, label) {
+    const nChrs = Math.max(1, (ndata.chromosomes || []).length);
+    const isInter = ndata.kind === "intermediate";
+    const sc = isInter ? 0.84 : 1.0;
+    const nRows = nChrs > 16 ? 2 : 1;
+    const cols = Math.ceil(nChrs / nRows);
+    const pitch = 13 * (isInter ? 0.90 : 1.0);
+    const barW = 6 * sc;
+    const rowH = (nRows === 2 ? 48 : 82) * sc;
+    const rowGap = 9 * sc;
+    const padX = ndata.kind === "leaf" ? 6 : 12;
+    const padY = ndata.kind === "leaf" ? 4 : 9;
+    const barsW = Math.max(0, cols - 1) * pitch + barW;
+    const barsH = nRows * rowH + (nRows - 1) * rowGap;
+    const lblW = label.length * 6.5 + 12;
+    return {
+      w: Math.max(barsW + 2 * padX, lblW),
+      h: barsH + 2 * padY,
+      nRows, cols, pitch, barW, rowH, rowGap
+    };
+  }
+
+  function drawPanelSvg(cx, cy, ndata, geom, label, branchIdx) {
+    const isInter = ndata.kind === "intermediate";
+    const clickAttr = branchIdx != null ? ` data-branch="${branchIdx}"` : "";
+    let s = `<g${clickAttr}>`;
+    if (ndata.kind === "root" || ndata.kind === "internal") {
+      const clade = cladeLeavesByNode.get(ndata.node_id) || [];
+      const cladeTxt = clade.length
+        ? `<br><span class="k">clade (${clade.length})</span> ${esc(clade.slice(0, 6).join(", "))}${clade.length > 6 ? `, … (+${clade.length - 6})` : ""}`
+        : "";
+      const nTip = `<b>${esc(ndata.label || ndata.node_id)}</b> (${esc(ndata.kind)})<br>` +
+        `<span class="k">CARs</span> ${(ndata.chromosomes || []).length} · <span class="k">ambiguous</span> ${ndata.n_ambiguous || 0}` +
+        cladeTxt;
+      s += `<rect x="${(cx - geom.w / 2).toFixed(1)}" y="${(cy - geom.h / 2).toFixed(1)}" width="${geom.w.toFixed(1)}" height="${geom.h.toFixed(1)}" fill="#fafafa" stroke="#b0b0b0" stroke-width="1" data-tip="${esc(nTip)}"/>`;
+    } else if (isInter) {
+      s += `<rect x="${(cx - geom.w / 2).toFixed(1)}" y="${(cy - geom.h / 2).toFixed(1)}" width="${geom.w.toFixed(1)}" height="${geom.h.toFixed(1)}" fill="#f5f8fb" stroke="${ACCENT}" stroke-width="1.1" stroke-dasharray="4 2.5"/>`;
+    }
+    const chroms = ndata.chromosomes || [];
+    const maxSpan = Math.max(1, ...chroms.map(c => c.total_span || 1));
+    const totalBarsH = geom.nRows * geom.rowH + (geom.nRows - 1) * geom.rowGap;
+    const topY = cy - totalBarsH / 2;
+
+    chroms.forEach((ch, idx) => {
+      const row = Math.floor(idx / geom.cols);
+      const col = idx % geom.cols;
+      const rowCount = Math.min(geom.cols, chroms.length - row * geom.cols);
+      const rowSpanX = (rowCount - 1) * geom.pitch;
+      const colX = cx - rowSpanX / 2 + col * geom.pitch;
+      const rowCenterY = topY + row * (geom.rowH + geom.rowGap) + geom.rowH / 2;
+      const span = Math.max(1, ch.total_span || 1);
+      const barH = (span / maxSpan) * geom.rowH;
+      const yTop = rowCenterY - barH / 2;
+      const hi = state.highlightChanged && ch.highlight;
+      const showEv = state.showEvidence;
+      const isAcentric = showEv && ch.centromere_status === "acentric_fragment";
+      const isDicentric = showEv && ch.centromere_status === "dicentric_candidate";
+
+      let chrTip = `<b>${esc(ch.chr_id)}</b> (${esc(ndata.label)})<br>` +
+        `<span class="k">span</span> ${fmt(span)} genes · <span class="k">MSUs</span> ${esc((ch.msu_order || []).join(", ") || "none")}` +
+        (ch.copy_slot_id && ch.copy_slot_id !== "unknown" ? `<br><span class="k">slot</span> ${esc(ch.copy_slot_id)} · <span class="k">parent</span> ${esc(ch.parent_genome)}` : "");
+      if (ch.centromere_status && ch.centromere_status !== "unknown") {
+        const cenMsus = (ch.centromere_msus || []).length ? ` (${esc(ch.centromere_msus.join(", "))})` : "";
+        chrTip += `<br><span class="k">centromere</span> ${esc(ch.centromere_status)}${cenMsus}`;
+      }
+      if ((ch.telomere_left && ch.telomere_left !== "unknown") || (ch.telomere_right && ch.telomere_right !== "unknown")) {
+        chrTip += `<br><span class="k">telomeres</span> L:${esc(ch.telomere_left || "unknown")} · R:${esc(ch.telomere_right || "unknown")}`;
+      }
+
+      const barStroke = hi ? ACCENT : (isDicentric ? "#b4690e" : BAR_EDGE);
+      const barSw = hi ? 1.2 : (isAcentric ? 0.75 : 0.4);
+      const dashAttr = isAcentric ? ' stroke-dasharray="2.4 1.6"' : "";
+      s += `<rect x="${(colX - geom.barW / 2).toFixed(1)}" y="${yTop.toFixed(1)}" width="${geom.barW.toFixed(1)}" height="${barH.toFixed(1)}" fill="${UNKNOWN_COLOR}" stroke="${barStroke}" stroke-width="${barSw}"${dashAttr} data-tip="${esc(chrTip)}"/>`;
+      const cenSet = new Set(ch.centromere_msus || []);
+      const cenDots = [];
+      let prevInCen = false;
+      for (const blk of ch.blocks || []) {
+        const bStart = Math.max(1, blk.start);
+        const bEnd = Math.max(bStart, blk.end);
+        const y0 = yTop + ((bStart - 1) / span) * barH;
+        const y1 = yTop + Math.min(1, bEnd / span) * barH;
+        const rawH = y1 - y0;
+        // A 10-gene unknown atom between two MSU blocks must not be stretched
+        // into a dark band: keep a sub-pixel floor but drop the outline that
+        // visually amplifies it.
+        const bh = Math.max(0.12, rawH);
+        const { key, hex } = blockColor(blk);
+        const bTip = `${chrTip}<br><span class="k">block</span> ${esc(blk.msu_id)} (${esc(key)}) · ${fmt(bStart)}–${fmt(bEnd)}`;
+        const edge = rawH >= 0.75 ? ` stroke="${BAR_EDGE}" stroke-width="0.25"` : "";
+        s += `<rect x="${(colX - geom.barW / 2).toFixed(1)}" y="${y0.toFixed(1)}" width="${geom.barW.toFixed(1)}" height="${bh.toFixed(2)}" fill="${hex}"${edge} data-tip="${esc(bTip)}"/>`;
+        if (showEv && cenSet.has(blk.msu_id)) {
+          if (!prevInCen) {
+            cenDots.push((y0 + y1) / 2);
+            prevInCen = true;
+          }
+        } else {
+          prevInCen = false;
+        }
+      }
+      if (isAcentric) {
+        s += `<rect x="${(colX - geom.barW / 2).toFixed(1)}" y="${yTop.toFixed(1)}" width="${geom.barW.toFixed(1)}" height="${barH.toFixed(1)}" fill="none" stroke="${barStroke}" stroke-width="${barSw}" stroke-dasharray="2.4 1.6" pointer-events="none"/>`;
+      }
+      if (showEv) {
+        const cenR = (isInter ? 1.85 : 2.15).toFixed(2);
+        for (const cyDot of cenDots) {
+          s += `<circle cx="${colX.toFixed(1)}" cy="${cyDot.toFixed(1)}" r="${cenR}" fill="#ffffff" stroke="#1a1a1a" stroke-width="0.9" pointer-events="none"/>`;
+        }
+        const capHalf = geom.barW * 0.58;
+        if (ch.telomere_left === "present") {
+          s += `<line x1="${(colX - capHalf).toFixed(1)}" y1="${yTop.toFixed(1)}" x2="${(colX + capHalf).toFixed(1)}" y2="${yTop.toFixed(1)}" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="butt" pointer-events="none"/>`;
+        }
+        if (ch.telomere_right === "present") {
+          s += `<line x1="${(colX - capHalf).toFixed(1)}" y1="${(yTop + barH).toFixed(1)}" x2="${(colX + capHalf).toFixed(1)}" y2="${(yTop + barH).toFixed(1)}" stroke="#1a1a1a" stroke-width="1.35" stroke-linecap="butt" pointer-events="none"/>`;
+        }
+      }
+      if (hi) {
+        s += `<rect x="${(colX - geom.barW / 2).toFixed(1)}" y="${(yTop - 4).toFixed(1)}" width="${geom.barW.toFixed(1)}" height="2.4" fill="${ACCENT}"/>`;
+      }
+    });
+
+    const fontStyle = ndata.kind === "leaf" ? "italic" : "normal";
+    const fontWeight = (ndata.kind === "root" || ndata.kind === "internal") ? "700" : "500";
+    const fill = isInter ? ACCENT : "#1a1a1a";
+    const fs = isInter ? 10 : 11;
+    s += `<text x="${cx.toFixed(1)}" y="${(cy - geom.h / 2 - 5).toFixed(1)}" text-anchor="middle" font-size="${fs}" font-style="${fontStyle}" font-weight="${fontWeight}" fill="${fill}">${esc(label)}</text>`;
+    s += `</g>`;
+    return s;
+  }
+
+  // ---------- Tree zoom & pan ----------
+  const TREE_ZOOM_MIN = 0.5;
+  const TREE_ZOOM_MAX = 8;
+  const TREE_ZOOM_STEP = 1.25;
+  const treeView = { home: null, k: 1, tx: 0, ty: 0 };
+  let treeDrag = null;
+  let treeDragMoved = false;
+  let treeClickSuppressed = false;
+
+  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+  function sameViewBox(a, b) {
+    return !!a && !!b &&
+      Math.abs(a.x - b.x) < 1e-6 &&
+      Math.abs(a.y - b.y) < 1e-6 &&
+      Math.abs(a.w - b.w) < 1e-6 &&
+      Math.abs(a.h - b.h) < 1e-6;
+  }
+
+  function applyTreeView() {
+    const g = document.getElementById("tree-viewport");
+    if (!g || !treeView.home) return;
+    g.setAttribute("transform",
+      `translate(${treeView.tx.toFixed(2)} ${treeView.ty.toFixed(2)}) scale(${treeView.k.toFixed(4)})`);
+    const pct = document.getElementById("tree-zoom-pct");
+    if (pct) pct.textContent = `${Math.round(treeView.k * 100)}%`;
+    const zin = document.getElementById("btn-zoom-in");
+    const zout = document.getElementById("btn-zoom-out");
+    if (zin) zin.disabled = treeView.k >= TREE_ZOOM_MAX - 1e-9;
+    if (zout) zout.disabled = treeView.k <= TREE_ZOOM_MIN + 1e-9;
+  }
+
+  function clampTreeView() {
+    const h = treeView.home;
+    if (!h) return;
+    treeView.k = clamp(treeView.k, TREE_ZOOM_MIN, TREE_ZOOM_MAX);
+    const cw = h.w * treeView.k;
+    const ch = h.h * treeView.k;
+    // Keep the viewport center inside the content bounds. Every leaf can be
+    // centered at any zoom level, while the pan range stays finite.
+    const cx = h.x + h.w / 2;
+    const cy = h.y + h.h / 2;
+    treeView.tx = clamp(treeView.tx, cx - h.x * treeView.k - cw, cx - h.x * treeView.k);
+    treeView.ty = clamp(treeView.ty, cy - h.y * treeView.k - ch, cy - h.y * treeView.k);
+  }
+
+  function zoomTreeAt(factor, sx, sy) {
+    const h = treeView.home;
+    if (!h) return;
+    const kNew = clamp(treeView.k * factor, TREE_ZOOM_MIN, TREE_ZOOM_MAX);
+    if (Math.abs(kNew - treeView.k) < 1e-9) return;
+    const cx = (sx - treeView.tx) / treeView.k;
+    const cy = (sy - treeView.ty) / treeView.k;
+    treeView.k = kNew;
+    treeView.tx = sx - cx * kNew;
+    treeView.ty = sy - cy * kNew;
+    clampTreeView();
+    applyTreeView();
+  }
+
+  function zoomTree(factor) {
+    const h = treeView.home;
+    if (!h) return;
+    zoomTreeAt(factor, h.x + h.w / 2, h.y + h.h / 2);
+  }
+
+  function resetTreeView() {
+    treeView.k = 1;
+    treeView.tx = 0;
+    treeView.ty = 0;
+    applyTreeView();
+  }
+
+  function initTreeZoomPan() {
+    const host = document.getElementById("tree-svg-host");
+    document.getElementById("btn-zoom-in").addEventListener("click", () => zoomTree(TREE_ZOOM_STEP));
+    document.getElementById("btn-zoom-out").addEventListener("click", () => zoomTree(1 / TREE_ZOOM_STEP));
+    document.getElementById("btn-tree-home").addEventListener("click", resetTreeView);
+
+    host.addEventListener("pointerdown", e => {
+      if (e.button !== 0) return;
+      if (e.target.closest("[data-branch], [data-tip]")) return;
+      const svgEl = document.getElementById("unrooted-svg");
+      if (!svgEl || !treeView.home) return;
+      const rect = svgEl.getBoundingClientRect();
+      treeDrag = {
+        id: e.pointerId,
+        x: e.clientX,
+        y: e.clientY,
+        tx: treeView.tx,
+        ty: treeView.ty,
+        w: rect.width,
+        h: rect.height
+      };
+      treeDragMoved = false;
+      host.classList.add("dragging");
+      try { host.setPointerCapture(e.pointerId); } catch (_) { /* no-op */ }
+    });
+
+    host.addEventListener("pointermove", e => {
+      if (!treeDrag || e.pointerId !== treeDrag.id) return;
+      const dxPx = e.clientX - treeDrag.x;
+      const dyPx = e.clientY - treeDrag.y;
+      if (Math.abs(dxPx) > 3 || Math.abs(dyPx) > 3) treeDragMoved = true;
+      if (!treeDragMoved) return;
+      const h = treeView.home;
+      if (!h) return;
+      treeView.tx = treeDrag.tx + (dxPx / Math.max(1, treeDrag.w)) * h.w;
+      treeView.ty = treeDrag.ty + (dyPx / Math.max(1, treeDrag.h)) * h.h;
+      clampTreeView();
+      applyTreeView();
+    });
+
+    function endDrag(e) {
+      if (!treeDrag || e.pointerId !== treeDrag.id) return;
+      const moved = treeDragMoved;
+      treeDrag = null;
+      treeDragMoved = false;
+      host.classList.remove("dragging");
+      try { host.releasePointerCapture(e.pointerId); } catch (_) { /* no-op */ }
+      if (moved) {
+        treeClickSuppressed = true;
+        setTimeout(() => { treeClickSuppressed = false; }, 0);
+      }
+    }
+    host.addEventListener("pointerup", endDrag);
+    host.addEventListener("pointercancel", endDrag);
+  }
+
+  function renderUnrootedTree() {
+    const { root, edgeLabels, edgeBranchIdx, originalParent } = buildExpandedTree(state.showIntermediates);
+    const displayRoot = reroot(root, state.center);
+
+    const allNodes = [];
+    const parentOf = new Map();
+    const leafCounts = new Map();
+    function collect(n, p) {
+      allNodes.push(n);
+      parentOf.set(n.name, p);
+      if (!n.children.length) { leafCounts.set(n.name, 1); return 1; }
+      let sum = 0;
+      for (const c of n.children) sum += collect(c, n.name);
+      leafCounts.set(n.name, sum);
+      return sum;
+    }
+    collect(displayRoot, null);
+
+    const labels = new Map();
+    const geoms = new Map();
+    for (const n of allNodes) {
+      const nd = NODES[n.name];
+      const lbl = nodeLabel(nd);
+      labels.set(n.name, lbl);
+      geoms.set(n.name, panelGeom(nd, lbl));
+    }
+
+    // Radial placement
+    const EDGE_LEN = 120;
+    const pos = new Map([[displayRoot.name, [0, 0]]]);
+    function place(n, a0, a1) {
+      if (!n.children.length) return;
+      const span = a1 - a0;
+      let cur = a0;
+      for (const c of n.children) {
+        const ce = cur + span * leafCounts.get(c.name) / leafCounts.get(n.name);
+        const ang = (cur + ce) / 2;
+        const [x, y] = pos.get(n.name);
+        pos.set(c.name, [x + Math.cos(ang) * EDGE_LEN, y + Math.sin(ang) * EDGE_LEN]);
+        place(c, cur, ce);
+        cur = ce;
+      }
+    }
+    place(displayRoot, -Math.PI * 0.25, 2 * Math.PI - Math.PI * 0.25);
+
+    // Uniform radial expansion to guarantee zero panel or edge-label overlap
+    const GAP = 38;
+    const TITLE_H = 18;
+    const maxEdgeLblW = Math.max(0, ...[...edgeLabels.values()].map(t => t.length * 6.0));
+    let scale = 1.0;
+    for (let i = 0; i < allNodes.length; i++) {
+      const ln = allNodes[i].name;
+      const [lx, ly] = pos.get(ln);
+      const lg = geoms.get(ln);
+      for (let j = i + 1; j < allNodes.length; j++) {
+        const rn = allNodes[j].name;
+        const [rx, ry] = pos.get(rn);
+        const rg = geoms.get(rn);
+        const dx = Math.abs(rx - lx), dy = Math.abs(ry - ly);
+        const isEdgePair = parentOf.get(ln) === rn || parentOf.get(rn) === ln;
+        const eKey1 = `${ln}|${rn}`, eKey2 = `${rn}|${ln}`;
+        const eLbl = edgeLabels.get(eKey1) || edgeLabels.get(eKey2) || "";
+        const reqX = isEdgePair ? Math.max(GAP + 36, eLbl.length * 6.2 + 28) : (GAP + 28);
+        const reqY = isEdgePair ? Math.max(GAP + 24, 52) : (GAP + 18);
+        const nx = dx > 1e-6 ? ((lg.w + rg.w) / 2 + reqX) / dx : Infinity;
+        const ny = dy > 1e-6 ? ((lg.h + rg.h) / 2 + TITLE_H + reqY) / dy : Infinity;
+        scale = Math.max(scale, Math.min(nx, ny));
+      }
+    }
+    if (maxEdgeLblW > 0 && scale > 1) {
+      for (const [k, [x, y]] of pos.entries()) pos.set(k, [x * scale, y * scale]);
+    } else if (scale > 1) {
+      for (const [k, [x, y]] of pos.entries()) pos.set(k, [x * scale, y * scale]);
+    }
+
+    // Bounds
+    let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+    for (const n of allNodes) {
+      const [x, y] = pos.get(n.name);
+      const g = geoms.get(n.name);
+      minX = Math.min(minX, x - g.w / 2 - 24);
+      maxX = Math.max(maxX, x + g.w / 2 + 24);
+      minY = Math.min(minY, y - g.h / 2 - TITLE_H - 18);
+      maxY = Math.max(maxY, y + g.h / 2 + 24);
+    }
+    const W = Math.max(760, maxX - minX);
+    const H = Math.max(420, maxY - minY);
+
+    function clipEdge(cx, cy, g, dx, dy) {
+      const side = g.w / 2 + 4;
+      const top = g.h / 2 + TITLE_H + 4;
+      const bot = g.h / 2 + 4;
+      const ts = [];
+      if (Math.abs(dx) > 1e-6) ts.push(side / Math.abs(dx));
+      if (dy < -1e-6) ts.push(top / (-dy));
+      else if (dy > 1e-6) ts.push(bot / dy);
+      const t = ts.length ? Math.min(...ts) : 0;
+      return [cx + dx * t, cy + dy * t];
+    }
+
+    const nextHome = { x: minX, y: minY, w: W, h: H };
+    if (!sameViewBox(treeView.home, nextHome)) {
+      treeView.k = 1;
+      treeView.tx = 0;
+      treeView.ty = 0;
+    }
+    treeView.home = nextHome;
+
+    let svg = `<svg id="unrooted-svg" xmlns="http://www.w3.org/2000/svg" viewBox="${minX.toFixed(1)} ${minY.toFixed(1)} ${W.toFixed(1)} ${H.toFixed(1)}">`;
+    svg += `<rect x="${minX.toFixed(1)}" y="${minY.toFixed(1)}" width="${W.toFixed(1)}" height="${H.toFixed(1)}" fill="#ffffff"/>`;
+    svg += `<g id="tree-viewport">`;
+
+    // Draw edges + arrows, collect labels for top layer
+    const labelSvgParts = [];
+    for (const n of allNodes) {
+      const pname = parentOf.get(n.name);
+      if (!pname) continue;
+      const [px, py] = pos.get(pname);
+      const [cx, cy] = pos.get(n.name);
+      const dx = cx - px, dy = cy - py;
+      const [x1, y1] = clipEdge(px, py, geoms.get(pname), dx, dy);
+      const [x2, y2] = clipEdge(cx, cy, geoms.get(n.name), -dx, -dy);
+
+      const isForward = originalParent.get(n.name) === pname;
+      const edgeKey = isForward ? `${pname}|${n.name}` : `${n.name}|${pname}`;
+      const lbl = edgeLabels.get(edgeKey) || "";
+      const bIdx = edgeBranchIdx.get(edgeKey);
+      const isInterEdge = NODES[n.name].kind === "intermediate" || NODES[pname].kind === "intermediate";
+      const col = isInterEdge ? ACCENT : TREE_LINE;
+
+      svg += `<g${bIdx != null ? ` data-branch="${bIdx}"` : ""}>`;
+      svg += `<line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" stroke="${col}" stroke-width="1.3"${isInterEdge ? ' stroke-dasharray="4 3"' : ""}/>`;
+
+      const mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      const len = Math.hypot(dx, dy) || 1;
+      const dir = isForward ? 1 : -1;
+      const ux = (dx / len) * dir, uy = (dy / len) * dir;
+      const nx = -uy, ny = ux;
+      const tip = `${(mx + ux * 5).toFixed(1)},${(my + uy * 5).toFixed(1)}`;
+      const bl = `${(mx - ux * 4 + nx * 3.5).toFixed(1)},${(my - uy * 4 + ny * 3.5).toFixed(1)}`;
+      const br = `${(mx - ux * 4 - nx * 3.5).toFixed(1)},${(my - uy * 4 - ny * 3.5).toFixed(1)}`;
+      svg += `<polygon points="${tip} ${bl} ${br}" fill="${col}"/>`;
+      svg += `</g>`;
+
+      if (lbl) {
+        let lnx = -dy / len, lny = dx / len;
+        if (lny > 0 || (Math.abs(lny) < 1e-6 && lnx < 0)) { lnx = -lnx; lny = -lny; }
+        const lx = mx + lnx * 12, ly = my + lny * 12;
+        const anchor = Math.abs(lnx) > Math.abs(lny) ? (lnx > 0 ? "start" : "end") : "middle";
+        labelSvgParts.push(`<text x="${lx.toFixed(1)}" y="${(ly + 3).toFixed(1)}" text-anchor="${anchor}" font-size="9.5" font-family="var(--mono)" fill="${col}"${bIdx != null ? ` data-branch="${bIdx}"` : ""}>${esc(lbl)}</text>`);
+      }
+    }
+
+    // Draw nodes
+    for (const n of allNodes) {
+      const [x, y] = pos.get(n.name);
+      const nd = NODES[n.name];
+      let bIdx = null;
+      if (nd.kind === "intermediate") {
+        const found = BRANCHES.findIndex(b => (b.intermediate_ids || []).includes(n.name));
+        if (found >= 0) bIdx = found;
+      }
+      svg += drawPanelSvg(x, y, nd, geoms.get(n.name), labels.get(n.name), bIdx);
+    }
+    svg += labelSvgParts.join("");
+    svg += `</g></svg>`;
+
+    document.getElementById("tree-svg-host").innerHTML = svg;
+    applyTreeView();
+    document.getElementById("stat-tree").textContent =
+      `${allNodes.length} nodes shown (${BRANCHES.length} branches) · center: ${NODES[state.center]?.label || state.center}`;
+
+    const pal = currentPalette();
+    const evLegend = (hasSeqEvidence() && state.showEvidence)
+      ? `<span class="item">${cenMarkerSvg()}centromere</span>` +
+        `<span class="item">${teloCapSvg()}telomere cap</span>` +
+        `<span class="item">${acentricSvg()}acentric frag</span>`
+      : "";
+    document.getElementById("tree-legend").innerHTML =
+      Object.entries(pal).map(([k, hex]) => `<span class="item">${swatchSvg(hex, BAR_EDGE)}${esc(k)}</span>`).join("") +
+      `<span class="item">${swatchSvg(UNKNOWN_COLOR, BAR_EDGE)}unknown</span>` +
+      evLegend +
+      `<span class="item" style="margin-left:auto;font-family:var(--sans);color:var(--ink-3)">Solid = Ancestor · Dashed = Intermediate (parsimonious trajectory) · Drag blank canvas to pan</span>`;
+  }
+
+  // ---------- Branch Intermediate Filmstrip ----------
+  function renderFilmstrip() {
+    const bIdx = state.selectedBranch;
+    const host = document.getElementById("filmstrip-svg-host");
+    const tbody = document.querySelector("#branch-event-table tbody");
+
+    document.querySelectorAll("#branch-tabs button, #branch-nav button").forEach(btn => {
+      btn.classList.toggle("active", Number(btn.dataset.bidx) === bIdx);
+    });
+
+    if (bIdx < 0 || !BRANCHES[bIdx]) {
+      host.innerHTML = `<div class="muted" style="padding:16px;text-align:center">No branches available.</div>`;
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="4">No events.</td></tr>`;
+      return;
+    }
+    const b = BRANCHES[bIdx];
+    const seqIds = [b.parent, ...(b.intermediate_ids || []), b.child];
+    const statLabel = b.coupled_summary_label
+      ? `${b.summary_label} ⟨${b.coupled_summary_label}⟩`
+      : b.summary_label;
+    document.getElementById("stat-inter").textContent =
+      `${NODES[b.parent]?.label || b.parent} → ${NODES[b.child]?.label || b.child} · ${statLabel}`;
+
+    // Layout horizontal filmstrip
+    const geoms = seqIds.map(id => {
+      const nd = NODES[id];
+      const lbl = nodeLabel(nd);
+      return { id, nd, lbl, g: panelGeom(nd, lbl) };
+    });
+    const STEP_GAP = 72;
+    const padX = 24, padTop = 36, padBot = 28;
+    const totalW = geoms.reduce((a, x) => a + x.g.w, 0) + (geoms.length - 1) * STEP_GAP + 2 * padX;
+    const maxH = Math.max(...geoms.map(x => x.g.h));
+    const totalH = maxH + padTop + padBot;
+    const cy = padTop + maxH / 2;
+
+    let svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${totalW.toFixed(1)} ${totalH.toFixed(1)}">`;
+    svg += `<rect x="0" y="0" width="${totalW.toFixed(1)}" height="${totalH.toFixed(1)}" fill="#ffffff"/>`;
+
+    let cursorX = padX;
+    let appliedFus = 0;
+    geoms.forEach((item, idx) => {
+      const cx = cursorX + item.g.w / 2;
+      svg += drawPanelSvg(cx, cy, item.nd, item.g, item.lbl, null);
+      const roleTxt = idx === 0 ? "Parent" : (idx === geoms.length - 1 ? "Child" : `Step ${idx} (${item.nd.phase})`);
+      svg += `<text x="${cx.toFixed(1)}" y="${(cy + item.g.h / 2 + 15).toFixed(1)}" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="#6e6e6e">${esc(roleTxt)}</text>`;
+
+      if (idx + 1 < geoms.length) {
+        const nextItem = geoms[idx + 1];
+        const x1 = cursorX + item.g.w + 8;
+        const x2 = cursorX + item.g.w + STEP_GAP - 8;
+        let stepTxt = "";
+        if (nextItem.nd.kind === "intermediate") {
+          stepTxt = nextItem.nd.step_label || nextItem.nd.phase;
+          appliedFus += nextItem.nd.applied_fusions || 0;
+        } else {
+          const remFus = Math.max(0, (b.n_fusions || 0) - appliedFus);
+          stepTxt = remFus ? `+${remFus} FUS` : (b.summary_label || "");
+        }
+        svg += `<line x1="${x1.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${(x2 - 6).toFixed(1)}" y2="${cy.toFixed(1)}" stroke="${ACCENT}" stroke-width="1.5" stroke-dasharray="4 2.5"/>`;
+        svg += `<polygon points="${x2.toFixed(1)},${cy.toFixed(1)} ${(x2 - 7).toFixed(1)},${(cy - 3.8).toFixed(1)} ${(x2 - 7).toFixed(1)},${(cy + 3.8).toFixed(1)}" fill="${ACCENT}"/>`;
+        svg += `<text x="${((x1 + x2) / 2).toFixed(1)}" y="${(cy - 7).toFixed(1)}" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="${ACCENT}">${esc(stepTxt)}</text>`;
+      }
+      cursorX += item.g.w + STEP_GAP;
+    });
+    svg += `</svg>`;
+    host.innerHTML = svg;
+
+    // Populate branch events + ambiguities table
+    const rows = [];
+    for (const ev of b.events || []) {
+      const k = ev.kind === "wgd" ? "warn" : (ev.kind === "fission" ? "fail" : "ok");
+      rows.push(`<tr><td>${statusSpan(ev.kind, k)}</td><td class="mono">${esc((ev.families || []).slice(0, 4).join(" · ") + ((ev.families || []).length > 4 ? ` (+${ev.families.length - 4})` : ""))}</td><td>${evidenceBadgeHtml(ev)}</td><td class="muted">${esc(ev.detail || "")}</td></tr>`);
+    }
+    for (const amb of b.ambiguous_characters || []) {
+      rows.push(`<tr><td>${statusSpan("ambiguous", "warn")}</td><td class="mono">${esc(amb.character || "")}</td><td><span class="muted mono">–</span></td><td class="muted">Sankoff tie (parent=${esc(String(amb.parent_state))})</td></tr>`);
+    }
+    tbody.innerHTML = rows.length ? rows.join("") : `<tr><td class="empty-cell" colspan="4">No events on this branch.</td></tr>`;
+  }
+
+  function selectBranch(idx, scroll) {
+    state.selectedBranch = idx;
+    renderFilmstrip();
+    if (scroll) document.getElementById("intermediates").scrollIntoView({ block: "start" });
+  }
+
+  // ---------- tables ----------
+  function renderNodeTable() {
+    const order = { root: 0, internal: 1, intermediate: 2, leaf: 3 };
+    const list = Object.values(NODES).sort((a, b) => (order[a.kind] - order[b.kind]) || a.node_id.localeCompare(b.node_id));
+    document.getElementById("stat-nodes").textContent = `${list.length} total (${realNodes.length} tree + ${list.length - realNodes.length} intermediates)`;
+    document.querySelector("#node-table tbody").innerHTML = list.map(n => {
+      const hasNodeEv = n.n_monocentric != null || n.n_acentric_fragments != null || n.n_telomere_capped_ends != null;
+      const evCell = hasNodeEv
+        ? `${fmt(n.n_monocentric)}c · ${n.n_acentric_fragments > 0 ? `<span class="st st-warn">${fmt(n.n_acentric_fragments)}f</span>` : `${fmt(n.n_acentric_fragments)}f`} · ${fmt(n.n_telomere_capped_ends)}t`
+        : `<span class="muted">unknown</span>`;
+      return `<tr><td class="mono nowrap">${esc(n.node_id)}</td>` +
+        `<td>${esc(n.kind)}</td>` +
+        `<td class="mono">${esc(n.phase)}</td>` +
+        `<td class="num">${fmt(n.n_chromosomes)}</td>` +
+        `<td class="num">${fmt(n.n_msus)}</td>` +
+        `<td class="num">${fmt(n.n_adjacencies)}</td>` +
+        `<td class="num">${fmt(n.multiplicity)}×</td>` +
+        `<td class="mono nowrap">${evCell}</td>` +
+        `<td class="mono muted">${esc(n.ordering_status)}</td></tr>`;
+    }).join("");
+  }
+
+  function renderEventsSection() {
+    const totalEvents = BRANCHES.reduce((a, b) => a + (b.events || []).length, 0);
+    const totalAmbig = BRANCHES.reduce((a, b) => a + (b.ambiguous_characters || []).length, 0);
+    document.getElementById("stat-events").textContent = `${fmt(totalEvents)} events · ${fmt(totalAmbig)} ambiguous ties`;
+
+    document.querySelector("#kv-run tbody").innerHTML = kvRows([
+      ["Dataset", esc(D.dataset || "–")],
+      ["MSUs / mapped families", `${fmt(META.n_msus)} / ${fmt(META.n_mapped_families)} of ${fmt(META.n_atom_families)}`],
+      ["Color frame", esc(D.color_frame_label || "–")],
+      ["Ks / Tree / Ploidy", `${esc(META.ks_status || "unknown")} / ${esc(META.tree_status || "unknown")} / ${esc(META.ploidy_status || "unknown")}`],
+      ["Unused ploidy annotations", fmt((D.unused_annotations || []).length)],
+      ["Allopolyploid subgenomes", subgenomeSummary()]
+    ]);
+
+    const dualEndStatus = META.dual_end_status || "unknown";
+    const seq = META.sequence_evidence_input || "unknown";
+    const gap = META.assembly_gap_input || "unknown";
+    const cen = META.centromere_evidence || "unknown";
+    const pendingRows = [
+      ["Dual-end criterion", statusSpan(dualEndStatus, dualEndStatus === "evaluated" ? "ok" : "unknown")],
+      ["Telomere / ITS / Centromere", statusSpan(seq, isEvLoaded(seq) ? "ok" : "unknown")],
+      ["Centromere coordinates", statusSpan(cen, isEvLoaded(cen) ? "ok" : "unknown")],
+      ["Assembly gap intervals", statusSpan(gap, isEvLoaded(gap) ? "ok" : "unknown")],
+      ["Ambiguous Sankoff ties", statusSpan(fmt(totalAmbig), totalAmbig === 0 ? "ok" : "warn")]
+    ];
+    const ses = META.sequence_evidence_summary;
+    if (ses) {
+      const skipped = Object.entries(ses.skipped_genomes || {});
+      const skipTxt = skipped.length
+        ? ` · <span class="st st-warn">${esc(skipped.length > 6 ? `${skipped.length} skipped` : skipped.map(([g, r]) => `${g}: ${r}`).join(", "))}</span>`
+        : " · 0 skipped";
+      const teloExtTxt = Array.isArray(ses.conserved_telomere_extremities)
+        ? `${fmt(ses.conserved_telomere_extremities.length)} signed TEL ends`
+        : `${fmt((ses.conserved_telomere_msus || []).length)} TEL`;
+      pendingRows.push(
+        ["Evidence genomes", `${fmt((ses.compatible_genomes || []).length)} compatible${skipTxt}`],
+        ["Conserved CEN / TEL", `${fmt((ses.conserved_centromere_msus || []).length)} CEN · ${teloExtTxt}`],
+        ["ITS-corroborated fusions", statusSpan(`${fmt(ses.fusions_its_corroborated)} / ${fmt(ses.fusions_total)}`, (ses.fusions_its_corroborated || 0) > 0 ? "ok" : "unknown")],
+        ["CEN-corroborated fusions", statusSpan(`${fmt(ses.fusions_centromere_corroborated)} / ${fmt(ses.fusions_total)}`, (ses.fusions_centromere_corroborated || 0) > 0 ? "ok" : "unknown")]
+      );
+      if (ses.ncf_total != null) {
+        pendingRows.push(
+          ["Coupled NCF validation", `${fmt(ses.ncf_donor_centromere_supported || 0)} donor-CEN · ${fmt(ses.ncf_its_supported || 0)} ITS / ${fmt(ses.ncf_total)} NCF`],
+          ["Coupled EEJ validation", `${fmt(ses.eej_its_supported || 0)} ITS (${fmt(ses.eej_head_to_head_its_supported || 0)} H2H) · ${fmt(ses.eej_telomere_ends_supported || 0)} TEL / ${fmt(ses.eej_total)} EEJ`],
+          ["Coupled fission validation", `${fmt(ses.fissions_centric_supported || 0)} centric · ${fmt(ses.fissions_telomere_healed || 0)} TEL-healed / ${fmt(ses.fissions_total)} FIS`]
+        );
+      }
+    }
+    document.querySelector("#kv-pending tbody").innerHTML = kvRows(pendingRows);
+
+    const flat = [];
+    BRANCHES.forEach((b, idx) => {
+      const bName = `${NODES[b.parent]?.label || b.parent} → ${NODES[b.child]?.label || b.child}`;
+      for (const ev of b.events || []) {
+        flat.push({ idx, bName, kind: ev.kind, items: (ev.families || []).join(" · "), detail: ev.detail || "", ev });
+      }
+      for (const amb of b.ambiguous_characters || []) {
+        flat.push({ idx, bName, kind: "ambiguous", items: amb.character || "", detail: `Sankoff tie (parent=${amb.parent_state})`, ev: null });
+      }
+    });
+
+    const filtered = flat.filter(r =>
+      (state.eventBranchFilter === "all" || String(r.idx) === state.eventBranchFilter) &&
+      (state.eventKindFilter === "all" || r.kind === state.eventKindFilter) &&
+      matchesEvFilter(r.ev)
+    );
+    document.getElementById("event-filter-count").textContent = `${fmt(filtered.length)} / ${fmt(flat.length)}`;
+    const tbody = document.querySelector("#all-events-table tbody");
+    tbody.innerHTML = filtered.length
+      ? filtered.map(r => {
+          const k = r.kind === "wgd" || r.kind === "ambiguous" ? "warn" : (r.kind === "fission" ? "fail" : "ok");
+          const evHtml = r.kind === "ambiguous" ? `<span class="muted mono">–</span>` : evidenceBadgeHtml(r.ev);
+          return `<tr><td class="nowrap">${esc(r.bName)}</td><td>${statusSpan(r.kind, k)}</td><td class="mono">${esc(r.items.length > 80 ? r.items.slice(0, 77) + "…" : r.items)}</td><td>${evHtml}</td><td class="muted">${esc(r.detail)}</td></tr>`;
+        }).join("")
+      : `<tr><td class="empty-cell" colspan="5">No events matching filter.</td></tr>`;
+  }
+
+  function renderMsuTable() {
+    const refs = META.ref_genomes || [];
+    document.getElementById("stat-msu").textContent = `${fmt(MSUS.length)} MSUs`;
+    document.getElementById("msu-head").innerHTML =
+      `<th>MSU</th><th>Color</th><th class="num">Families</th><th class="num">Ref cols</th><th class="num">Med span</th>` +
+      refs.map(g => `<th>${esc(NODES[g]?.label || g)}</th>`).join("");
+    const pal = currentPalette();
+    const map = currentMsuMap();
+    document.querySelector("#msu-table tbody").innerHTML = MSUS.map(m => {
+      const ck = map[m.msu_id] || m.color_key || "unknown";
+      const hex = pal[ck] || UNKNOWN_COLOR;
+      return `<tr><td class="mono nowrap">${esc(m.msu_id)}</td>` +
+        `<td class="mono nowrap">${swatchSvg(hex, BAR_EDGE)} ${esc(ck)}</td>` +
+        `<td class="num">${fmt(m.n_families)}</td>` +
+        `<td class="num">${fmt(m.ref_columns)}</td>` +
+        `<td class="num">${fmt(m.median_gene_span)}</td>` +
+        refs.map(g => `<td class="mono">${esc(m.signature?.[g] || "–")}</td>`).join("") +
+        `</tr>`;
+    }).join("");
+  }
+
+  // ---------- boot & controls ----------
+  document.getElementById("top-meta").textContent =
+    `${D.dataset || "panel"} · run ${D.run_id || "–"} · frame: ${D.color_frame_label || "–"}`;
+
+  const totalAmbig = BRANCHES.reduce((a, b) => a + (b.ambiguous_characters || []).length, 0);
+  const MODULES = [
+    { id: "tree-view", label: "Unrooted Tree", status: "pass" },
+    { id: "intermediates", label: "Branch Intermediates", status: "info" },
+    { id: "nodes", label: "Nodes", status: "info" },
+    { id: "events", label: "Branch Events", status: totalAmbig > 0 ? "warn" : "pass" },
+    { id: "msu-map", label: "MSU Map", status: "info" }
+  ];
+  const navEl = document.getElementById("sidebar-nav");
+  navEl.innerHTML = MODULES.map((m, i) =>
+    `<a href="#${m.id}" data-target="${m.id}" class="${i === 0 ? "active" : ""}">${statusSvg(m.status)}<span>${esc(m.label)}</span></a>`
+  ).join("");
+  document.querySelectorAll(".mod-icon").forEach(el => {
+    const mod = MODULES.find(m => m.id === el.dataset.mod);
+    if (mod) el.innerHTML = statusSvg(mod.status);
+  });
+  function setActiveNav(id) {
+    navEl.querySelectorAll("a").forEach(a => a.classList.toggle("active", a.dataset.target === id));
+  }
+  let scrollRaf = 0;
+  function syncNav() {
+    scrollRaf = 0;
+    if (window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 24) {
+      setActiveNav(MODULES[MODULES.length - 1].id);
+      return;
+    }
+    let cur = MODULES[0].id;
+    for (const m of MODULES) {
+      const el = document.getElementById(m.id);
+      if (el && el.getBoundingClientRect().top <= 84) cur = m.id;
+    }
+    setActiveNav(cur);
+  }
+  window.addEventListener("scroll", () => { if (!scrollRaf) scrollRaf = requestAnimationFrame(syncNav); }, { passive: true });
+
+  // Branch nav & tabs
+  const branchNavHtml = BRANCHES.map((b, idx) => {
+    const title = `${NODES[b.parent]?.label || b.parent} → ${NODES[b.child]?.label || b.child}`;
+    const sub = b.coupled_summary_label
+      ? `${b.summary_label} ⟨${b.coupled_summary_label}⟩`
+      : b.summary_label;
+    return `<button type="button" data-bidx="${idx}" class="${idx === 0 ? "active" : ""}"><span>${esc(title)}</span><span class="bsub">${esc(sub)}</span></button>`;
+  }).join("");
+  document.getElementById("branch-nav").innerHTML = branchNavHtml;
+  document.getElementById("branch-tabs").innerHTML = BRANCHES.map((b, idx) => {
+    const title = `${NODES[b.parent]?.label || b.parent} → ${NODES[b.child]?.label || b.child}`;
+    return `<button type="button" class="btn${idx === 0 ? " active" : ""}" data-bidx="${idx}">${esc(title)}</button>`;
+  }).join("");
+  document.getElementById("branch-nav").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-bidx]");
+    if (btn) selectBranch(Number(btn.dataset.bidx), true);
+  });
+  document.getElementById("branch-tabs").addEventListener("click", e => {
+    const btn = e.target.closest("button[data-bidx]");
+    if (btn) selectBranch(Number(btn.dataset.bidx), false);
+  });
+  document.getElementById("tree-svg-host").addEventListener("click", e => {
+    if (treeClickSuppressed) {
+      treeClickSuppressed = false;
+      return;
+    }
+    const g = e.target.closest("[data-branch]");
+    if (g) selectBranch(Number(g.getAttribute("data-branch")), true);
+  });
+
+  // Selectors
+  document.getElementById("ctrl-center").innerHTML = realNodes.map(n =>
+    `<option value="${esc(n.node_id)}"${n.node_id === state.center ? " selected" : ""}>${esc(n.label)} (${esc(n.kind)})</option>`
+  ).join("");
+  const frameNames = Object.keys(D.color_frames || { primary: {} });
+  document.getElementById("ctrl-frame").innerHTML = frameNames.map(fn => {
+    const lbl = fn === "primary" ? (D.color_frame_label || "Primary") : (fn === "msu" ? `MSU (${MSUS.length})` : `${fn} ancestor`);
+    return `<option value="${esc(fn)}">${esc(lbl)}</option>`;
+  }).join("");
+  document.getElementById("event-branch-filter").innerHTML =
+    `<option value="all">All branches</option>` +
+    BRANCHES.map((b, idx) => `<option value="${idx}">${esc(NODES[b.parent]?.label || b.parent)} → ${esc(NODES[b.child]?.label || b.child)}</option>`).join("");
+
+  document.getElementById("ctrl-center").addEventListener("change", e => { state.center = e.target.value; renderUnrootedTree(); });
+  document.getElementById("ctrl-frame").addEventListener("change", e => {
+    state.frame = e.target.value;
+    renderUnrootedTree();
+    renderFilmstrip();
+    renderMsuTable();
+  });
+  document.getElementById("ctrl-inter").addEventListener("change", e => { state.showIntermediates = e.target.checked; renderUnrootedTree(); });
+  document.getElementById("ctrl-hi").addEventListener("change", e => { state.highlightChanged = e.target.checked; renderUnrootedTree(); renderFilmstrip(); });
+  document.getElementById("ctrl-ev").addEventListener("change", e => { state.showEvidence = e.target.checked; renderUnrootedTree(); renderFilmstrip(); });
+  document.getElementById("event-branch-filter").addEventListener("change", e => { state.eventBranchFilter = e.target.value; renderEventsSection(); });
+  document.getElementById("event-kind-filter").addEventListener("change", e => { state.eventKindFilter = e.target.value; renderEventsSection(); });
+  document.getElementById("event-ev-filter").addEventListener("change", e => { state.eventEvFilter = e.target.value; renderEventsSection(); });
+  document.getElementById("btn-export-svg").addEventListener("click", () => {
+    const svgEl = document.getElementById("unrooted-svg");
+    if (!svgEl) return;
+    const viewport = svgEl.querySelector("#tree-viewport");
+    const transform = viewport ? viewport.getAttribute("transform") : null;
+    if (viewport) viewport.removeAttribute("transform");
+    const blob = new Blob([svgEl.outerHTML], { type: "image/svg+xml;charset=utf-8" });
+    if (viewport && transform != null) viewport.setAttribute("transform", transform);
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `karyotype_evolution_${state.center}.svg`;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  initTreeZoomPan();
+  renderUnrootedTree();
+  renderFilmstrip();
+  renderNodeTable();
+  renderEventsSection();
+  renderMsuTable();
+})();
+</script>
+</body>
+</html>

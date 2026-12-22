@@ -1,0 +1,125 @@
+{
+  "taxa": {
+    "H_annuus": {
+      "n_raw_markers": 1412,
+      "n_final_loci": 1412,
+      "n_chr": 17,
+      "bin_cm": 1.0
+    },
+    "H_argophyllus": {
+      "n_raw_markers": 1435,
+      "n_final_loci": 968,
+      "n_chr": 17,
+      "chromosomes": [
+        "Arg01.00",
+        "Arg02.00",
+        "Arg03.00",
+        "Arg04.00",
+        "Arg05.00",
+        "Arg06.15",
+        "Arg07.40",
+        "Arg08.00",
+        "Arg09.00",
+        "Arg10.00",
+        "Arg11.00",
+        "Arg12.16",
+        "Arg13.00",
+        "Arg14.00",
+        "Arg15.00",
+        "Arg16.12",
+        "Arg17.00"
+      ]
+    },
+    "H_niveus": {
+      "n_raw_markers": 1087,
+      "n_final_loci": 821,
+      "n_chr": 17,
+      "chromosomes": [
+        "Niv01.00",
+        "Niv02.00",
+        "Niv03.00",
+        "Niv04.13",
+        "Niv05.00",
+        "Niv06.15",
+        "Niv07.40",
+        "Niv08.00",
+        "Niv09.00",
+        "Niv10.00",
+        "Niv11.00",
+        "Niv12.16",
+        "Niv13.00",
+        "Niv14.00",
+        "Niv15.00",
+        "Niv16.17",
+        "Niv17.00"
+      ]
+    },
+    "H_petiolaris_pet": {
+      "n_raw_markers": 13335,
+      "n_final_loci": 2697,
+      "n_chr": 17,
+      "chromosomes": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07.4",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P12.16",
+        "P13",
+        "P14",
+        "P15",
+        "P16.17",
+        "P17"
+      ]
+    },
+    "H_petiolaris_fal": {
+      "n_raw_markers": 8179,
+      "n_final_loci": 1896,
+      "n_chr": 17,
+      "chromosomes": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06.16",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12.15",
+        "F13",
+        "F14",
+        "F15",
+        "F16",
+        "F17"
+      ]
+    }
+  },
+  "pair_hits": {
+    "H_annuus__H_annuus": 4202,
+    "H_annuus__H_argophyllus": 2877,
+    "H_annuus__H_niveus": 2434,
+    "H_annuus__H_petiolaris_fal": 4948,
+    "H_annuus__H_petiolaris_pet": 6600,
+    "H_argophyllus__H_argophyllus": 3894,
+    "H_argophyllus__H_niveus": 2958,
+    "H_argophyllus__H_petiolaris_fal": 4858,
+    "H_argophyllus__H_petiolaris_pet": 6116,
+    "H_niveus__H_niveus": 3113,
+    "H_niveus__H_petiolaris_fal": 4418,
+    "H_niveus__H_petiolaris_pet": 5583,
+    "H_petiolaris_fal__H_petiolaris_fal": 12927,
+    "H_petiolaris_fal__H_petiolaris_pet": 13550,
+    "H_petiolaris_pet__H_petiolaris_pet": 20489
+  },
+  "bin_cm": 1.0,
+  "neighbor_bins": 1
+}

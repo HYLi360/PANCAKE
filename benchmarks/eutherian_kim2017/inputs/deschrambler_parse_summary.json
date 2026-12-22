@@ -1,0 +1,52 @@
+{
+  "EUT": {
+    "n_racf": 32,
+    "n_sfs": 2404,
+    "n_sf_adjs": 2372,
+    "n_inter_hg19_chr_adjs": 10,
+    "n_merged_blocks": 148
+  },
+  "BOR": {
+    "n_racf": 34,
+    "n_sfs": 2213,
+    "n_sf_adjs": 2179,
+    "n_inter_hg19_chr_adjs": 8,
+    "n_merged_blocks": 146
+  },
+  "EUA": {
+    "n_racf": 33,
+    "n_sfs": 1646,
+    "n_sf_adjs": 1613,
+    "n_inter_hg19_chr_adjs": 5,
+    "n_merged_blocks": 145
+  },
+  "SIM": {
+    "n_racf": 33,
+    "n_sfs": 618,
+    "n_sf_adjs": 585,
+    "n_inter_hg19_chr_adjs": 2,
+    "n_merged_blocks": 109
+  },
+  "CAT": {
+    "n_racf": 33,
+    "n_sfs": 508,
+    "n_sf_adjs": 475,
+    "n_inter_hg19_chr_adjs": 0,
+    "n_merged_blocks": 83
+  },
+  "GAP": {
+    "n_racf": 30,
+    "n_sfs": 301,
+    "n_sf_adjs": 271,
+    "n_inter_hg19_chr_adjs": 0,
+    "n_merged_blocks": 66
+  },
+  "HUC": {
+    "n_racf": 35,
+    "n_sfs": 174,
+    "n_sf_adjs": 139,
+    "n_inter_hg19_chr_adjs": 0,
+    "n_merged_blocks": 43
+  },
+  "grch37_protein_coding_genes": 19361
+}

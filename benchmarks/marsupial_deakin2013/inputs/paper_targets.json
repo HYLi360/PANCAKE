@@ -1,0 +1,363 @@
+{
+  "paper": {
+    "citation": "Deakin JE et al. (2013) BMC Evolutionary Biology 13:258",
+    "doi": "10.1186/1471-2148-13-258",
+    "pmcid": "PMC4222502"
+  },
+  "ancestral_marsupial_karyotype": {
+    "M1": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "M2": [
+      "C8",
+      "C7",
+      "C9"
+    ],
+    "M3": [
+      "C10",
+      "C12",
+      "C11"
+    ],
+    "M4": [
+      "C13",
+      "C14"
+    ],
+    "M5": [
+      "C15",
+      "C16"
+    ],
+    "M6": [
+      "C17",
+      "C18"
+    ],
+    "MX": [
+      "C19"
+    ]
+  },
+  "segment_to_ancestral_chr": {
+    "C1": "M1",
+    "C2": "M1",
+    "C3": "M1",
+    "C4": "M1",
+    "C5": "M1",
+    "C6": "M1",
+    "C8": "M2",
+    "C7": "M2",
+    "C9": "M2",
+    "C10": "M3",
+    "C12": "M3",
+    "C11": "M3",
+    "C13": "M4",
+    "C14": "M4",
+    "C15": "M5",
+    "C16": "M5",
+    "C17": "M6",
+    "C18": "M6",
+    "C19": "MX"
+  },
+  "ancestral_inter_segment_adjacencies": [
+    {
+      "anc_chr": "M1",
+      "seg1": "C1",
+      "seg2": "C2"
+    },
+    {
+      "anc_chr": "M1",
+      "seg1": "C2",
+      "seg2": "C3"
+    },
+    {
+      "anc_chr": "M1",
+      "seg1": "C3",
+      "seg2": "C4"
+    },
+    {
+      "anc_chr": "M1",
+      "seg1": "C4",
+      "seg2": "C5"
+    },
+    {
+      "anc_chr": "M1",
+      "seg1": "C5",
+      "seg2": "C6"
+    },
+    {
+      "anc_chr": "M2",
+      "seg1": "C8",
+      "seg2": "C7"
+    },
+    {
+      "anc_chr": "M2",
+      "seg1": "C7",
+      "seg2": "C9"
+    },
+    {
+      "anc_chr": "M3",
+      "seg1": "C10",
+      "seg2": "C12"
+    },
+    {
+      "anc_chr": "M3",
+      "seg1": "C12",
+      "seg2": "C11"
+    },
+    {
+      "anc_chr": "M4",
+      "seg1": "C13",
+      "seg2": "C14"
+    },
+    {
+      "anc_chr": "M5",
+      "seg1": "C15",
+      "seg2": "C16"
+    },
+    {
+      "anc_chr": "M6",
+      "seg1": "C17",
+      "seg2": "C18"
+    }
+  ],
+  "extant_segment_maps": {
+    "Monodelphis_domestica": {
+      "diploid_2n": 18,
+      "chromosomes": {
+        "1": [
+          "C8",
+          "C7",
+          "C9"
+        ],
+        "2": [
+          "C13",
+          "C14"
+        ],
+        "3": [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "4": [
+          "C12",
+          "C11"
+        ],
+        "5": [
+          "C17",
+          "C18"
+        ],
+        "6": [
+          "C2",
+          "C1",
+          "C3"
+        ],
+        "7": [
+          "C10",
+          "C12"
+        ],
+        "8": [
+          "C15",
+          "C16"
+        ],
+        "X": [
+          "C19"
+        ]
+      },
+      "rearrangements_from_M": [
+        "M1 fission between C3 and C4 -> Chr6 (C1-C3) + Chr3 (C4-C6)",
+        "M3 fission within C12 -> Chr7 (C10+C12a) + Chr4 (C12b+C11)"
+      ]
+    },
+    "Notamacropus_eugenii": {
+      "diploid_2n": 16,
+      "chromosomes": {
+        "1": [
+          "C1",
+          "C8",
+          "C9"
+        ],
+        "2": [
+          "C13",
+          "C14"
+        ],
+        "3": [
+          "C2",
+          "C3",
+          "C15",
+          "C16"
+        ],
+        "4": [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "5": [
+          "C12",
+          "C11"
+        ],
+        "6": [
+          "C18",
+          "C10"
+        ],
+        "7": [
+          "C17",
+          "C7"
+        ],
+        "X": [
+          "C19"
+        ]
+      },
+      "rearrangements_from_M": [
+        "M1 split into C1 (Chr1p), C2-C3 (Chr3p), C4-C6 (Chr4)",
+        "M2 split: C7 translocated to Chr7q; C8+C9 fused with C1 on Chr1",
+        "M3 fission between C10 and C12 -> Chr6q (C10) + Chr5 (C12+C11)",
+        "M6 fission between C17 and C18 -> Chr7p (C17) + Chr6p (C18)",
+        "4 inter-chromosomal fusions: C1+C8/C9 (Chr1), C2/C3+C15/C16 (Chr3), C18+C10 (Chr6), C17+C7 (Chr7)"
+      ]
+    },
+    "Sminthopsis_crassicaudata": {
+      "diploid_2n": 14,
+      "chromosomes": {
+        "1": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6"
+        ],
+        "2": [
+          "C8",
+          "C7",
+          "C9"
+        ],
+        "3": [
+          "C10",
+          "C12",
+          "C11"
+        ],
+        "4": [
+          "C13",
+          "C14"
+        ],
+        "5": [
+          "C15",
+          "C16"
+        ],
+        "6": [
+          "C17",
+          "C18"
+        ],
+        "X": [
+          "C19"
+        ]
+      },
+      "rearrangements_from_M": [
+        "Retains all 7 ancestral 2n=14 chromosomes; intrachromosomal rearrangements in M1 (C2-C1a-C4a-C3-C1b-C4b-C5-C6)"
+      ]
+    },
+    "Trichosurus_vulpecula": {
+      "diploid_2n": 20,
+      "note": "Additional file 2 draws 9 autosomes + X (2n=20) with a label typo '2n=18'.",
+      "rearrangements_from_M": [
+        "M4 fission separating C13 and C14 (explicitly discussed in Deakin 2013)",
+        "Fusion of C10 (from M3) with C14 (from M4)",
+        "M1 fission into C1-C2 and C3-C6",
+        "M2 fission into C8-C7 and C9",
+        "M3 fission into C10 and C12-C11"
+      ]
+    },
+    "Sarcophilus_harrisii": {
+      "diploid_2n": 14,
+      "note": "2n=14 ancestral karyotype (Dasyuridae); Chr1/Chr2 numbering swapped vs M1/M2 in some references, verified empirically from RefSeq.",
+      "rearrangements_from_M": [
+        "Retains all 7 ancestral 2n=14 chromosomes"
+      ]
+    },
+    "Dromiciops_gliroides": {
+      "diploid_2n": 14,
+      "rearrangements_from_M": [
+        "Basal Australidelphia (Microbiotheria), 2n=14"
+      ]
+    },
+    "Gracilinanus_agilis": {
+      "diploid_2n": 14,
+      "rearrangements_from_M": [
+        "Ameridelphia (Didelphimorphia), 2n=14"
+      ]
+    }
+  },
+  "node_targets": {
+    "Marsupialia": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Deakin et al. 2013 Fig. 9A (6 autosomes + X)"
+    },
+    "Australidelphia": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Deakin et al. 2013 (basal 2n=14)"
+    },
+    "Eometatheria": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Deakin et al. 2013 (2n=14)"
+    },
+    "Dasyuridae": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Deakin et al. 2013 (2n=14)"
+    },
+    "Ameridelphia": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Deakin et al. 2013 (2n=14 vs Mdo 2n=18)"
+    },
+    "Diprotodontia": {
+      "n_chr": 7,
+      "diploid_2n": 14,
+      "source": "Ancestral Diprotodontia prior to Meu/Tvu fissions"
+    },
+    "Theria": {
+      "n_chr": 19,
+      "diploid_2n": 38,
+      "source": "Deakin et al. 2013 Fig. 9B (putative 2n=38 / 19 haploid)"
+    }
+  },
+  "fish_map_summary": {
+    "total_gene_entries": 411,
+    "unique_symbols": 407,
+    "by_wallaby_chr": {
+      "1": 65,
+      "2": 89,
+      "3": 83,
+      "4": 40,
+      "6": 35,
+      "7": 17,
+      "X": 82
+    },
+    "by_conserved_segment": {
+      "C1": 15,
+      "C10": 25,
+      "C13": 55,
+      "C14": 25,
+      "C15": 19,
+      "C16": 32,
+      "C17": 7,
+      "C18": 10,
+      "C19": 82,
+      "C2": 12,
+      "C3": 20,
+      "C4": 16,
+      "C5": 17,
+      "C6": 7,
+      "C7": 10,
+      "C8": 10,
+      "C9": 40,
+      "Meu2p": 9
+    },
+    "note": "Wallaby Chr 5 (C11+C12) was mapped in Deakin et al. 2008 and omitted from S1.xls; C11/C12 are evaluated via complete painting-segment boxes (opossum Chr4+Chr7 / wallaby Chr5)."
+  }
+}

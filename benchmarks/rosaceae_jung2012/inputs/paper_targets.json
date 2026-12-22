@@ -1,0 +1,67 @@
+{
+  "paper": "Jung et al. 2012 BMC Genomics 13:129",
+  "n_ancestral_chromosomes": 9,
+  "n_cars": 49,
+  "n_cars_in_figure4": 24,
+  "n_three_way_ors": 1399,
+  "table4_break_totals": {
+    "Mdo": 158,
+    "Ppe": 91,
+    "Fve": 127
+  },
+  "table4_break_average_per_10mb": {
+    "Mdo": 3.0,
+    "Ppe": 4.2,
+    "Fve": 6.4
+  },
+  "reported_events": {
+    "Fragaria": {
+      "fission_min": 5,
+      "fusion_min": 7
+    },
+    "Prunus": {
+      "fission_min": 3,
+      "fusion_min": 4
+    },
+    "Malus": {
+      "fission": 7,
+      "fusion": 9,
+      "wgd": 1
+    }
+  },
+  "reference_audit": {
+    "status": "audited_and_revised",
+    "adopted_from": "Jung et al. 2012 BMC Genomics 13:129 (PMC3368713)",
+    "n_ancestral_chromosomes_status": "verified_with_structural_revision",
+    "ark9_revision_note": "Adopted from Jung et al. 2012 (n=9) with two structural corrections supported by Gillenia trifoliata x=9 assembly (Ireland et al. 2021, Horticulture Research 8:233, PMC8644841) and internal contradiction in Jung Fig. 4: (1) merge Jung A6 (6c) and A8 (7a+7b) into ARK6 (= Gillenia Chr05 = Malus 4/12/14); (2) separate Jung A1[1c] (ARK2 = Pp01 lower = Malus 8/15) from A1[8,a,8b] (ARK9 = Pp08 = Malus 5/10+3/11).",
+    "n_cars_49_status": "ambiguous_diagnostic_only",
+    "table4_breaks_status": "refuted_assembly_artifact_diagnostic_only",
+    "table4_refutation_citations": [
+      "Edger et al. 2018 GigaScience 7:gix124 (F. vesca v4.0)",
+      "Darwish et al. 2015 BMC Genomics 16:29 (F. vesca v2.0)",
+      "Daccord et al. 2017 Nature Genetics 49:1099-1106 (Malus GDDH13)"
+    ],
+    "table_s1_fve_coord_status": "mismatch_beta_FvH4_vs_RefSeq_FraVesHawaii_1_0",
+    "table_s1_mdo_coord_status": "verified_exact_MalDomGD1_0",
+    "reported_events_malus_status": "internal_arithmetic_contradiction_fig4_10chr_pre_wgd",
+    "independent_reference_summary": {
+      "rbh_markers": {
+        "n_rbh_fve_ppe": 15101,
+        "n_rbh_3way_fpv": 10988,
+        "n_rbh_fp_with_mdo": 12478,
+        "n_rbh_fp_with_2mdo_diffchr": 4718,
+        "n_markers": 766,
+        "n_marker_genes": 11895,
+        "n_markers_with_vvi": 683,
+        "n_markers_with_mdo1": 696,
+        "n_markers_with_mdo2": 479,
+        "n_markers_ark9_labeled": 737
+      },
+      "curated_wgd_dcs": {
+        "n_canonical_wgd_pairs": 565,
+        "n_excluded_non_canonical_pairs": 170,
+        "n_pairs_both_with_mdo_genes": 551
+      }
+    }
+  }
+}

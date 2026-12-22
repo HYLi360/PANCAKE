@@ -1,0 +1,125 @@
+{
+  "paper": {
+    "citation": "Damas J, Kim J, Farre M, Griffin DK, Larkin DM (2018). Reconstruction of avian ancestral karyotypes reveals differences in the evolutionary history of macro- and microchromosomes. Genome Biology 19:155.",
+    "doi": "10.1186/s13059-018-1544-8",
+    "pmcid": "PMC6173868",
+    "reference_species": "Taeniopygia_guttata",
+    "method": "DESCHRAMBLER (100 Kbp syntenic fragments) + outgroup/descendant RACF ordering",
+    "n_species_paper": 31,
+    "n_birds_paper": 27,
+    "n_chrom_birds_paper": 7,
+    "n_scaffold_birds_paper": 20,
+    "n_outgroups_paper": 4
+  },
+  "table1_ancestors_jarvis_tent": {
+    "AVI": {"name": "Avian", "racfs": 79, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 790916.41, "coverage_pct": 77.51, "n_sfs": 3488, "age_mya": 100.5},
+    "NEO": {"name": "Neognathae", "racfs": 54, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 806245.38, "coverage_pct": 79.01, "n_sfs": 3443, "age_mya": 87.4},
+    "NEA": {"name": "Neoavian", "racfs": 56, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 831511.32, "coverage_pct": 81.48, "n_sfs": 3440, "age_mya": 68.0},
+    "PAS": {"name": "Passerea", "racfs": 89, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 840780.94, "coverage_pct": 82.39, "n_sfs": 3464, "age_mya": 66.8},
+    "TAG": {"name": "Telluraves & Aequornithia & Gruae", "racfs": 75, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 886361.18, "coverage_pct": 86.86, "n_sfs": 3235, "age_mya": 65.6},
+    "TAE": {"name": "Telluraves & Aequornithia", "racfs": 68, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 916263.77, "coverage_pct": 89.79, "n_sfs": 2979, "age_mya": 64.3},
+    "TEL": {"name": "Telluraves", "racfs": 53, "curated_autosomes": 27, "curated_total_incl_Z": 28, "length_kbp": 957749.67, "coverage_pct": 93.86, "n_sfs": 2424, "age_mya": 62.3},
+    "EUF": {"name": "Eufalconimorphae", "racfs": 46, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 981131.47, "coverage_pct": 96.15, "n_sfs": 1775, "age_mya": 58.8},
+    "PSI": {"name": "Psittacopasserae", "racfs": 65, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 986045.69, "coverage_pct": 96.63, "n_sfs": 1698, "age_mya": 53.4},
+    "PAE": {"name": "Passeriformes", "racfs": 64, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 996905.97, "coverage_pct": 97.69, "n_sfs": 1435, "age_mya": 30.8},
+    "PAR": {"name": "Passeri", "racfs": 50, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 1002337.45, "coverage_pct": 98.22, "n_sfs": 1031, "age_mya": 22.7},
+    "PPA": {"name": "Passeroidea & Paroidea", "racfs": 54, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 1005719.08, "coverage_pct": 98.56, "n_sfs": 981, "age_mya": 19.5},
+    "PAO": {"name": "Passeroidea", "racfs": 49, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 1009242.62, "coverage_pct": 98.90, "n_sfs": 792, "age_mya": 13.5},
+    "ETF": {"name": "Estrildidae & Thraupidae & Fringillidae", "racfs": 51, "curated_autosomes": 28, "curated_total_incl_Z": 29, "length_kbp": 1011702.12, "coverage_pct": 99.14, "n_sfs": 689, "age_mya": 9.9}
+  },
+  "table2_avi_chromosomes": {
+    "1":  {"length_mbp": 151.05, "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.20, "obs_minus_exp_ebr": -7, "first_rearranged": "EUF_fission_1_1A", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "2":  {"length_mbp": 126.80, "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.18, "obs_minus_exp_ebr": -8, "first_rearranged": "NEO", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "3":  {"length_mbp": 89.44,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.14, "obs_minus_exp_ebr": -9, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "4":  {"length_mbp": 56.83,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.28, "obs_minus_exp_ebr": 2,  "first_rearranged": "NEA", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "4A": {"length_mbp": 16.17,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.37, "obs_minus_exp_ebr": 2,  "first_rearranged": "PAE", "intact_all_ancestors": false, "single_anolis_intact": true},
+    "5":  {"length_mbp": 51.05,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.24, "obs_minus_exp_ebr": 0,  "first_rearranged": "TEL", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "6":  {"length_mbp": 30.27,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.13, "obs_minus_exp_ebr": -3, "first_rearranged": "PPA", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "7":  {"length_mbp": 32.92,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.24, "obs_minus_exp_ebr": 0,  "first_rearranged": "NEO", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "8":  {"length_mbp": 21.98,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.09, "obs_minus_exp_ebr": -3, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "9":  {"length_mbp": 22.93,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.13, "obs_minus_exp_ebr": -2, "first_rearranged": "PAE", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "10": {"length_mbp": 16.99,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.06, "obs_minus_exp_ebr": -3, "first_rearranged": "PAO", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "11": {"length_mbp": 17.39,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.46, "obs_minus_exp_ebr": 4,  "first_rearranged": "PAE", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "12": {"length_mbp": 17.26,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.23, "obs_minus_exp_ebr": 0,  "first_rearranged": "NEA", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "13": {"length_mbp": 13.84,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.29, "obs_minus_exp_ebr": 1,  "first_rearranged": "NEO", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "14": {"length_mbp": 11.98,  "damas_s4_class": "micro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.34, "obs_minus_exp_ebr": 2,  "first_rearranged": "NEO", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "15": {"length_mbp": 11.73,  "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.26, "obs_minus_exp_ebr": 1, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "17": {"length_mbp": 9.66,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.00, "obs_minus_exp_ebr": -2, "first_rearranged": "none", "intact_all_ancestors": true, "single_anolis_intact": true},
+    "18": {"length_mbp": 8.79,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.57, "obs_minus_exp_ebr": 3, "first_rearranged": "PAE", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "19": {"length_mbp": 8.90,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.22, "obs_minus_exp_ebr": 0, "first_rearranged": "none", "intact_all_ancestors": true, "single_anolis_intact": false},
+    "20": {"length_mbp": 10.91,  "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.28, "obs_minus_exp_ebr": 1, "first_rearranged": "PAE", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "21": {"length_mbp": 4.15,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.72, "obs_minus_exp_ebr": 2, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": true},
+    "22": {"length_mbp": 2.03,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.00, "obs_minus_exp_ebr": 0, "first_rearranged": "none", "intact_all_ancestors": true, "single_anolis_intact": false},
+    "23": {"length_mbp": 2.97,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.67, "obs_minus_exp_ebr": 2, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": true},
+    "24": {"length_mbp": 4.57,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 0.66, "obs_minus_exp_ebr": 2, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": true},
+    "26": {"length_mbp": 2.91,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 1.72, "obs_minus_exp_ebr": 5, "first_rearranged": "PSI", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "27": {"length_mbp": 2.10,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 1.43, "obs_minus_exp_ebr": 3, "first_rearranged": "PAR", "intact_all_ancestors": false, "single_anolis_intact": false},
+    "28": {"length_mbp": 2.63,   "damas_s4_class": "micro", "damas_fig4_group": "smaller", "ebr_per_mbp": 3.05, "obs_minus_exp_ebr": 8, "first_rearranged": "TAE", "intact_all_ancestors": false, "single_anolis_intact": true},
+    "Z":  {"length_mbp": 42.67,  "damas_s4_class": "macro", "damas_fig4_group": "larger", "ebr_per_mbp": 0.61, "obs_minus_exp_ebr": 16, "first_rearranged": "NEO", "intact_all_ancestors": false, "single_anolis_intact": false}
+  },
+  "table_s9_branch_ebr_rates": [
+    {"parent": "AVI", "child": "NEO", "my": 13.1, "ebrs": 19, "rate": 1.45, "fdr_p": 0.277},
+    {"parent": "NEO", "child": "NEA", "my": 19.4, "ebrs": 8,  "rate": 0.41, "fdr_p": 0.006},
+    {"parent": "NEA", "child": "PAS", "my": 1.2,  "ebrs": 6,  "rate": 5.00, "fdr_p": 0.000161},
+    {"parent": "PAS", "child": "TAG", "my": 1.2,  "ebrs": 1,  "rate": 0.83, "fdr_p": 0.031},
+    {"parent": "TAG", "child": "TAE", "my": 1.3,  "ebrs": 0,  "rate": 0.00, "fdr_p": 0.002},
+    {"parent": "TAE", "child": "TEL", "my": 2.0,  "ebrs": 2,  "rate": 1.00, "fdr_p": 0.057},
+    {"parent": "TEL", "child": "EUF", "my": 3.5,  "ebrs": 14, "rate": 3.71, "fdr_p": 0.005},
+    {"parent": "EUF", "child": "PSI", "my": 5.4,  "ebrs": 6,  "rate": 1.11, "fdr_p": 0.081},
+    {"parent": "PSI", "child": "PAE", "my": 22.6, "ebrs": 47, "rate": 2.08, "fdr_p": 0.882},
+    {"parent": "PAE", "child": "PAR", "my": 8.1,  "ebrs": 29, "rate": 3.58, "fdr_p": 0.006},
+    {"parent": "PAR", "child": "PPA", "my": 3.2,  "ebrs": 1,  "rate": 0.31, "fdr_p": 0.005},
+    {"parent": "PPA", "child": "PAO", "my": 6.0,  "ebrs": 14, "rate": 2.33, "fdr_p": 0.561},
+    {"parent": "PAO", "child": "ETF", "my": 4.6,  "ebrs": 8,  "rate": 1.74, "fdr_p": 0.581},
+    {"parent": "ETF", "child": "Taeniopygia_guttata", "my": 9.9, "ebrs": 46, "rate": 4.65, "fdr_p": 0.000284}
+  ],
+  "key_evolutionary_events": [
+    {
+      "id": "euf_avi1_fission",
+      "branch": "TEL -> EUF",
+      "description": "Fission of ancestral AVI1 (homologous to chicken/ostrich/duck/pigeon chr1) into two chromosomes 1 and 1A in Eufalconimorphae (falcon, budgerigar, flycatcher, zebra finch) — the sole interchromosomal event along the AVI->zebra finch backbone.",
+      "ancestral_state": "single AVI1 CAR (Gallus chr1, Struthio chr1, Anas chr1, Columba chr1)",
+      "derived_state": "split into chr1 + chr1A in EUF and descendants (Taeniopygia 1 & 1A, Ficedula 1 & 1A)"
+    },
+    {
+      "id": "gallus_chr4_fusion",
+      "branch": "Galliformes -> Gallus_gallus",
+      "description": "Fusion of ancestral AVI4 and AVI4A into Gallus gallus chr4 (kept separate as 4 and 4A in ostrich, duck, turkey, pigeon, zebra finch, flycatcher).",
+      "ancestral_state": "separate AVI4 and AVI4A CARs at AVI, NEO, NEA",
+      "derived_state": "fused on Gallus_gallus chr4"
+    },
+    {
+      "id": "meleagris_chr2_fission",
+      "branch": "Galliformes -> Meleagris_gallopavo",
+      "description": "Fission of ancestral AVI2 (chicken chr2) into two chromosomes in turkey (Meleagris gallopavo chr3 and chr6).",
+      "ancestral_state": "single AVI2 CAR at AVI, NEO, Galliformes",
+      "derived_state": "split across two chromosomes in Meleagris_gallopavo"
+    },
+    {
+      "id": "falcon_fusions",
+      "branch": "EUF -> Falco_peregrinus",
+      "description": "Extensive lineage-specific interchromosomal fusions in Peregrine falcon (2n=50 vs ancestral 2n~80), fusing multiple ancestral macro- and microchromosomes.",
+      "ancestral_state": "separate AVI macro and micro CARs at EUF",
+      "derived_state": "fused into 23 assembled chromosomes in Falco_peregrinus"
+    },
+    {
+      "id": "budgerigar_rearrangements",
+      "branch": "PSI -> Melopsittacus_undulatus",
+      "description": "Lineage-specific interchromosomal rearrangements/fusions in Psittaciformes (budgerigar 2n=58 vs ancestral 2n~80).",
+      "ancestral_state": "separate AVI macro and micro CARs at PSI",
+      "derived_state": "rearranged/fused in Melopsittacus_undulatus"
+    },
+    {
+      "id": "intact_micro_avi17_19_22",
+      "branch": "AVI -> ETF",
+      "description": "Avian ancestor microchromosomes AVI17, AVI19, and AVI22 remained completely intact across all 14 reconstructed ancestors (~92 MY).",
+      "ancestral_state": "single intact synteny block each for AVI17, AVI19, AVI22",
+      "derived_state": "preserved across AVI..ETF"
+    },
+    {
+      "id": "micro_vs_macro_tempo",
+      "branch": "AVI -> PAR",
+      "description": "Macrochromosomes (AVI1-14+Z) began rearranging early (NEO 89 Mya, NEA 68 Mya), whereas smaller microchromosomes (AVI15-27) remained intact until PSI (55 Mya) and underwent rapid intrachromosomal rearrangements in PAE/PAR/zebra finch."
+    }
+  ]
+}

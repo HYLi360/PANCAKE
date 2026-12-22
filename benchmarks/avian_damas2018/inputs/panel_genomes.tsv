@@ -1,0 +1,21 @@
+label	common_name	clade	assembly_type	paper_accession	refseq_accession	shared	n_sequences	n_genes	bed	protein
+Struthio_camelus	Ostrich	Palaeognathae	chromosome	GCA_000698965.1	GCF_040807025.1	False	41	17015	avian_damas2018/beds/Struthio_camelus.bed	avian_damas2018/proteomes/Struthio_camelus.faa
+Gallus_gallus	Chicken	Galloanserae	chromosome	GCA_000002315.2	GCF_016699485.2	True	41	17446	shared_vertebrates/beds/Gallus_gallus.bed	shared_vertebrates/proteomes/Gallus_gallus.faa
+Meleagris_gallopavo	Turkey	Galloanserae	chromosome	GCA_000146605.1	GCF_905368555.1	False	36	16158	avian_damas2018/beds/Meleagris_gallopavo.bed	avian_damas2018/proteomes/Meleagris_gallopavo.faa
+Anas_platyrhynchos	Pekin duck	Galloanserae	chromosome	GCA_000355885.1	GCF_047663525.1	False	41	17242	avian_damas2018/beds/Anas_platyrhynchos.bed	avian_damas2018/proteomes/Anas_platyrhynchos.faa
+Columba_livia	Rock pigeon	Columbiformes	chromosome	GCA_001887795.1	GCF_036013475.1	False	41	16063	avian_damas2018/beds/Columba_livia.bed	avian_damas2018/proteomes/Columba_livia.faa
+Charadrius_vociferus	Killdeer	Charadriiformes	scaffold	GCA_000708025.2	GCF_000708025.1	False	511	13356	avian_damas2018/beds/Charadrius_vociferus.bed	avian_damas2018/proteomes/Charadrius_vociferus.faa
+Aptenodytes_forsteri	Emperor penguin	Aequornithes	scaffold	GCA_000699145.1	GCF_000699145.1	False	409	13886	avian_damas2018/beds/Aptenodytes_forsteri.bed	avian_damas2018/proteomes/Aptenodytes_forsteri.faa
+Egretta_garzetta	Little egret	Aequornithes	scaffold	GCA_000687185.1	GCF_000687185.1	False	568	13073	avian_damas2018/beds/Egretta_garzetta.bed	avian_damas2018/proteomes/Egretta_garzetta.faa
+Haliaeetus_leucocephalus	Bald eagle	Accipitriformes	scaffold	GCA_000737465.1	GCF_000737465.1	False	246	14609	avian_damas2018/beds/Haliaeetus_leucocephalus.bed	avian_damas2018/proteomes/Haliaeetus_leucocephalus.faa
+Falco_peregrinus	Peregrine falcon	Falconiformes	chromosome	GCA_001887755.1	GCF_023634155.1	False	23	15481	avian_damas2018/beds/Falco_peregrinus.bed	avian_damas2018/proteomes/Falco_peregrinus.faa
+Melopsittacus_undulatus	Budgerigar	Psittaciformes	chromosome	GCA_000238935.1	GCF_012275295.1	False	32	15583	avian_damas2018/beds/Melopsittacus_undulatus.bed	avian_damas2018/proteomes/Melopsittacus_undulatus.faa
+Manacus_vitellinus	Golden-collared manakin	Passeriformes_suboscine	scaffold	GCA_000692015.2	GCF_001715985.3	False	156	13656	avian_damas2018/beds/Manacus_vitellinus.bed	avian_damas2018/proteomes/Manacus_vitellinus.faa
+Ficedula_albicollis	Collared flycatcher	Passeriformes_oscine	chromosome	GCA_000247815.2	GCF_000247815.1	False	33	13913	avian_damas2018/beds/Ficedula_albicollis.bed	avian_damas2018/proteomes/Ficedula_albicollis.faa
+Corvus_brachyrhynchos	American crow	Passeriformes_oscine	scaffold	GCA_000691975.1	GCF_000691975.1	False	303	13968	avian_damas2018/beds/Corvus_brachyrhynchos.bed	avian_damas2018/proteomes/Corvus_brachyrhynchos.faa
+Geospiza_fortis	Medium ground finch	Passeriformes_oscine	scaffold	GCA_000277835.1	GCF_000277835.1	False	359	13492	avian_damas2018/beds/Geospiza_fortis.bed	avian_damas2018/proteomes/Geospiza_fortis.faa
+Taeniopygia_guttata	Zebra finch	Passeriformes_oscine	chromosome	GCA_000151805.2	GCF_048771995.1	True	41	16425	shared_vertebrates/beds/Taeniopygia_guttata.bed	shared_vertebrates/proteomes/Taeniopygia_guttata.faa
+Alligator_sinensis	Chinese alligator	Outgroup_Crocodilia	scaffold	GCA_000455745.1	GCF_000455745.1	True	994	17077	shared_vertebrates/beds/Alligator_sinensis.bed	shared_vertebrates/proteomes/Alligator_sinensis.faa
+Chrysemys_picta	Painted turtle	Outgroup_Testudines	chromosome	GCA_000241765.2	GCF_011386835.1	True	25	22938	shared_vertebrates/beds/Chrysemys_picta.bed	shared_vertebrates/proteomes/Chrysemys_picta.faa
+Anolis_carolinensis	Anole lizard	Outgroup_Squamata	chromosome	GCA_000090745.2	GCF_035594765.1	True	20	19424	shared_vertebrates/beds/Anolis_carolinensis.bed	shared_vertebrates/proteomes/Anolis_carolinensis.faa
+Monodelphis_domestica	Opossum	Outgroup_Marsupialia	chromosome	GCF_000002295.2	GCF_027887165.2	True	10	20894	shared_vertebrates/beds/Monodelphis_domestica.bed	shared_vertebrates/proteomes/Monodelphis_domestica.faa

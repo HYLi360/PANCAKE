@@ -1,0 +1,1268 @@
+marker_id	n_genes	ostevik_class	complex_id	segment_id	a_hel_chr	a_hel_cert15	a_ann_arg_chr	a_pet_clade_chr	H_annuus_chr	H_annuus_order	H_annuus_ori	H_argophyllus_chr	H_argophyllus_order	H_argophyllus_ori	H_anomalus_chr	H_anomalus_order	H_anomalus_ori	H_debilis_chr	H_debilis_order	H_debilis_ori	Mikania_micrantha_chr	Mikania_micrantha_order	Mikania_micrantha_ori	Mikania_micrantha_n	Lactuca_sativa_chr	Lactuca_sativa_order	Lactuca_sativa_ori	Lactuca_sativa_n
+SM0001	31	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	33	+	Harg01	22	+	Hano01	70	+	Hdeb07	27	+	Mmi06	1951	+	19		-1	unknown	0
+SM0002	10	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	71	+	Harg01	53	+	Hano01	116	+	Hdeb07	70	+	Mmi06	1981	+	5		-1	unknown	0
+SM0003	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	103	+	Harg01	68	+	Hano01	145	+	Hdeb07	91	+	Mmi06	2001	+	8	Lsa05	4778	-	5
+SM0004	12	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	156	+	Harg01	96	+	Hano01	186	+	Hdeb07	177	+	Mmi06	2019	+	7	Lsa05	4762	-	10
+SM0005	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	178	+	Harg01	108	+	Hano01	204	+	Hdeb07	190	+	Mmi06	2026	+	3		-1	unknown	0
+SM0006	24	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	224	+	Harg01	159	-	Hano01	275	+	Hdeb07	228	+		-1	unknown	0		-1	unknown	0
+SM0007	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	275	+	Harg01	120	-	Hano01	336	+	Hdeb07	148	-	Mmi06	2088	+	6	Lsa05	4643	-	5
+SM0008	19	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	304	+	Harg01	200	+	Hano01	374	+	Hdeb07	118	-	Mmi06	2113	+	16	Lsa05	4613	-	12
+SM0009	8	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	352	+	Harg01	1069	+	Hano01	2229	+	Hdeb07	1269	-	Mmi06	1683	+	4		-1	unknown	0
+SM0010	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	443	+	Harg01	1012	+	Hano01	2172	-	Hdeb07	1214	-	Mmi06	1722	+	6	Lsa01	3370	+	7
+SM0011	10	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	506	+	Harg01	1043	+	Hano01	2095	-	Hdeb07	1172	-	Mmi06	1771	+	5	Lsa01	3291	-	7
+SM0012	22	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	542	+	Harg01	972	-	Hano01	2017	-	Hdeb07	1139	-		-1	unknown	0	Lsa01	3427	+	15
+SM0013	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	571	+	Harg01	939	-	Hano01	1945	-	Hdeb07	1088	-		-1	unknown	0	Lsa01	3455	+	5
+SM0014	15	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	596	+	Harg01	921	-	Hano01	1919	-	Hdeb07	1073	-	Mmi06	1835	+	14	Lsa01	3483	+	11
+SM0015	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	621	+	Harg01	904	-	Hano01	1877	+	Hdeb07	1049	-	Mmi06	1923	+	4		-1	unknown	0
+SM0016	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	692	+	Harg01	862	-	Hano01	1756	-	Hdeb07	996	-		-1	unknown	0	Lsa05	3665	+	6
+SM0017	10	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	716	+	Harg01	842	-	Hano01	1715	-	Hdeb07	976	-	Mmi06	2447	-	4	Lsa05	3789	+	7
+SM0018	6	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	724	+	Harg01	833	-	Hano01	1690	-	Hdeb07	966	-		-1	unknown	0	Lsa05	3815	+	5
+SM0019	35	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	782	+	Harg01	791	-	Hano01	1605	-	Hdeb07	915	-		-1	unknown	0	Lsa05	3905	+	23
+SM0020	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	852	+	Harg01	736	-	Hano01	1471	-	Hdeb07	846	-	Mmi06	2387	-	3	Lsa05	3964	+	5
+SM0021	12	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	890	+	Harg01	714	-	Hano01	1409	-	Hdeb07	816	-		-1	unknown	0	Lsa05	4001	+	6
+SM0022	19	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	944	+	Harg01	681	-	Hano01	1300	-	Hdeb07	765	-		-1	unknown	0	Lsa05	4060	+	12
+SM0023	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	970	+	Harg01	660	-	Hano01	1243	-	Hdeb07	739	-	Mmi19	804	-	4		-1	unknown	0
+SM0024	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1040	+	Harg01	616	-	Hano01	1153	-	Hdeb07	689	-	Mmi03	866	+	7	Lsa05	4166	+	6
+SM0025	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1074	+	Harg01	596	-	Hano01	1125	-	Hdeb07	671	-		-1	unknown	0	Lsa05	4181	+	7
+SM0026	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1101	+	Harg01	577	-	Hano01	1087	-	Hdeb07	650	-	Mmi06	2327	-	7	Lsa05	4240	-	5
+SM0027	8	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1125	+	Harg01	565	-	Hano01	1058	-	Hdeb07	631	-	Mmi06	2318	-	6	Lsa05	4223	-	7
+SM0028	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1138	+	Harg01	554	-	Hano01	1042	-	Hdeb07	620	-		-1	unknown	0	Lsa05	4212	-	3
+SM0029	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1177	+	Harg01	531	-	Hano01	688	+	Hdeb07	588	-	Mmi06	2300	-	5	Lsa05	4270	+	8
+SM0030	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1197	+	Harg01	511	-	Hano01	713	+	Hdeb07	569	-		-1	unknown	0	Lsa05	4298	+	4
+SM0031	18	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1236	+	Harg01	486	-	Hano01	774	+	Hdeb07	548	-		-1	unknown	0	Lsa05	4316	+	16
+SM0032	8	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1274	+	Harg01	468	-	Hano01	818	+	Hdeb07	525	-		-1	unknown	0	Lsa05	4337	+	4
+SM0033	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1320	+	Harg01	438	-	Hano01	878	+	Hdeb07	494	-		-1	unknown	0		-1	unknown	0
+SM0034	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1363	+	Harg01	414	-	Hano01	941	+	Hdeb07	474	-		-1	unknown	0		-1	unknown	0
+SM0035	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1385	+	Harg01	401	-	Hano01	963	+	Hdeb07	464	-	Mmi06	94	-	5	Lsa05	4398	+	4
+SM0036	12	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1412	+	Harg01	384	-	Hano01	999	+	Hdeb07	439	-		-1	unknown	0	Lsa05	4416	+	5
+SM0037	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1485	+	Harg01	333	-	Hano01	576	-	Hdeb07	298	+	Mmi06	2165	+	8	Lsa05	4574	-	9
+SM0038	8	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1502	+	Harg01	317	-	Hano01	552	-	Hdeb07	317	+	Mmi06	2175	+	6	Lsa05	4558	-	6
+SM0039	15	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1519	+	Harg01	298	-	Hano01	505	-	Hdeb07	335	+		-1	unknown	0	Lsa05	4538	-	12
+SM0040	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1566	+	Harg01	261	-	Hano01	453	-	Hdeb07	380	+	Mmi06	2213	+	3	Lsa05	4487	-	4
+SM0041	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1582	+	Harg01	247	-	Hano01	435	-	Hdeb07	390	+		-1	unknown	0	Lsa05	4469	-	5
+SM0042	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1607	+	Harg01	232	-	Hano01	414	-	Hdeb07	410	+	Mmi06	2229	+	5	Lsa05	4450	-	6
+SM0043	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1640	+	Harg01	1108	+	Hano01	2270	+	Hdeb07	1300	+	Mmi06	1599	+	8	Lsa01	2713	+	9
+SM0044	18	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1711	+	Harg01	1174	+	Hano01	2431	+	Hdeb07	1361	+	Mmi15	563	-	13	Lsa01	2830	+	16
+SM0045	12	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1780	+	Harg01	1231	+	Hano01	2508	+	Hdeb07	1471	-	Mmi15	529	+	10	Lsa01	2988	+	11
+SM0046	13	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1816	+	Harg01	1266	+	Hano01	2603	+	Hdeb07	1429	-	Mmi15	472	-	13	Lsa01	3031	+	9
+SM0047	6	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1896	+	Harg01	1336	+	Hano01	2764	+	Hdeb07	1524	-	Mmi15	452	+	3	Lsa01	2498	-	5
+SM0048	10	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1922	+	Harg01	1356	+	Hano01	2788	+	Hdeb07	1509	-	Mmi15	294	+	7		-1	unknown	0
+SM0049	6	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	1978	+	Harg01	1397	+	Hano01	2912	+	Hdeb07	1640	+	Mmi15	235	-	4	Lsa01	2375	-	4
+SM0050	8	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2004	+	Harg01	1412	+	Hano01	2969	+	Hdeb07	1684	+	Mmi15	134	-	7	Lsa01	2334	-	6
+SM0051	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2039	+	Harg01	1438	+	Hano01	3124	+	Hdeb07	1779	+	Mmi15	1038	+	3	Lsa01	1885	+	4
+SM0052	18	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2101	+	Harg01	1479	+	Hano01	3248	+	Hdeb07	1831	+	Mmi15	1091	+	11	Lsa01	1950	+	10
+SM0053	17	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2143	+	Harg01	1521	+	Hano01	3310	+	Hdeb07	1875	+	Mmi15	1136	+	13	Lsa01	1983	+	14
+SM0054	22	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2206	+	Harg01	1569	+	Hano01	3399	+	Hdeb07	1925	+	Mmi15	1176	+	14	Lsa01	2058	+	13
+SM0055	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2231	+	Harg01	1594	+	Hano01	3441	+	Hdeb07	1944	+	Mmi15	1210	+	5	Lsa01	2088	+	4
+SM0056	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2247	+	Harg01	1608	+	Hano01	3470	+	Hdeb07	1959	+	Mmi15	1355	-	5	Lsa01	2120	+	6
+SM0057	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2275	+	Harg01	1631	+	Hano01	3502	+	Hdeb07	1979	+	Mmi15	1336	-	4	Lsa01	2143	+	3
+SM0058	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2294	+	Harg01	1651	+	Hano01	3532	+	Hdeb07	2000	+	Mmi15	1313	-	10	Lsa01	2181	+	10
+SM0059	32	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2336	+	Harg01	1689	+	Hano01	3594	+	Hdeb07	2036	+	Mmi15	1266	-	27	Lsa01	2233	+	21
+SM0060	33	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2401	+	Harg01	1743	+	Hano01	3034	-	Hdeb07	1730	-		-1	unknown	0	Lsa01	2301	+	22
+SM0061	6	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2461	+	Harg01	1783	+	Hano01	3670	+	Hdeb07	2105	+	Mmi15	1012	-	3	Lsa01	1850	-	3
+SM0062	9	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2489	+	Harg01	1805	+	Hano01	3713	+	Hdeb07	2130	+	Mmi15	991	-	6	Lsa01	1829	-	7
+SM0063	12	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2506	+	Harg01	1823	+	Hano01	3737	+	Hdeb07	2149	+	Mmi15	959	-	4	Lsa01	1815	-	7
+SM0064	11	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2559	+	Harg01	1857	+	Hano01	3802	+	Hdeb07	2202	+	Mmi15	911	-	5		-1	unknown	0
+SM0065	14	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2609	+	Harg01	1898	+	Hano01	3890	+	Hdeb07	2253	+	Mmi15	892	-	8	Lsa01	1739	-	8
+SM0066	6	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2639	+	Harg01	1925	+	Hano01	3951	+	Hdeb07	2291	+	Mmi15	843	-	3	Lsa01	1702	-	4
+SM0067	18	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2675	+	Harg01	1948	+	Hano01	3982	+	Hdeb07	2330	+	Mmi15	829	-	13	Lsa01	1666	-	13
+SM0068	5	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2707	+	Harg01	1970	+	Hano01	4033	+	Hdeb07	2361	+		-1	unknown	0		-1	unknown	0
+SM0069	31	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2742	+	Harg01	2000	+	Hano01	4075	+	Hdeb07	2409	+	Mmi15	793	-	11	Lsa01	1568	-	20
+SM0070	13	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2797	+	Harg01	2044	+	Hano01	4129	+	Hdeb07	2473	+	Mmi15	751	-	6	Lsa01	1519	-	11
+SM0071	27	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2875	+	Harg01	2081	+	Hano01	4219	+	Hdeb07	2548	+	Mmi15	717	-	12	Lsa01	1457	-	15
+SM0072	7	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	2953	+	Harg01	2128	+	Hano01	4332	+	Hdeb07	2620	+	Mmi15	676	-	3	Lsa01	1377	-	3
+SM0073	15	collinear_9	C_col_01	S_Anc01	Anc01	Anc01	Anc01	Hano01	Han01	3025	+	Harg01	2154	-	Hano01	4462	+	Hdeb07	2699	+	Mmi15	626	-	7	Lsa01	1301	-	6
+SM0074	24	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	68	+	Harg02	57	+	Hano02	68	+	Hdeb15	60	+	Mmi13	44	+	15	Lsa01	1086	-	19
+SM0075	6	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	112	+	Harg02	94	+	Hano02	130	+	Hdeb15	104	+		-1	unknown	0		-1	unknown	0
+SM0076	5	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	141	+	Harg02	891	-	Hano02	180	+	Hdeb15	191	-	Mmi13	98	+	4	Lsa01	996	-	4
+SM0077	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	159	+	Harg02	883	-	Hano02	198	+	Hdeb15	183	-	Mmi13	115	+	3	Lsa01	974	-	5
+SM0078	6	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	215	+	Harg02	861	-	Hano02	278	+	Hdeb15	153	-	Mmi13	147	+	3	Lsa01	945	-	5
+SM0079	15	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	236	+	Harg02	844	-	Hano02	300	+	Hdeb15	137	-	Mmi13	166	+	9	Lsa01	929	-	8
+SM0080	5	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	265	+	Harg02	825	-	Hano02	338	+	Hdeb15	119	-	Mmi13	180	+	3	Lsa01	904	-	4
+SM0081	5	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	288	+	Harg02	808	-	Hano02	881	-	Hdeb15	516	-		-1	unknown	0	Lsa01	887	-	3
+SM0082	16	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	337	+	Harg02	778	-	Hano02	833	-	Hdeb15	479	-	Mmi13	226	+	6	Lsa01	852	-	11
+SM0083	20	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	382	+	Harg02	740	-	Hano02	746	-	Hdeb15	424	-	Mmi13	311	+	10	Lsa01	812	-	13
+SM0084	7	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	427	+	Harg02	699	-	Hano02	649	-	Hdeb15	379	-	Mmi13	369	-	4	Lsa01	766	-	4
+SM0085	16	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	495	+	Harg02	655	-	Hano02	546	-	Hdeb15	314	-	Mmi13	434	+	10	Lsa01	725	-	12
+SM0086	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	591	+	Harg02	561	-	Hano02	489	+	Hdeb15	281	+	Mmi13	408	+	5	Lsa01	698	+	5
+SM0087	6	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	625	+	Harg02	541	-	Hano02	932	+	Hdeb15	609	-	Mmi13	473	-	5	Lsa01	629	-	5
+SM0088	11	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	642	+	Harg02	518	-	Hano02	969	+	Hdeb15	576	-	Mmi13	456	+	6	Lsa01	612	-	7
+SM0089	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	683	+	Harg02	484	-	Hano02	1020	+	Hdeb15	543	-	Mmi13	497	-	4	Lsa01	582	-	7
+SM0090	7	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	726	+	Harg02	458	-	Hano02	1075	+	Hdeb15	624	+		-1	unknown	0	Lsa01	576	-	3
+SM0091	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	756	+	Harg02	441	-	Hano02	1117	+	Hdeb15	671	+	Mmi13	539	-	3	Lsa01	558	-	4
+SM0092	18	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	806	+	Harg02	405	-	Hano02	1217	+	Hdeb15	711	+	Mmi13	530	+	14	Lsa01	528	-	14
+SM0093	9	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	877	+	Harg02	348	-	Hano02	1283	+	Hdeb15	938	-	Mmi13	586	-	6	Lsa01	476	-	5
+SM0094	31	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	960	+	Harg02	311	-	Hano02	1430	+	Hdeb15	887	-	Mmi13	567	+	17		-1	unknown	0
+SM0095	7	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1030	+	Harg02	256	-	Hano02	1527	+	Hdeb15	839	-	Mmi13	688	+	4	Lsa01	377	-	4
+SM0096	12	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1043	+	Harg02	234	-	Hano02	1587	+	Hdeb15	821	-	Mmi13	680	-	10	Lsa01	324	+	10
+SM0097	7	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1074	+	Harg02	208	-	Hano02	1618	+	Hdeb15	793	-	Mmi13	664	-	6	Lsa01	351	+	5
+SM0098	6	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1136	+	Harg02	167	-	Hano02	1642	+	Hdeb15	960	+		-1	unknown	0	Lsa01	280	-	3
+SM0099	12	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1177	+	Harg02	139	-	Hano02	1696	+	Hdeb15	995	+	Mmi13	753	+	5	Lsa01	233	-	6
+SM0100	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1195	+	Harg02	194	+	Hano02	1728	+	Hdeb15	1009	+	Mmi13	735	+	7	Lsa01	200	-	6
+SM0101	9	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1221	+	Harg02	121	-	Hano02	1769	+	Hdeb15	1021	+	Mmi13	767	+	7	Lsa01	187	-	8
+SM0102	37	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1303	+	Harg02	927	+	Hano02	1863	+	Hdeb15	1085	+	Mmi13	817	+	25	Lsa01	112	-	27
+SM0103	6	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1375	+	Harg02	988	+	Hano02	1984	+	Hdeb22	8	+	Mmi13	871	+	3	Lsa01	60	-	3
+SM0104	19	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1405	+	Harg02	1009	+	Hano02	2046	+	Hdeb22	36	+	Mmi13	897	+	13	Lsa01	37	-	14
+SM0105	10	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1473	+	Harg02	1066	+	Hano02	2151	+	Hdeb22	92	+	Mmi16	752	+	3	Lsa06	317	-	4
+SM0106	9	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1493	+	Harg02	1083	+	Hano02	2174	+	Hdeb22	110	+		-1	unknown	0	Lsa06	296	-	4
+SM0107	10	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1520	+	Harg02	1107	+	Hano02	2227	+	Hdeb22	133	+		-1	unknown	0	Lsa06	200	+	4
+SM0108	13	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1560	+	Harg02	1129	+	Hano02	2325	+	Hdeb22	178	+	Mmi16	805	+	9	Lsa06	223	+	9
+SM0109	9	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1604	+	Harg02	1157	+	Hano02	2391	+	Hdeb22	224	+	Mmi16	862	-	3	Lsa06	270	+	4
+SM0110	17	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1634	+	Harg02	1177	+	Hano02	2447	+	Hdeb22	247	+	Mmi16	849	-	9	Lsa06	171	-	13
+SM0111	19	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1719	+	Harg02	1230	+	Hano02	2597	+	Hdeb22	314	+	Mmi16	907	+	6	Lsa06	95	-	10
+SM0112	16	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1785	+	Harg02	1283	+	Hano02	2753	+	Hdeb22	380	+	Mmi16	931	+	7		-1	unknown	0
+SM0113	5	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1814	+	Harg02	1300	+	Hano02	2781	-	Hdeb22	404	+		-1	unknown	0		-1	unknown	0
+SM0114	15	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1852	+	Harg02	1330	+	Hano02	2836	+	Hdeb22	426	+		-1	unknown	0	Lsa06	525	+	7
+SM0115	11	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1948	+	Harg02	1396	+	Hano02	2877	+	Hdeb22	500	+	Mmi16	1025	+	3	Lsa06	658	+	4
+SM0116	18	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	1985	+	Harg02	1423	+	Hano02	2946	+	Hdeb22	538	+	Mmi16	1046	+	10	Lsa06	716	+	9
+SM0117	5	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2040	+	Harg02	1471	+	Hano02	3050	+	Hdeb22	594	+		-1	unknown	0		-1	unknown	0
+SM0118	15	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2078	+	Harg02	1498	+	Hano02	3082	+	Hdeb22	623	+	Mmi16	1102	-	9	Lsa06	901	+	10
+SM0119	17	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2101	+	Harg02	1521	+	Hano02	3110	+	Hdeb22	642	+	Mmi16	1083	-	11	Lsa06	933	+	10
+SM0120	19	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2228	+	Harg02	1618	+	Hano02	3197	-	Hdeb22	750	+	Mmi16	1166	+	10	Lsa06	1059	+	14
+SM0121	22	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2298	+	Harg02	1670	+	Hano02	3427	+	Hdeb22	796	+	Mmi16	1214	+	19	Lsa06	1171	+	18
+SM0122	7	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2357	+	Harg02	1707	+	Hano02	3486	+	Hdeb22	833	+	Mmi16	1249	+	5	Lsa06	1265	+	4
+SM0123	8	collinear_9	C_col_02	S_Anc02	Anc02	Anc02	Anc02	Hano02	Han02	2500	+	Harg02	1796	+	Hano02	3657	+	Hdeb22	870	+	Mmi16	1382	-	4	Lsa06	1499	+	5
+SM0124	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	9	+	Harg03	13	+	Hano03	17	+	Hdeb14	1076	-	Mmi04	2447	-	3	Lsa07	1038	+	7
+SM0125	24	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	45	+	Harg03	40	+	Hano03	48	+	Hdeb14	1046	-	Mmi04	2416	-	7	Lsa07	1074	+	13
+SM0126	16	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	104	+	Harg03	84	+	Hano03	110	+	Hdeb14	991	-	Mmi04	2286	-	9	Lsa07	1164	+	11
+SM0127	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	157	+	Harg03	120	+	Hano03	153	+	Hdeb14	888	+		-1	unknown	0	Lsa07	1215	+	5
+SM0128	12	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	188	+	Harg03	146	+	Hano03	188	+	Hdeb14	920	+		-1	unknown	0	Lsa07	1242	+	8
+SM0129	12	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	237	+	Harg03	176	+	Hano03	224	+	Hdeb14	966	+		-1	unknown	0		-1	unknown	0
+SM0130	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	303	+	Harg03	204	+	Hano03	362	+	Hdeb14	839	-	Mmi04	2123	+	6	Lsa07	1320	+	6
+SM0131	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	342	+	Harg03	239	+	Hano03	411	+	Hdeb14	797	-		-1	unknown	0	Lsa07	1353	+	3
+SM0132	14	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	471	+	Harg03	300	+	Hano03	580	+	Hdeb14	716	-	Mmi04	2033	+	10		-1	unknown	0
+SM0133	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	509	+	Harg03	327	+	Hano03	615	+	Hdeb14	627	+	Mmi04	2022	+	4	Lsa07	1459	+	6
+SM0134	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	579	+	Harg03	382	+	Hano03	735	+	Hdeb14	683	+		-1	unknown	0	Lsa07	1504	+	5
+SM0135	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	621	+	Harg03	408	+	Hano03	816	+	Hdeb14	441	+	Mmi04	1890	-	9	Lsa07	1529	+	8
+SM0136	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	638	+	Harg03	418	+	Hano03	844	+	Hdeb14	462	+	Mmi04	1911	+	3		-1	unknown	0
+SM0137	17	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	680	+	Harg03	442	+	Hano03	914	+	Hdeb14	485	+	Mmi04	1873	+	6	Lsa07	1570	+	11
+SM0138	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	798	+	Harg03	633	-	Hano03	1115	-	Hdeb14	396	-		-1	unknown	0	Lsa07	1672	+	4
+SM0139	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	806	+	Harg03	626	-	Hano03	1130	+	Hdeb14	383	-		-1	unknown	0	Lsa07	1677	+	3
+SM0140	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1027	+	Harg03	514	+	Hano03	1426	+	Hdeb14	291	-	Mmi04	1592	-	9	Lsa09	3546	-	7
+SM0141	29	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1088	+	Harg03	688	+	Hano03	1503	+	Hdeb14	239	-	Mmi04	1378	-	21	Lsa09	3367	-	17
+SM0142	7	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1151	+	Harg03	738	+	Hano03	1572	+	Hdeb14	195	-	Mmi04	1439	+	3	Lsa09	3412	+	5
+SM0143	7	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1180	+	Harg03	757	+	Hano03	1623	+	Hdeb14	174	-	Mmi04	1454	+	6		-1	unknown	0
+SM0144	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1206	+	Harg03	776	+	Hano03	1656	+	Hdeb14	160	-	Mmi04	1425	+	9	Lsa09	3461	+	12
+SM0145	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1228	+	Harg03	799	+	Hano03	1700	+	Hdeb14	141	-	Mmi04	1410	+	5		-1	unknown	0
+SM0146	7	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1297	+	Harg03	833	+	Hano03	1797	+	Hdeb14	93	-	Mmi04	1355	-	6	Lsa09	3335	-	5
+SM0147	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1343	+	Harg03	866	+	Hano03	1864	+	Hdeb14	61	-	Mmi04	1336	-	4	Lsa09	3199	-	4
+SM0148	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1390	+	Harg03	892	+	Hano03	1914	+	Hdeb14	25	-		-1	unknown	0	Lsa09	3217	+	3
+SM0149	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1429	+	Harg03	915	+	Hano03	1952	+	Hdeb18	140	+	Mmi04	1282	+	4	Lsa09	3240	+	4
+SM0150	11	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1444	+	Harg03	927	+	Hano03	1968	+	Hdeb18	149	+	Mmi04	1287	-	8		-1	unknown	0
+SM0151	20	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1549	+	Harg03	986	+	Hano03	2339	-	Hdeb18	349	-	Mmi04	1117	+	13	Lsa09	3115	+	12
+SM0152	22	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1607	+	Harg03	1024	+	Hano03	2258	-	Hdeb18	297	-	Mmi04	1143	+	16	Lsa09	3153	+	16
+SM0153	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1673	+	Harg03	1075	+	Hano03	2180	+	Hdeb18	242	-	Mmi04	1204	-	4	Lsa09	3188	+	6
+SM0154	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1715	+	Harg03	1103	+	Hano03	2103	-	Hdeb18	214	-	Mmi04	1220	+	5	Lsa09	3291	-	5
+SM0155	11	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1776	+	Harg03	1130	+	Hano03	2858	-	Hdeb18	659	-	Mmi04	1090	-	8	Lsa09	3067	-	8
+SM0156	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1809	+	Harg03	1154	+	Hano03	2828	-	Hdeb18	640	-	Mmi04	1073	-	4	Lsa09	3048	-	4
+SM0157	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1822	+	Harg03	1165	+	Hano03	2805	-	Hdeb18	628	-		-1	unknown	0	Lsa09	3026	-	9
+SM0158	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1846	+	Harg03	1179	+	Hano03	2780	-	Hdeb18	618	-	Mmi04	1055	+	3	Lsa09	3005	-	5
+SM0159	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1913	+	Harg03	1234	+	Hano03	2696	-	Hdeb18	554	-	Mmi04	1022	-	7		-1	unknown	0
+SM0160	31	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	1962	+	Harg03	1278	+	Hano03	2642	-	Hdeb18	518	-	Mmi04	1006	-	9	Lsa09	2866	-	21
+SM0161	7	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2023	+	Harg03	1330	+	Hano03	2559	-	Hdeb18	468	-	Mmi04	986	-	5	Lsa09	2806	-	5
+SM0162	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2046	+	Harg03	1348	+	Hano03	2524	-	Hdeb18	449	-	Mmi04	976	-	7	Lsa09	2798	-	5
+SM0163	8	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2070	+	Harg03	1367	+	Hano03	2410	+	Hdeb18	390	+	Mmi04	957	-	6	Lsa09	2785	-	6
+SM0164	8	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2092	+	Harg03	1383	+	Hano03	2442	+	Hdeb18	407	+	Mmi04	943	-	6	Lsa09	2763	-	5
+SM0165	12	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2149	+	Harg03	1427	+	Hano03	2949	+	Hdeb18	842	-	Mmi04	818	-	8	Lsa09	2675	-	9
+SM0166	18	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2200	+	Harg03	1461	+	Hano03	3013	+	Hdeb18	805	-	Mmi04	854	+	13	Lsa09	2597	-	15
+SM0167	11	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2240	+	Harg03	1491	+	Hano03	3061	+	Hdeb18	771	-		-1	unknown	0	Lsa09	2567	-	7
+SM0168	21	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2275	+	Harg03	1520	+	Hano03	3115	+	Hdeb18	740	-	Mmi04	740	+	10	Lsa07	1887	-	11
+SM0169	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2308	+	Harg03	1544	+	Hano03	3169	+	Hdeb18	715	-		-1	unknown	0		-1	unknown	0
+SM0170	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2353	+	Harg03	1570	+	Hano03	3214	+	Hdeb18	890	+	Mmi04	771	-	5	Lsa05	1147	+	6
+SM0171	16	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2403	+	Harg03	1607	+	Hano03	3274	+	Hdeb18	946	+	Mmi04	695	-	10	Lsa05	1180	+	11
+SM0172	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2424	+	Harg03	1624	+	Hano03	3303	+	Hdeb18	964	+	Mmi04	678	-	5		-1	unknown	0
+SM0173	8	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2450	+	Harg03	1641	+	Hano03	3334	+	Hdeb18	984	+	Mmi04	670	-	4	Lsa05	1244	+	4
+SM0174	11	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2467	+	Harg03	1655	+	Hano03	3374	+	Hdeb18	997	+	Mmi04	659	-	4	Lsa05	1265	+	6
+SM0175	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2486	+	Harg03	1671	+	Hano03	3390	+	Hdeb18	1012	+	Mmi04	654	-	3	Lsa05	1286	+	5
+SM0176	16	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2519	+	Harg03	1697	+	Hano03	3441	+	Hdeb18	1043	+	Mmi04	635	-	11	Lsa05	1373	+	8
+SM0177	30	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2575	+	Harg03	1740	+	Hano03	3526	+	Hdeb18	1092	+	Mmi04	614	-	20	Lsa05	1455	+	19
+SM0178	19	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2628	+	Harg03	1782	+	Hano03	3625	+	Hdeb18	1142	+	Mmi04	585	-	11	Lsa06	1961	+	12
+SM0179	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2677	+	Harg03	1815	+	Hano03	3672	+	Hdeb18	1189	+	Mmi04	568	-	4	Lsa06	2026	+	7
+SM0180	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2713	+	Harg03	1834	+	Hano03	3708	+	Hdeb18	1214	+	Mmi04	561	-	5	Lsa06	2037	+	6
+SM0181	14	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2735	+	Harg03	1855	+	Hano03	3743	+	Hdeb18	1230	+	Mmi04	547	-	11	Lsa06	2086	+	11
+SM0182	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2769	+	Harg03	1886	+	Hano03	3784	+	Hdeb18	1264	+	Mmi04	521	-	4	Lsa06	2134	+	3
+SM0183	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2782	+	Harg03	1893	+	Hano03	3800	+	Hdeb18	1275	+	Mmi04	513	-	4		-1	unknown	0
+SM0184	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2791	+	Harg03	1902	+	Hano03	3816	+	Hdeb18	1502	-	Mmi04	506	-	5	Lsa06	2169	+	3
+SM0185	10	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2839	+	Harg03	1931	+	Hano03	3862	+	Hdeb18	1455	-	Mmi04	484	-	7	Lsa06	2210	+	6
+SM0186	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2866	+	Harg03	1952	+	Hano03	3887	+	Hdeb18	1429	-	Mmi04	470	-	5	Lsa06	2231	+	4
+SM0187	11	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2882	+	Harg03	1962	+	Hano03	3911	+	Hdeb18	1415	-	Mmi04	457	-	7	Lsa06	2239	+	7
+SM0188	30	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2931	+	Harg03	2000	+	Hano03	3963	+	Hdeb18	1368	-	Mmi04	436	-	15	Lsa06	2280	+	16
+SM0189	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	2980	+	Harg03	2041	+	Hano03	4021	+	Hdeb18	1332	-	Mmi04	412	-	5	Lsa06	2325	+	3
+SM0190	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3001	+	Harg03	2051	-	Hano03	4068	+	Hdeb18	1315	-	Mmi04	404	-	4	Lsa06	2336	+	5
+SM0191	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3033	+	Harg03	2076	+	Hano03	4101	+	Hdeb18	1292	-	Mmi04	390	-	9	Lsa06	2367	+	8
+SM0192	8	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3073	+	Harg03	2108	+	Hano03	4141	+	Hdeb18	1523	+	Mmi04	369	-	7	Lsa06	2419	+	7
+SM0193	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3091	+	Harg03	2124	+	Hano03	4166	+	Hdeb18	1538	+	Mmi04	360	-	5	Lsa06	2435	+	10
+SM0194	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3124	+	Harg03	2154	+	Hano03	4205	+	Hdeb18	1566	+	Mmi04	332	-	10	Lsa06	2506	+	7
+SM0195	9	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3144	+	Harg03	2175	+	Hano03	4235	+	Hdeb18	1591	+	Mmi04	316	-	9	Lsa06	2550	+	6
+SM0196	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3157	+	Harg03	2186	+	Hano03	4254	+	Hdeb18	1602	+		-1	unknown	0	Lsa06	2568	+	3
+SM0197	13	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3173	+	Harg03	2200	+	Hano03	4268	+	Hdeb18	1615	+	Mmi04	292	-	6	Lsa03	3035	+	7
+SM0198	12	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3196	+	Harg03	2223	+	Hano03	4300	+	Hdeb18	1638	+		-1	unknown	0	Lsa03	3050	+	6
+SM0199	5	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3264	+	Harg03	2246	-	Hano03	4325	-	Hdeb18	1680	+		-1	unknown	0	Lsa03	3119	+	4
+SM0200	8	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3285	+	Harg03	2259	+	Hano03	4359	+	Hdeb18	1696	+	Mmi04	254	-	6	Lsa03	3140	+	5
+SM0201	47	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3334	+	Harg03	2301	+	Hano03	4430	+	Hdeb18	1748	+	Mmi04	222	-	26	Lsa03	3270	+	27
+SM0202	17	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3404	+	Harg03	2368	+	Hano03	4513	+	Hdeb18	1818	+	Mmi04	179	-	7	Lsa03	3408	+	7
+SM0203	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3427	+	Harg03	2392	+	Hano03	4548	+	Hdeb18	1838	+	Mmi04	159	-	3	Lsa03	3463	+	4
+SM0204	6	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3451	+	Harg03	2410	+	Hano03	4597	-	Hdeb18	1859	+	Mmi04	149	-	3	Lsa03	3506	+	4
+SM0205	21	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3469	+	Harg03	2427	+	Hano03	4590	+	Hdeb18	1878	+	Mmi04	140	-	10	Lsa03	3559	+	16
+SM0206	16	collinear_9	C_col_03	S_Anc03	Anc03	Anc03	Anc03	Hano03	Han03	3494	+	Harg03	2452	+	Hano03	4625	+	Hdeb18	1902	+		-1	unknown	0	Lsa03	3639	+	8
+SM0207	12	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	10	+	Harg04	12	+	Hano07	15	+	Hdeb02	11	+		-1	unknown	0	Lsa01	1202	-	9
+SM0208	42	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	63	+	Harg04	55	+	Hano07	60	+	Hdeb02	56	+	Mmi02	1055	+	28	Lsa01	1154	-	24
+SM0209	23	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	183	+	Harg04	127	+	Hano07	223	+	Hdeb02	145	+	Mmi02	1242	+	13	Lsa01	1053	-	9
+SM0210	6	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	252	+	Harg04	163	+	Hano07	304	+	Hdeb02	195	+	Mmi02	1378	+	3		-1	unknown	0
+SM0211	9	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	335	+	Harg04	964	-	Hano07	373	-	Hdeb02	261	+	Mmi02	1468	-	5	Lsa01	977	-	6
+SM0212	6	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	424	+	Harg04	944	-	Hano07	457	-	Hdeb02	290	+	Mmi02	1472	+	4	Lsa01	954	-	3
+SM0213	11	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	519	+	Harg04	888	-	Hano07	570	+	Hdeb02	369	+	Mmi02	1551	+	6	Lsa01	914	-	4
+SM0214	10	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	558	+	Harg04	870	-	Hano07	606	+	Hdeb02	389	+	Mmi02	1571	+	6	Lsa01	875	-	7
+SM0215	6	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	630	+	Harg04	841	-	Hano07	641	+	Hdeb02	451	+		-1	unknown	0	Lsa01	829	-	5
+SM0216	8	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	645	+	Harg04	832	-	Hano07	664	+	Hdeb02	472	+	Mmi02	1622	+	3	Lsa01	786	-	6
+SM0217	17	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	715	+	Harg04	791	-	Hano07	761	+	Hdeb02	543	+	Mmi02	1643	+	7	Lsa01	736	-	6
+SM0218	8	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	775	+	Harg04	768	-	Hano07	831	+	Hdeb02	597	+		-1	unknown	0	Lsa01	701	-	5
+SM0219	14	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	845	+	Harg04	733	-	Hano07	943	+	Hdeb02	660	+	Mmi02	1694	+	5	Lsa01	622	-	9
+SM0220	12	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	906	+	Harg04	693	-	Hano07	1168	-	Hdeb02	808	-		-1	unknown	0		-1	unknown	0
+SM0221	17	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1018	+	Harg04	631	-	Hano07	1056	-	Hdeb02	747	-	Mmi02	1779	+	3	Lsa01	515	-	9
+SM0222	18	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1119	+	Harg04	564	-	Hano07	1247	+	Hdeb02	869	+	Mmi02	845	+	5	Lsa01	405	-	13
+SM0223	17	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1170	+	Harg04	528	-	Hano07	1327	+	Hdeb02	918	+		-1	unknown	0	Lsa01	293	-	15
+SM0224	10	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1225	+	Harg04	497	-	Hano07	1409	+	Hdeb02	1025	-	Mmi02	824	+	6	Lsa01	223	-	9
+SM0225	17	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1282	+	Harg04	456	-	Hano07	1494	+	Hdeb02	982	-	Mmi02	792	-	9	Lsa01	168	-	10
+SM0226	6	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1319	+	Harg04	420	-	Hano07	1587	+	Hdeb02	952	-	Mmi02	778	-	3	Lsa01	96	-	5
+SM0227	11	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1359	+	Harg04	388	-	Hano07	1633	+	Hdeb02	1061	+		-1	unknown	0	Lsa01	48	-	5
+SM0228	10	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1422	+	Harg04	351	-	Hano07	1742	+	Hdeb02	1090	+		-1	unknown	0	Lsa09	550	+	3
+SM0229	11	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1497	+	Harg04	276	-	Hano07	1820	+	Hdeb02	1142	+		-1	unknown	0	Lsa09	660	+	5
+SM0230	8	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1558	+	Harg04	221	-	Hano07	1911	-	Hdeb02	1204	+	Mmi02	635	+	6	Lsa09	786	+	3
+SM0231	5	hotspot_8	C_04_07_13	S_Arm04_07_Mmi02	Arm04_07_Mmi02	open_tie_A04_A07	Aag04	Hano07	Han04	1568	+	Harg04	211	-	Hano07	1897	-	Hdeb02	1212	+	Mmi02	716	+	4	Lsa09	815	+	4
+SM0232	7	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han04	1647	+	Harg04	1030	+	Hano13	956	+	Hdeb09	1470	+	Mmi07	1056	-	5	Lsa09	2463	-	7
+SM0233	7	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han04	1693	+	Harg04	1000	-	Hano13	911	-	Hdeb09	1451	-	Mmi06	302	-	3	Lsa05	4145	-	5
+SM0234	7	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1718	+	Harg04	1043	+	Hano04	2451	+	Hdeb01	1421	+	Mmi12	1244	-	4		-1	unknown	0
+SM0235	7	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1739	+	Harg04	1062	+	Hano04	2468	-	Hdeb01	1446	+	Mmi18	178	-	5		-1	unknown	0
+SM0236	8	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1755	+	Harg04	1077	-	Hano04	2496	-	Hdeb01	1459	-	Mmi02	298	+	6	Lsa09	1582	+	7
+SM0237	8	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1776	+	Harg04	1089	+	Hano04	2516	+	Hdeb01	1469	+	Mmi02	289	-	6	Lsa09	1592	+	6
+SM0238	27	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1820	+	Harg04	1120	+	Hano04	2607	+	Hdeb01	1505	+	Mmi02	263	-	18	Lsa09	1627	+	18
+SM0239	21	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	1920	+	Harg07	20	+	Hano04	2747	+	Hdeb01	1579	+	Mmi07	1998	+	8		-1	unknown	0
+SM0240	33	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2001	+	Harg07	67	+	Hano04	2837	+	Hdeb01	1635	+	Mmi07	2030	+	19		-1	unknown	0
+SM0241	26	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2056	+	Harg07	113	+	Hano04	2889	+	Hdeb01	1679	+	Mmi07	2073	+	16		-1	unknown	0
+SM0242	20	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2124	+	Harg07	1198	-	Hano04	2982	+	Hdeb01	1743	+	Mmi07	2101	+	15	Lsa08	2659	+	15
+SM0243	21	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2189	+	Harg07	1148	-	Hano04	3074	+	Hdeb01	2028	-	Mmi07	2139	+	15		-1	unknown	0
+SM0244	20	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2236	+	Harg07	1106	-	Hano04	3570	-	Hdeb01	1933	-	Mmi07	2421	-	18	Lsa07	870	-	18
+SM0245	16	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2272	+	Harg07	1073	-	Hano04	3517	-	Hdeb01	1900	-	Mmi07	2396	-	10	Lsa07	811	-	13
+SM0246	6	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2292	+	Harg07	1059	-	Hano04	3496	-	Hdeb01	1887	-	Mmi07	2382	-	3	Lsa07	797	-	3
+SM0247	23	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2328	+	Harg07	1030	-	Hano04	3469	-	Hdeb01	1850	-	Mmi07	2368	-	15	Lsa07	782	-	15
+SM0248	18	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2385	+	Harg07	986	-	Hano04	3415	-	Hdeb01	1795	-	Mmi07	2323	+	11	Lsa07	721	-	14
+SM0249	14	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2431	+	Harg07	949	-	Hano04	3368	-	Hdeb01	2067	+	Mmi07	2285	-	8	Lsa07	691	-	6
+SM0250	30	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2483	+	Harg07	908	-	Hano04	3310	-	Hdeb01	2111	+	Mmi07	2259	-	15		-1	unknown	0
+SM0251	14	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2524	+	Harg07	877	-	Hano04	3266	-	Hdeb01	2143	+	Mmi07	2236	-	10	Lsa08	4373	-	11
+SM0252	46	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2579	+	Harg07	835	-	Hano04	3203	-	Hdeb01	2195	+	Mmi07	2196	-	31		-1	unknown	0
+SM0253	15	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2654	+	Harg07	785	-	Hano04	3121	-	Hdeb01	1976	+	Mmi07	2163	-	12	Lsa08	1692	+	11
+SM0254	46	hotspot_8	C_04_07_13	S_Anc04_Mmi07b	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2710	+	Harg07	746	-	Hano04	3644	+	Hdeb01	2258	+	Mmi07	2458	+	34		-1	unknown	0
+SM0255	25	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2801	+	Harg04	1187	+	Hano04	3721	+	Hdeb01	2335	+	Mmi07	2526	+	15		-1	unknown	0
+SM0256	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2871	+	Harg04	1235	+	Hano04	3786	+	Hdeb01	2416	+	Mmi07	2552	+	3		-1	unknown	0
+SM0257	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2888	+	Harg04	1245	+	Hano04	3797	+	Hdeb01	2424	+		-1	unknown	0	Lsa07	17	+	4
+SM0258	17	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2914	+	Harg04	1262	+	Hano04	3832	+	Hdeb01	2450	+	Mmi07	2577	+	14	Lsa07	33	+	10
+SM0259	38	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	2965	+	Harg04	1299	+	Hano04	3947	+	Hdeb01	2496	+	Mmi07	2613	+	23	Lsa07	76	+	21
+SM0260	13	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3006	+	Harg04	1337	+	Hano04	4000	+	Hdeb01	2541	+	Mmi07	2642	+	10	Lsa07	119	+	11
+SM0261	22	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3045	+	Harg04	1365	+	Hano04	4070	+	Hdeb01	2570	+	Mmi07	2669	+	13	Lsa07	156	+	15
+SM0262	5	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han04	3080	+	Harg04	1391	+	Hano15	349	-	Hdeb01	2606	+	Mmi07	2691	+	3	Lsa07	198	+	3
+SM0263	19	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3099	+	Harg04	1412	+	Hano04	4148	+	Hdeb01	2640	+	Mmi07	2708	+	10	Lsa07	230	+	12
+SM0264	8	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3138	+	Harg04	1437	+	Hano04	4216	+	Hdeb01	2680	-	Mmi07	2739	+	4	Lsa07	269	+	3
+SM0265	7	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3162	+	Harg04	1453	+	Hano04	4267	+	Hdeb01	2700	+	Mmi07	2751	+	6	Lsa07	292	+	6
+SM0266	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3187	+	Harg04	1479	+	Hano04	4323	-	Hdeb01	2721	+	Mmi07	2771	+	3		-1	unknown	0
+SM0267	6	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3218	+	Harg04	1503	+	Hano04	4373	-	Hdeb01	2747	-	Mmi07	2791	-	4	Lsa07	615	+	3
+SM0268	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3226	+	Harg04	1510	+	Hano04	4355	-	Hdeb01	2739	-	Mmi07	2785	-	3	Lsa07	629	+	4
+SM0269	10	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3269	+	Harg04	1583	-	Hano04	4739	-	Hdeb01	2829	-	Mmi07	1922	-	6	Lsa08	2404	-	5
+SM0270	6	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han04	3286	+	Harg04	1567	-	Hano16	3625	-	Hdeb01	2811	-	Mmi07	1911	-	4		-1	unknown	0
+SM0271	8	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3304	+	Harg04	1552	-	Hano04	4435	-	Hdeb01	2795	-	Mmi07	1899	-	6		-1	unknown	0
+SM0272	10	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3319	+	Harg04	1538	-	Hano04	4409	-	Hdeb01	2779	-	Mmi07	2807	-	6	Lsa07	596	+	6
+SM0273	15	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3338	+	Harg04	1611	+	Hano04	4781	+	Hdeb01	2860	+	Mmi07	1947	+	7	Lsa08	2445	+	11
+SM0274	7	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3363	+	Harg04	1634	+	Hano04	4808	+	Hdeb01	2887	+	Mmi07	1965	+	3	Lsa08	2473	+	3
+SM0275	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3374	+	Harg04	1649	+	Hano04	4827	+	Hdeb01	2899	+	Mmi07	1971	+	3	Lsa08	2485	+	5
+SM0276	11	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3404	+	Harg04	1675	+	Hano04	4866	+	Hdeb01	2937	+	Mmi07	1991	+	3		-1	unknown	0
+SM0277	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3423	+	Harg04	1688	+	Hano04	4713	-	Hdeb01	2959	+	Mmi17	1401	+	3	Lsa07	2582	-	3
+SM0278	10	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3444	+	Harg04	1703	+	Hano04	4694	-	Hdeb01	2978	+	Mmi17	1427	+	3	Lsa07	2517	-	4
+SM0279	6	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3461	+	Harg04	1719	+	Hano04	4669	-	Hdeb01	2994	+	Mmi17	1386	+	4	Lsa07	2491	-	5
+SM0280	27	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3521	+	Harg04	1757	+	Hano04	4515	+	Hdeb01	3040	+	Mmi17	1459	+	7	Lsa07	2444	-	13
+SM0281	19	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3576	+	Harg04	1798	+	Hano04	4592	+	Hdeb01	3085	+	Mmi17	1530	+	10	Lsa07	2316	-	9
+SM0282	10	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3601	+	Harg04	1822	+	Hano04	4620	+	Hdeb01	3113	+	Mmi17	1564	+	7	Lsa07	2264	-	6
+SM0283	5	hotspot_8	C_04_07_13	S_Anc04_Mmi07a	Anc04_Mmi07	open_tie_A04_A07	Aag04	Hano04	Han04	3617	+	Harg04	1838	+	Hano04	4644	+	Hdeb01	3131	+	Mmi17	1577	-	3	Lsa07	2203	-	4
+SM0284	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	12	+	Harg05	9	+	Hano05	12	+	Hdeb24	719	-	Mmi07	2888	-	3	Lsa07	396	+	6
+SM0285	40	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	70	+	Harg05	49	+	Hano05	73	+	Hdeb24	675	-	Mmi07	2862	-	16	Lsa07	509	+	27
+SM0286	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	145	+	Harg05	107	+	Hano05	154	+	Hdeb24	586	-		-1	unknown	0	Lsa07	580	+	3
+SM0287	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	194	+	Harg05	140	+	Hano05	189	+	Hdeb24	549	-	Mmi07	1874	-	8	Lsa08	2324	-	5
+SM0288	13	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	213	+	Harg05	156	+	Hano05	213	+	Hdeb24	531	-	Mmi07	1857	-	10	Lsa08	2299	-	9
+SM0289	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	227	+	Harg05	167	+	Hano05	226	+	Hdeb24	519	-		-1	unknown	0		-1	unknown	0
+SM0290	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	252	+	Harg05	185	+	Hano05	248	+	Hdeb24	496	-	Mmi07	1843	-	4	Lsa08	2253	-	4
+SM0291	10	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	309	+	Harg05	228	+	Hano05	421	-	Hdeb24	362	+	Mmi07	1809	-	3	Lsa08	2187	-	6
+SM0292	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	351	+	Harg05	250	+	Hano05	380	-	Hdeb24	391	+		-1	unknown	0	Lsa08	2162	-	4
+SM0293	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	371	+	Harg05	264	+	Hano05	360	-	Hdeb24	407	+	Mmi07	1777	-	3	Lsa08	2131	-	3
+SM0294	11	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	419	+	Harg05	294	+	Hano05	313	-	Hdeb24	445	+	Mmi07	1760	-	7	Lsa08	2101	-	9
+SM0295	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	473	+	Harg05	336	+	Hano05	639	-	Hdeb24	243	+	Mmi07	1734	-	5	Lsa08	2058	-	4
+SM0296	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	500	+	Harg05	356	+	Hano05	982	+	Hdeb24	76	-		-1	unknown	0	Lsa08	1917	+	6
+SM0297	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	589	+	Harg05	437	+	Hano05	454	+	Hdeb24	346	-	Mmi07	1675	+	4	Lsa08	1993	+	4
+SM0298	23	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	623	+	Harg05	474	+	Hano05	512	+	Hdeb24	310	-	Mmi07	1694	+	16	Lsa08	2015	+	18
+SM0299	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	680	+	Harg05	650	+	Hano05	950	+	Hdeb11	123	+	Mmi07	1577	+	4	Lsa08	1896	+	5
+SM0300	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	782	+	Harg05	583	-	Hano05	791	-	Hdeb11	51	-		-1	unknown	0	Lsa08	1834	-	3
+SM0301	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	860	+	Harg05	767	-	Hano05	1147	-	Hdeb11	203	+		-1	unknown	0	Lsa08	1794	-	5
+SM0302	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	886	+	Harg05	750	-	Hano05	1168	+	Hdeb11	215	+	Mmi07	1424	+	4	Lsa08	1782	-	5
+SM0303	17	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	949	+	Harg05	715	-	Hano05	1228	+	Hdeb11	258	+	Mmi07	1472	-	11		-1	unknown	0
+SM0304	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	990	+	Harg05	686	-	Hano05	1292	+	Hdeb11	280	-	Mmi08	2225	+	3	Lsa04	2632	-	3
+SM0305	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1006	+	Harg05	668	-	Hano05	1322	+	Hdeb11	303	+	Mmi08	2244	+	4	Lsa04	2570	-	7
+SM0306	8	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1108	+	Harg05	802	+	Hano05	1416	+	Hdeb11	363	+	Mmi09	252	-	4	Lsa04	1905	+	8
+SM0307	19	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1137	+	Harg05	822	+	Hano05	1473	+	Hdeb11	386	+	Mmi11	1298	+	4		-1	unknown	0
+SM0308	16	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1164	+	Harg05	847	+	Hano05	1529	+	Hdeb11	424	+	Mmi09	196	-	6	Lsa08	230	+	8
+SM0309	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1219	+	Harg05	886	+	Hano05	1598	+	Hdeb11	475	+	Mmi09	176	-	5	Lsa08	304	+	6
+SM0310	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1251	+	Harg05	909	+	Hano05	1644	+	Hdeb11	501	+		-1	unknown	0		-1	unknown	0
+SM0311	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1268	+	Harg05	922	+	Hano05	1660	+	Hdeb11	836	-		-1	unknown	0	Lsa08	369	+	4
+SM0312	15	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1295	+	Harg05	942	+	Hano05	1702	-	Hdeb11	813	-	Mmi09	210	+	7		-1	unknown	0
+SM0313	11	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1329	+	Harg05	967	+	Hano05	1755	+	Hdeb11	782	-	Mmi06	2458	-	5	Lsa09	1249	+	8
+SM0314	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1368	+	Harg05	990	+	Hano05	1804	+	Hdeb11	669	-		-1	unknown	0	Lsa09	1279	+	4
+SM0315	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1386	+	Harg05	1006	+	Hano05	1838	+	Hdeb11	651	-		-1	unknown	0	Lsa09	1302	+	8
+SM0316	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1472	+	Harg05	1062	+	Hano05	1962	+	Hdeb11	545	-	Mmi02	31	+	5	Lsa09	1366	+	4
+SM0317	14	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1495	+	Harg05	1079	+	Hano05	1985	+	Hdeb11	529	-		-1	unknown	0		-1	unknown	0
+SM0318	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1533	+	Harg05	1107	+	Hano05	2056	+	Hdeb11	856	+		-1	unknown	0		-1	unknown	0
+SM0319	11	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1554	+	Harg05	1118	+	Hano05	2082	+	Hdeb11	869	+	Mmi02	63	+	9	Lsa09	1419	+	8
+SM0320	11	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1604	+	Harg05	1152	+	Hano05	2161	+	Hdeb11	910	+	Mmi02	84	+	8	Lsa09	1451	+	7
+SM0321	13	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1645	+	Harg05	1180	+	Hano05	2234	+	Hdeb11	945	+		-1	unknown	0	Lsa06	3099	+	9
+SM0322	24	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1699	+	Harg05	1229	+	Hano05	2320	+	Hdeb11	1016	+	Mmi03	954	+	12	Lsa06	3133	+	15
+SM0323	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1736	+	Harg05	1265	+	Hano05	2372	+	Hdeb11	1043	+	Mmi03	969	-	6	Lsa06	3158	+	4
+SM0324	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1776	+	Harg05	1294	+	Hano05	2406	+	Hdeb11	1072	+	Mmi03	1027	-	5	Lsa06	2586	+	7
+SM0325	17	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1961	+	Harg05	1408	+	Hano05	2606	+	Hdeb26	881	-	Mmi03	1093	+	13	Lsa06	2992	+	14
+SM0326	8	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	1998	+	Harg05	1440	+	Hano05	2651	+	Hdeb26	843	-	Mmi03	1284	+	5	Lsa06	3018	+	6
+SM0327	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2025	+	Harg05	1456	+	Hano05	2684	+	Hdeb26	823	-		-1	unknown	0	Lsa06	3034	+	3
+SM0328	32	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2103	+	Harg05	1535	-	Hano05	2869	-	Hdeb26	714	+	Mmi03	1322	+	18		-1	unknown	0
+SM0329	10	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2150	+	Harg05	1506	-	Hano05	2775	-	Hdeb26	748	+	Mmi03	1351	+	7	Lsa05	688	+	6
+SM0330	17	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2227	+	Harg05	1896	-	Hano05	3545	-	Hdeb26	324	+	Mmi03	1716	-	11		-1	unknown	0
+SM0331	21	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2280	+	Harg05	1863	-	Hano05	3485	-	Hdeb26	356	+	Mmi03	1680	-	7	Lsa05	233	+	11
+SM0332	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2321	+	Harg05	1844	-	Hano05	3442	-	Hdeb26	387	+	Mmi03	1663	-	3	Lsa05	254	+	4
+SM0333	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2330	+	Harg05	1838	-	Hano05	3417	-	Hdeb26	392	+		-1	unknown	0	Lsa05	268	+	4
+SM0334	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2339	+	Harg05	1830	-	Hano05	3407	-	Hdeb26	401	+		-1	unknown	0	Lsa05	280	+	5
+SM0335	13	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2375	+	Harg05	1805	-	Hano05	3386	+	Hdeb26	421	+	Mmi03	1621	-	4	Lsa05	320	+	4
+SM0336	10	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2412	+	Harg05	1786	-	Hano05	3341	-	Hdeb26	442	+		-1	unknown	0	Lsa05	332	+	9
+SM0337	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2436	+	Harg05	1769	-	Hano05	3323	-	Hdeb26	456	+		-1	unknown	0	Lsa05	359	+	4
+SM0338	18	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2476	+	Harg05	1741	-	Hano05	3243	-	Hdeb26	489	+	Mmi03	1493	-	11	Lsa05	384	+	13
+SM0339	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2498	+	Harg05	1719	-	Hano05	3194	-	Hdeb26	511	+		-1	unknown	0	Lsa05	407	+	5
+SM0340	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2505	+	Harg05	1712	-	Hano05	3179	-	Hdeb26	517	+		-1	unknown	0	Lsa05	417	+	6
+SM0341	10	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2539	+	Harg05	1694	-	Hano05	3144	-	Hdeb26	537	+	Mmi03	1391	-	5	Lsa05	452	+	6
+SM0342	8	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2565	+	Harg05	1672	-	Hano05	3115	-	Hdeb26	558	+	Mmi03	1120	-	5	Lsa05	480	+	5
+SM0343	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2600	+	Harg05	1649	-	Hano05	3038	+	Hdeb26	583	+	Mmi03	1145	+	5	Lsa05	519	+	3
+SM0344	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2614	+	Harg05	1635	-	Hano05	3092	-	Hdeb26	597	+	Mmi03	1154	+	3	Lsa05	540	+	6
+SM0345	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2625	+	Harg05	1627	-	Hano05	3076	-	Hdeb26	607	+	Mmi03	1165	-	5	Lsa05	554	+	5
+SM0346	8	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2649	+	Harg05	1607	-	Hano05	3047	-	Hdeb26	629	+	Mmi03	1178	+	4	Lsa05	578	+	7
+SM0347	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2687	+	Harg05	1573	-	Hano05	2937	-	Hdeb26	666	+	Mmi03	1223	+	7	Lsa05	617	+	6
+SM0348	14	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2714	+	Harg05	1933	+	Hano05	3610	+	Hdeb26	252	+	Mmi03	1764	+	12	Lsa05	133	-	8
+SM0349	9	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2772	+	Harg05	1978	+	Hano05	3688	+	Hdeb26	286	+	Mmi03	1833	+	3		-1	unknown	0
+SM0350	16	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2796	+	Harg05	2001	+	Hano05	3719	+	Hdeb26	62	+	Mmi03	2083	+	13	Lsa05	36	-	12
+SM0351	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2810	+	Harg05	2015	+	Hano05	3740	+	Hdeb26	75	+	Mmi03	2068	-	5		-1	unknown	0
+SM0352	10	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2819	+	Harg05	2025	+	Hano05	3752	+	Hdeb26	83	+	Mmi03	2062	-	7	Lsa05	12	-	4
+SM0353	30	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2878	+	Harg05	2075	+	Hano05	3815	+	Hdeb26	129	+	Mmi03	2025	-	18		-1	unknown	0
+SM0354	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2937	+	Harg05	2120	+	Hano05	3886	+	Hdeb26	173	+	Mmi03	1967	-	5	Lsa06	2709	+	6
+SM0355	6	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2946	+	Harg05	2125	+	Hano05	3896	+	Hdeb26	186	+	Mmi03	1959	-	5	Lsa06	2721	+	3
+SM0356	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2954	+	Harg05	2132	+	Hano05	3904	+	Hdeb26	194	+	Mmi03	1951	-	5	Lsa06	2738	+	6
+SM0357	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	2973	+	Harg05	2149	+	Hano05	3932	+	Hdeb26	215	+	Mmi03	1938	-	4		-1	unknown	0
+SM0358	5	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	3015	+	Harg05	2159	+	Hano05	3951	+	Hdeb26	227	+	Mmi03	1924	-	3	Lsa06	2794	+	4
+SM0359	22	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	3043	+	Harg05	2184	+	Hano05	4016	+	Hdeb26	32	-	Mmi03	1912	-	11	Lsa06	2831	+	14
+SM0360	7	collinear_9	C_col_05	S_Anc05	Anc05	Anc05	Anc05	Hano05	Han05	3071	+	Harg05	2207	+	Hano05	4059	+	Hdeb26	5	-	Mmi03	1891	-	6	Lsa06	2884	+	5
+SM0361	14	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	395	+	Harg06	304	+	Hano06	552	+	Hdeb20	1263	-	Mmi17	178	+	7	Lsa08	4395	+	6
+SM0362	12	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	419	+	Harg06	321	+	Hano06	579	+	Hdeb20	1247	-	Mmi17	186	+	5		-1	unknown	0
+SM0363	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	440	+	Harg06	338	+	Hano06	614	+	Hdeb20	1230	-	Mmi17	196	+	5	Lsa07	332	-	5
+SM0364	12	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	493	+	Harg06	386	+	Hano06	737	-	Hdeb20	1185	-	Mmi17	230	+	6	Lsa07	187	+	9
+SM0365	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	526	+	Harg06	414	+	Hano06	691	+	Hdeb20	1160	-	Mmi17	248	+	5	Lsa07	249	+	5
+SM0366	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	580	+	Harg06	452	+	Hano06	779	+	Hdeb20	1129	-	Mmi17	289	+	3	Lsa07	85	-	5
+SM0367	16	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	606	+	Harg06	478	+	Hano06	839	+	Hdeb20	1098	-	Mmi17	301	+	8		-1	unknown	0
+SM0368	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	630	+	Harg06	497	+	Hano06	871	+	Hdeb20	1078	-	Mmi17	313	+	3		-1	unknown	0
+SM0369	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	941	+	Harg06	770	+	Hano06	1287	+	Hdeb20	814	+	Mmi17	525	-	3		-1	unknown	0
+SM0370	8	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	972	+	Harg06	795	+	Hano06	1339	-	Hdeb20	843	+	Mmi17	508	-	5	Lsa03	663	+	6
+SM0371	13	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1007	+	Harg06	821	+	Hano06	1386	+	Hdeb20	875	+	Mmi17	488	-	7	Lsa03	707	+	9
+SM0372	8	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han06	1031	+	Harg06	841	+	Hano11	287	-	Hdeb20	901	+	Mmi17	473	-	6	Lsa03	756	+	5
+SM0373	8	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1055	+	Harg06	854	+	Hano06	1415	+	Hdeb20	918	+	Mmi17	461	-	6	Lsa03	782	+	6
+SM0374	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1062	+	Harg06	862	+	Hano06	1431	+	Hdeb20	929	+		-1	unknown	0		-1	unknown	0
+SM0375	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1075	+	Harg06	871	+	Hano06	1453	+	Hdeb20	937	+		-1	unknown	0	Lsa03	815	+	4
+SM0376	9	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1093	+	Harg06	887	+	Hano06	1468	+	Hdeb20	948	+	Mmi17	435	-	6	Lsa03	828	+	7
+SM0377	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1104	+	Harg06	899	+	Hano06	1483	+	Hdeb20	958	+	Mmi17	428	-	5		-1	unknown	0
+SM0378	11	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1130	+	Harg06	921	+	Hano06	1508	+	Hdeb20	975	+	Mmi17	418	-	6		-1	unknown	0
+SM0379	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1161	+	Harg06	944	+	Hano06	1541	+	Hdeb20	1002	+	Mmi17	400	-	3	Lsa03	907	+	5
+SM0380	12	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1172	+	Harg06	956	+	Hano06	1552	+	Hdeb20	1012	+	Mmi17	394	-	6	Lsa03	921	+	8
+SM0381	10	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1240	+	Harg06	1003	+	Hano06	925	+	Hdeb20	367	+	Mmi17	831	-	6		-1	unknown	0
+SM0382	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1270	+	Harg06	1023	+	Hano06	952	+	Hdeb20	394	+		-1	unknown	0		-1	unknown	0
+SM0383	13	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1288	+	Harg06	1040	+	Hano06	982	+	Hdeb20	411	+	Mmi17	810	-	3	Lsa08	2256	+	6
+SM0384	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1320	+	Harg06	1062	+	Hano06	1016	+	Hdeb20	430	+	Mmi17	799	-	5	Lsa08	2293	+	6
+SM0385	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1330	+	Harg06	1070	+	Hano06	1033	+	Hdeb20	438	+	Mmi17	793	+	4	Lsa08	2313	+	5
+SM0386	11	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1358	+	Harg06	1094	+	Hano06	1065	+	Hdeb20	462	+	Mmi17	752	-	7	Lsa08	2355	+	5
+SM0387	13	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1391	+	Harg06	1122	+	Hano06	1104	+	Hdeb20	495	+	Mmi17	732	+	6	Lsa08	2387	+	9
+SM0388	17	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1471	+	Harg06	1188	+	Hano06	1212	+	Hdeb20	571	+	Mmi17	691	-	9	Lsa08	2444	+	8
+SM0389	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1505	+	Harg06	1217	+	Hano06	1265	+	Hdeb20	607	+		-1	unknown	0		-1	unknown	0
+SM0390	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1678	+	Harg06	1355	+	Hano06	1792	-	Hdeb20	176	+		-1	unknown	0	Lsa08	1974	-	4
+SM0391	11	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1695	+	Harg06	1370	+	Hano06	1768	-	Hdeb20	193	+	Mmi17	905	+	4	Lsa08	1924	-	4
+SM0392	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1746	+	Harg06	1403	+	Hano06	1970	+	Hdeb20	220	+	Mmi17	933	+	4	Lsa08	1887	-	3
+SM0393	16	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1819	+	Harg06	1450	+	Hano06	2059	+	Hdeb20	273	+	Mmi17	959	+	10	Lsa08	2737	-	9
+SM0394	11	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1902	+	Harg06	1516	+	Hano06	2207	+	Hdeb20	344	+	Mmi17	1001	+	6	Lsa08	1791	+	6
+SM0395	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1941	+	Harg06	1534	+	Hano06	2282	+	Hdeb12	1492	-		-1	unknown	0	Lsa08	1844	+	3
+SM0396	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1976	+	Harg06	1561	+	Hano06	2354	+	Hdeb12	1459	-		-1	unknown	0		-1	unknown	0
+SM0397	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	1987	+	Harg06	1570	+	Hano06	2369	+	Hdeb20	5	-	Mmi17	1036	+	5	Lsa08	2923	+	4
+SM0398	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2019	+	Harg06	1593	+	Hano06	2424	+	Hdeb12	1427	-	Mmi17	1045	+	5		-1	unknown	0
+SM0399	16	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2037	+	Harg06	1611	+	Hano06	2456	+	Hdeb12	1409	-	Mmi17	1063	+	6	Lsa08	3110	+	10
+SM0400	10	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2067	+	Harg06	1633	+	Hano06	2548	+	Hdeb12	1383	-	Mmi17	1116	+	7	Lsa09	2406	+	6
+SM0401	10	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2152	+	Harg06	1690	+	Hano06	2663	+	Hdeb12	1306	-	Mmi17	1136	+	4	Lsa09	2519	+	4
+SM0402	6	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2196	+	Harg06	1720	+	Hano06	2716	+	Hdeb12	1268	-	Mmi17	1152	+	5	Lsa07	1952	+	6
+SM0403	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2226	+	Harg06	1740	+	Hano06	2750	-	Hdeb12	1242	-		-1	unknown	0	Lsa07	1981	+	5
+SM0404	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2239	+	Harg06	1754	+	Hano06	2811	-	Hdeb12	1231	-		-1	unknown	0		-1	unknown	0
+SM0405	5	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2254	+	Harg06	2062	-	Hano06	2889	-	Hdeb12	1218	-		-1	unknown	0		-1	unknown	0
+SM0406	7	hotspot_8	C_06_15	S_Anc06_Han06	Anc06	Anc06	Anc06	Hano06	Han06	2299	+	Harg06	2023	-	Hano06	2829	+	Hdeb12	1175	-	Mmi17	1228	+	4	Lsa07	3074	-	4
+SM0407	9	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2352	+	Harg15	1763	+	Hano15	3091	-	Hdeb06	2231	-	Mmi14	207	-	8	Lsa02	718	-	6
+SM0408	7	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2370	+	Harg15	1778	+	Hano15	3056	-	Hdeb06	2218	-	Mmi14	193	-	3	Lsa02	660	+	3
+SM0409	12	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2424	+	Harg15	1829	+	Hano15	3159	+	Hdeb06	2273	+	Mmi14	168	-	6		-1	unknown	0
+SM0410	6	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2458	+	Harg15	1856	+	Hano15	3223	+	Hdeb06	2321	+	Mmi14	160	-	4	Lsa02	550	-	6
+SM0411	14	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2501	+	Harg15	1883	+	Hano15	3293	+	Hdeb06	2375	+		-1	unknown	0	Lsa02	451	-	7
+SM0412	6	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2560	+	Harg15	1919	+	Hano15	3388	+	Hdeb06	2430	+	Mmi14	125	+	5	Lsa02	354	-	3
+SM0413	18	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2604	+	Harg15	1951	+	Hano15	3441	+	Hdeb06	2507	+	Mmi14	135	-	6		-1	unknown	0
+SM0414	6	hotspot_8	C_06_15	S_Anc15_Han06	Anc15	Anc15	Anc15	Hano15	Han06	2685	+	Harg15	2001	+	Hano15	3518	-	Hdeb06	2572	-	Mmi14	101	+	4	Lsa02	211	-	4
+SM0415	5	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	7	+	Harg07	693	-	Hano13	2895	+	Hdeb09	38	+		-1	unknown	0	Lsa06	1580	-	4
+SM0416	19	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	88	+	Harg07	646	-	Hano13	2928	-	Hdeb09	93	-	Mmi03	48	-	11	Lsa06	1481	+	13
+SM0417	27	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	210	+	Harg07	571	-	Hano13	1611	+	Hdeb09	969	-	Mmi03	562	+	20	Lsa06	252	+	21
+SM0418	6	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	254	+	Harg07	535	-	Hano13	1673	+	Hdeb09	924	+	Mmi03	592	+	5		-1	unknown	0
+SM0419	10	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	277	+	Harg07	515	-	Hano13	1714	+	Hdeb09	909	-	Mmi03	602	+	5	Lsa06	230	-	6
+SM0420	75	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	398	+	Harg07	430	-	Hano13	1303	-	Hdeb09	1199	+	Mmi03	661	+	56	Lsa06	325	+	54
+SM0421	27	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	510	+	Harg07	201	+	Hano13	1137	-	Hdeb09	1291	+	Mmi03	760	+	18	Lsa06	422	+	22
+SM0422	14	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	563	+	Harg07	310	-	Hano13	1066	-	Hdeb09	1338	+	Mmi03	819	+	8		-1	unknown	0
+SM0423	12	hotspot_8	C_04_07_13	S_Anc13_Han07	Anc13	Anc13	Aag07	Hano13	Han07	613	+	Harg07	261	-	Hano13	1035	-	Hdeb09	1532	-	Mmi07	1102	-	7		-1	unknown	0
+SM0424	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	691	+	Harg07	351	+	Hano07	1996	+	Hdeb02	1254	+	Mmi02	349	+	3	Lsa09	447	-	4
+SM0425	11	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	718	+	Harg07	160	-	Hano07	2043	+	Hdeb02	1282	+	Mmi02	414	+	7	Lsa09	396	-	6
+SM0426	10	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	743	+	Harg07	142	-	Hano07	2068	+	Hdeb02	1305	+	Mmi10	1064	+	3	Lsa04	3459	+	6
+SM0427	10	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	782	+	Harg07	1238	+	Hano07	2124	+	Hdeb02	1332	+	Mmi10	1076	+	5	Lsa05	981	-	10
+SM0428	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	800	+	Harg07	1249	+	Hano07	2141	+	Hdeb02	1346	+	Mmi10	1086	+	5	Lsa05	915	-	3
+SM0429	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	814	+	Harg07	1257	-	Hano07	2184	+	Hdeb02	1361	-	Mmi10	1126	-	3	Lsa03	2920	+	3
+SM0430	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	828	+	Harg07	1266	+	Hano07	2199	+	Hdeb02	1376	+	Mmi10	1106	-	4		-1	unknown	0
+SM0431	9	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	860	+	Harg07	1284	+	Hano07	2240	+	Hdeb02	1394	+	Mmi14	434	+	3		-1	unknown	0
+SM0432	10	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	940	+	Harg07	1331	+	Hano07	2381	+	Hdeb02	1463	+	Mmi14	478	+	4	Lsa02	1607	+	3
+SM0433	23	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1013	+	Harg07	1386	+	Hano07	2690	-	Hdeb02	1658	-	Mmi14	512	+	10	Lsa02	1665	+	10
+SM0434	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1070	+	Harg07	1416	+	Hano07	2614	-	Hdeb02	1595	-		-1	unknown	0	Lsa02	1803	+	3
+SM0435	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1091	+	Harg07	1440	+	Hano07	2575	-	Hdeb02	1569	-		-1	unknown	0		-1	unknown	0
+SM0436	9	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1124	+	Harg07	1463	+	Hano07	2525	-	Hdeb02	1545	-	Mmi14	554	+	7	Lsa02	1824	+	6
+SM0437	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1161	+	Harg07	1487	+	Hano07	2484	-	Hdeb02	1519	-	Mmi14	622	+	6	Lsa02	1859	+	5
+SM0438	10	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1176	+	Harg07	1501	+	Hano07	2463	-	Hdeb02	1506	-	Mmi14	653	-	6	Lsa02	1895	+	4
+SM0439	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1198	+	Harg07	1519	+	Hano07	2983	-	Hdeb02	1836	-		-1	unknown	0	Lsa02	1904	+	3
+SM0440	17	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1250	+	Harg07	1563	+	Hano07	2917	-	Hdeb02	1790	-	Mmi14	694	+	8	Lsa02	1980	+	7
+SM0441	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1294	+	Harg07	1599	+	Hano07	2858	-	Hdeb02	1746	-	Mmi14	738	+	6	Lsa02	2021	+	5
+SM0442	22	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1322	+	Harg07	1620	+	Hano07	2824	-	Hdeb02	1727	-	Mmi14	783	+	4	Lsa02	2089	+	5
+SM0443	12	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1399	+	Harg07	1664	+	Hano07	4090	-	Hdeb02	2443	-	Mmi14	1647	-	5	Lsa02	2923	-	6
+SM0444	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1424	+	Harg07	1684	+	Hano07	4044	-	Hdeb02	2427	-		-1	unknown	0		-1	unknown	0
+SM0445	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1436	+	Harg07	1695	+	Hano07	4018	-	Hdeb02	2395	+		-1	unknown	0	Lsa02	2625	+	4
+SM0446	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1451	+	Harg07	1706	+	Hano07	3994	-	Hdeb02	2409	+		-1	unknown	0	Lsa02	2657	+	3
+SM0447	10	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1485	+	Harg07	1734	+	Hano07	3970	-	Hdeb02	2380	-	Mmi14	1587	-	7	Lsa02	2695	+	7
+SM0448	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1513	+	Harg07	1756	+	Hano07	3925	-	Hdeb02	2355	-		-1	unknown	0	Lsa02	2725	+	3
+SM0449	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1532	+	Harg07	1773	+	Hano07	3906	-	Hdeb02	2338	-	Mmi14	1561	-	4	Lsa02	2741	+	6
+SM0450	12	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1562	+	Harg07	1790	-	Hano07	3878	-	Hdeb02	2318	-	Mmi14	1545	-	6	Lsa02	2761	+	7
+SM0451	13	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1587	+	Harg07	1816	+	Hano07	3842	-	Hdeb02	2297	-	Mmi14	1532	-	4	Lsa02	2790	+	4
+SM0452	21	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1648	+	Harg07	1854	+	Hano07	3784	-	Hdeb02	2258	-	Mmi14	1511	-	11	Lsa02	2822	+	12
+SM0453	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1692	+	Harg07	1885	+	Hano07	3747	-	Hdeb02	2234	-		-1	unknown	0		-1	unknown	0
+SM0454	15	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1716	+	Harg07	1907	+	Hano07	3686	-	Hdeb02	2205	-	Mmi14	1298	-	8	Lsa02	2604	-	10
+SM0455	15	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1758	+	Harg07	1937	+	Hano07	3632	-	Hdeb02	2178	-	Mmi14	1340	+	10		-1	unknown	0
+SM0456	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1781	+	Harg07	1967	+	Hano07	3582	-	Hdeb02	2157	-	Mmi14	1408	+	4		-1	unknown	0
+SM0457	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1824	+	Harg07	1989	+	Hano07	3536	-	Hdeb02	2136	-	Mmi14	1398	-	3	Lsa02	2532	-	3
+SM0458	8	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1844	+	Harg07	2004	+	Hano07	3486	-	Hdeb02	2114	-	Mmi14	1364	+	3	Lsa02	2518	-	5
+SM0459	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1860	+	Harg07	2015	+	Hano07	3465	-	Hdeb02	2103	-		-1	unknown	0	Lsa02	2493	-	4
+SM0460	16	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1883	+	Harg07	2031	+	Hano07	3424	-	Hdeb02	2087	-	Mmi14	1381	-	4	Lsa02	2463	-	10
+SM0461	14	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1928	+	Harg07	2060	+	Hano07	3393	-	Hdeb02	2068	-	Mmi01	2603	-	3	Lsa02	2411	-	9
+SM0462	13	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1953	+	Harg07	2081	+	Hano07	3306	-	Hdeb02	2029	-		-1	unknown	0	Lsa02	2352	-	6
+SM0463	14	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	1981	+	Harg07	2108	+	Hano07	3262	-	Hdeb02	1999	-	Mmi14	928	-	5	Lsa02	2316	-	6
+SM0464	13	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2040	+	Harg07	2156	+	Hano07	3095	+	Hdeb02	1941	-	Mmi14	852	-	5	Lsa02	2235	-	8
+SM0465	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2138	+	Harg07	2545	-	Hano07	3046	+	Hdeb02	1872	+	Mmi14	799	+	3	Lsa02	2151	+	5
+SM0466	19	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2179	+	Harg07	2507	-	Hano07	4154	+	Hdeb02	2614	-	Mmi14	1703	+	10	Lsa02	2998	+	7
+SM0467	5	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2195	+	Harg07	2490	-	Hano07	4176	+	Hdeb02	2598	-	Mmi14	1716	+	3	Lsa02	3018	+	3
+SM0468	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2222	+	Harg07	2466	-	Hano07	4213	+	Hdeb02	2568	-	Mmi14	1732	+	3	Lsa02	3096	-	4
+SM0469	14	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2253	+	Harg07	2441	-	Hano07	4265	+	Hdeb02	2540	-	Mmi14	1837	+	6	Lsa02	3067	-	9
+SM0470	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2340	+	Harg07	2372	-	Hano07	4370	+	Hdeb02	2509	-		-1	unknown	0		-1	unknown	0
+SM0471	7	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2364	+	Harg07	2354	-	Hano07	4406	+	Hdeb02	2489	-	Mmi14	1823	+	4	Lsa02	3264	+	4
+SM0472	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2394	+	Harg07	2332	-	Hano07	4442	+	Hdeb02	2466	-		-1	unknown	0	Lsa02	3302	+	4
+SM0473	12	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2482	+	Harg07	2300	-	Hano07	4521	+	Hdeb02	2700	+	Mmi14	1209	+	5	Lsa02	3360	+	6
+SM0474	9	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2541	+	Harg07	2259	-	Hano07	4565	+	Hdeb02	2734	+	Mmi14	1050	-	5	Lsa02	3413	+	4
+SM0475	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2574	+	Harg07	2240	-	Hano07	4602	+	Hdeb02	2754	+		-1	unknown	0	Lsa02	3436	+	3
+SM0476	8	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2592	+	Harg07	2222	-	Hano07	4653	+	Hdeb02	2773	+		-1	unknown	0	Lsa02	3459	+	4
+SM0477	6	hotspot_8	C_04_07_13	S_Anc07_Mmi14	Anc07_Mmi14	open_tie_A04_A07	Aag07	Hano07	Han07	2609	+	Harg07	2205	-	Hano07	4610	-	Hdeb02	2791	+	Mmi14	983	-	3	Lsa02	3517	-	4
+SM0478	9	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han07	2626	+	Harg07	2184	-	Hano02	2671	+	Hdeb02	2807	+	Mmi14	961	-	5	Lsa02	3568	+	5
+SM0479	6	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han07	2645	+	Harg07	2173	-	Hano02	2687	+	Hdeb02	2823	+		-1	unknown	0	Lsa02	3601	+	5
+SM0480	6	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	574	+	Harg08	453	+	Hano08	678	+	Hdeb10	86	+	Mmi08	674	+	4	Lsa08	875	-	4
+SM0481	14	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	603	+	Harg08	477	+	Hano08	710	+	Hdeb10	120	+	Mmi08	687	+	7	Lsa08	849	-	8
+SM0482	8	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	642	+	Harg08	503	+	Hano08	748	+	Hdeb10	157	+	Mmi08	696	+	6	Lsa08	825	-	7
+SM0483	13	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	662	+	Harg08	517	+	Hano08	768	+	Hdeb10	172	+	Mmi08	706	+	10	Lsa08	789	-	9
+SM0484	22	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	708	+	Harg08	552	+	Hano08	815	+	Hdeb10	211	+	Mmi08	746	+	13		-1	unknown	0
+SM0485	14	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	752	+	Harg08	593	+	Hano08	873	+	Hdeb10	258	+	Mmi08	802	+	8	Lsa08	700	-	9
+SM0486	11	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	765	+	Harg08	608	+	Hano08	891	+	Hdeb10	275	+	Mmi08	829	+	7	Lsa08	673	-	9
+SM0487	60	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	827	+	Harg08	673	+	Hano08	986	+	Hdeb10	334	+	Mmi08	884	+	42	Lsa08	627	-	44
+SM0488	62	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1022	+	Harg08	838	+	Hano08	1495	-	Hdeb10	764	-	Mmi08	1183	+	45	Lsa08	464	-	42
+SM0489	20	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1143	+	Harg08	934	+	Hano08	1339	-	Hdeb10	642	-	Mmi08	1302	+	14	Lsa08	364	-	12
+SM0490	28	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1212	+	Harg08	996	+	Hano08	1281	-	Hdeb10	567	-		-1	unknown	0	Lsa08	312	-	16
+SM0491	6	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1271	+	Harg08	1036	-	Hano08	1217	+	Hdeb10	519	+		-1	unknown	0	Lsa08	269	+	5
+SM0492	16	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1302	+	Harg08	1058	+	Hano08	1155	-	Hdeb10	478	-		-1	unknown	0		-1	unknown	0
+SM0493	6	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1341	+	Harg08	1087	+	Hano08	1124	-	Hdeb10	458	-	Mmi08	500	+	4	Lsa08	1073	-	3
+SM0494	63	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1443	+	Harg08	1174	+	Hano08	1698	-	Hdeb10	934	-		-1	unknown	0		-1	unknown	0
+SM0495	11	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1549	+	Harg08	1256	+	Hano08	1597	-	Hdeb10	842	-	Mmi11	1357	+	5	Lsa08	80	-	7
+SM0496	28	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1586	+	Harg08	1286	+	Hano08	1889	+	Hdeb10	1067	+	Mmi11	1316	+	18		-1	unknown	0
+SM0497	27	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1648	+	Harg08	1331	+	Hano08	1963	+	Hdeb10	1120	+		-1	unknown	0		-1	unknown	0
+SM0498	33	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1745	+	Harg08	1390	+	Hano08	2075	+	Hdeb10	1180	+	Mmi16	642	-	19		-1	unknown	0
+SM0499	31	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1852	+	Harg08	2187	-	Hano08	3325	+	Hdeb10	1992	+	Mmi13	1196	-	23	Lsa09	522	+	25
+SM0500	23	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1910	+	Harg08	2144	-	Hano08	3382	+	Hdeb10	2048	+	Mmi13	1165	-	14	Lsa09	589	+	17
+SM0501	9	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1950	+	Harg08	2111	-	Hano08	3434	+	Hdeb10	2080	+		-1	unknown	0	Lsa09	615	+	7
+SM0502	24	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	1997	+	Harg08	2076	-	Hano08	3244	+	Hdeb10	1948	-	Mmi13	1238	+	18	Lsa09	478	-	21
+SM0503	9	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2072	+	Harg08	2027	-	Hano08	3155	-	Hdeb10	1859	-	Mmi13	1260	+	8	Lsa09	433	-	6
+SM0504	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2097	+	Harg08	2009	+	Hano08	3123	-	Hdeb10	1839	-	Mmi13	1271	+	3	Lsa09	417	-	3
+SM0505	12	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2148	+	Harg08	1974	-	Hano08	3069	-	Hdeb10	1805	-		-1	unknown	0	Lsa06	2615	+	5
+SM0506	9	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2192	+	Harg08	1952	-	Hano08	2848	-	Hdeb10	1667	-	Mmi16	182	+	6		-1	unknown	0
+SM0507	12	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2211	+	Harg08	1939	-	Hano08	2816	-	Hdeb10	1644	-	Mmi16	225	-	4	Lsa05	22	+	4
+SM0508	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2225	+	Harg08	1926	-	Hano08	2784	+	Hdeb10	1634	-		-1	unknown	0	Lsa05	35	-	4
+SM0509	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2235	+	Harg08	1919	-	Hano08	2769	-	Hdeb10	1625	-		-1	unknown	0		-1	unknown	0
+SM0510	8	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2261	+	Harg08	1908	-	Hano08	2751	-	Hdeb10	1604	-	Mmi16	204	+	3	Lsa05	69	+	3
+SM0511	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2277	+	Harg08	1895	-	Hano08	2724	-	Hdeb10	1590	-	Mmi16	205	-	3	Lsa05	79	+	3
+SM0512	7	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2296	+	Harg08	1882	-	Hano08	2705	+	Hdeb10	1576	-	Mmi16	249	+	4	Lsa05	101	+	4
+SM0513	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2305	+	Harg08	1874	-	Hano08	2676	-	Hdeb10	1570	-	Mmi16	260	+	3		-1	unknown	0
+SM0514	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2333	+	Harg08	1850	+	Hano08	2645	-	Hdeb10	1251	+	Mmi16	269	-	3		-1	unknown	0
+SM0515	10	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2350	+	Harg08	1713	+	Hano08	2618	-	Hdeb10	1265	+	Mmi16	239	+	6	Lsa05	183	-	6
+SM0516	26	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2421	+	Harg08	1767	+	Hano08	2930	+	Hdeb10	1727	+	Mmi16	324	-	19	Lsa05	259	+	16
+SM0517	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2491	+	Harg08	1483	+	Hano08	3017	+	Hdeb10	1769	+		-1	unknown	0	Lsa05	344	+	3
+SM0518	7	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2516	+	Harg08	1493	+	Hano08	3041	+	Hdeb10	1788	+	Mmi16	276	-	5	Lsa05	354	+	5
+SM0519	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2537	+	Harg08	1505	+	Hano08	2468	+	Hdeb10	1358	-		-1	unknown	0	Lsa05	388	+	3
+SM0520	9	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2555	+	Harg08	1525	+	Hano08	2508	+	Hdeb10	1338	-		-1	unknown	0	Lsa05	410	+	5
+SM0521	8	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2575	+	Harg08	1539	+	Hano08	2533	+	Hdeb10	1318	-	Mmi16	374	-	3	Lsa05	438	+	6
+SM0522	18	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2649	+	Harg08	1594	+	Hano08	2416	-	Hdeb10	1397	+	Mmi16	446	+	4	Lsa05	521	+	9
+SM0523	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2676	+	Harg08	1614	+	Hano08	2389	-	Hdeb10	1412	+	Mmi16	449	+	4	Lsa05	536	+	3
+SM0524	12	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2704	+	Harg08	1638	-	Hano08	2363	-	Hdeb10	1434	+	Mmi16	461	+	4	Lsa05	582	+	5
+SM0525	5	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2720	+	Harg08	1630	-	Hano08	2332	-	Hdeb10	1449	+		-1	unknown	0		-1	unknown	0
+SM0526	7	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2745	+	Harg08	1670	+	Hano08	2306	-	Hdeb10	1469	+		-1	unknown	0		-1	unknown	0
+SM0527	7	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2758	+	Harg08	1681	+	Hano08	2291	+	Hdeb10	1480	+	Mmi16	419	-	5	Lsa06	3028	-	3
+SM0528	14	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2772	+	Harg08	1698	+	Hano08	2265	-	Hdeb10	1500	+	Mmi16	488	-	4	Lsa06	2951	-	7
+SM0529	10	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2855	+	Harg08	1809	-	Hano08	2228	-	Hdeb10	1535	+	Mmi16	529	+	8	Lsa05	818	-	6
+SM0530	7	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2866	+	Harg08	1473	-	Hano08	2207	-	Hdeb10	1547	+	Mmi16	537	+	5	Lsa05	814	-	5
+SM0531	9	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2914	+	Harg08	1439	-	Hano08	2158	-	Hdeb10	1229	-	Mmi16	596	+	9	Lsa05	771	+	5
+SM0532	6	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2968	+	Harg08	2249	+	Hano08	3556	+	Hdeb10	2110	-	Mmi13	1110	-	5	Lsa09	693	+	5
+SM0533	10	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	2978	+	Harg08	2259	+	Hano08	3570	+	Hdeb10	2098	-	Mmi13	1105	-	5	Lsa09	711	+	6
+SM0534	22	collinear_9	C_col_08	S_Anc08	Anc08	Anc08	Anc08	Hano08	Han08	3016	+	Harg08	2289	+	Hano08	3599	+	Hdeb10	2214	+	Mmi13	1080	-	18	Lsa09	738	+	17
+SM0535	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	27	+	Harg09	14	+	Hano09	145	-	Hdeb17	16	+		-1	unknown	0	Lsa07	1059	+	8
+SM0536	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	52	+	Harg09	35	+	Hano09	95	-	Hdeb17	42	+	Mmi12	1943	-	3	Lsa07	1095	+	3
+SM0537	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	85	+	Harg09	57	+	Hano09	71	-	Hdeb17	99	-	Mmi12	1900	-	5	Lsa07	1161	+	4
+SM0538	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	105	+	Harg09	67	+	Hano09	55	-	Hdeb17	77	-		-1	unknown	0	Lsa07	1178	+	5
+SM0539	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	196	+	Harg09	121	+	Hano09	276	+	Hdeb17	148	+	Mmi12	1603	-	5		-1	unknown	0
+SM0540	17	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	311	+	Harg09	174	+	Hano09	393	+	Hdeb17	213	+	Mmi12	1575	-	6	Lsa07	1269	+	8
+SM0541	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	409	+	Harg09	234	+	Hano09	521	+	Hdeb17	290	+	Mmi12	1566	-	5	Lsa07	1303	+	4
+SM0542	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	465	+	Harg09	261	+	Hano09	690	+	Hdeb17	326	+		-1	unknown	0	Lsa07	1351	+	5
+SM0543	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	541	+	Harg09	290	+	Hano09	775	+	Hdeb17	400	+		-1	unknown	0	Lsa07	1404	+	3
+SM0544	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	616	+	Harg09	317	+	Hano09	866	+	Hdeb17	439	+		-1	unknown	0	Lsa07	1440	+	3
+SM0545	24	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	799	+	Harg09	599	-	Hano09	1190	+	Hdeb17	600	+		-1	unknown	0	Lsa07	1721	+	16
+SM0546	9	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	851	+	Harg09	564	-	Hano09	1287	+	Hdeb17	641	+	Mmi12	1406	+	4	Lsa07	1838	-	6
+SM0547	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	878	+	Harg09	537	-	Hano09	1338	+	Hdeb17	671	+	Mmi12	1421	+	3	Lsa09	3542	+	4
+SM0548	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	900	+	Harg09	510	-	Hano09	1381	+	Hdeb17	703	+	Mmi12	1372	+	4	Lsa09	3449	-	7
+SM0549	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	959	+	Harg09	474	-	Hano09	1468	+	Hdeb17	752	+		-1	unknown	0		-1	unknown	0
+SM0550	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	981	+	Harg09	460	-	Hano09	1483	+	Hdeb17	780	-		-1	unknown	0	Lsa09	3360	-	3
+SM0551	25	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1133	+	Harg09	688	+	Hano09	1610	+	Hdeb17	837	+	Mmi02	2088	-	12		-1	unknown	0
+SM0552	9	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1165	+	Harg09	722	+	Hano09	1660	+	Hdeb17	867	+	Mmi02	2145	-	4	Lsa09	2216	-	5
+SM0553	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1194	+	Harg09	740	+	Hano09	1718	+	Hdeb17	889	+		-1	unknown	0	Lsa09	2171	-	5
+SM0554	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1226	+	Harg09	759	+	Hano09	1754	+	Hdeb16	2329	-	Mmi02	2166	-	4	Lsa09	2143	-	5
+SM0555	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1271	+	Harg09	785	+	Hano09	1818	+	Hdeb16	2307	-		-1	unknown	0	Lsa09	2099	-	3
+SM0556	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1314	+	Harg09	813	+	Hano09	1863	+	Hdeb16	2282	-	Mmi02	2016	+	5	Lsa09	2078	-	5
+SM0557	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1337	+	Harg09	833	+	Hano09	1913	+	Hdeb16	2235	-	Mmi02	1989	-	5	Lsa09	2040	-	3
+SM0558	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1371	+	Harg09	866	+	Hano09	1956	+	Hdeb16	2208	-	Mmi02	1928	+	3	Lsa09	1994	-	12
+SM0559	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1398	+	Harg09	884	+	Hano09	1992	+	Hdeb16	2179	-	Mmi02	1943	+	3	Lsa09	1961	-	3
+SM0560	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1427	+	Harg09	898	+	Hano09	2040	+	Hdeb16	2164	-	Mmi02	1956	-	9	Lsa09	1945	-	9
+SM0561	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1454	+	Harg09	916	+	Hano09	2070	+	Hdeb16	2153	-	Mmi02	1910	-	3	Lsa09	1925	-	4
+SM0562	13	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1504	+	Harg09	956	+	Hano09	2160	+	Hdeb16	2104	-	Mmi02	1876	+	8	Lsa09	1851	-	10
+SM0563	18	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1544	+	Harg09	992	+	Hano09	2213	+	Hdeb16	2070	-		-1	unknown	0	Lsa09	1818	-	11
+SM0564	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1572	+	Harg09	1015	+	Hano09	2257	+	Hdeb16	2040	-	Mmi02	878	+	5	Lsa09	1789	-	4
+SM0565	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1587	+	Harg09	1026	+	Hano09	2298	+	Hdeb16	2027	-	Mmi02	899	+	3	Lsa09	1767	-	6
+SM0566	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1643	+	Harg09	1075	+	Hano09	2368	+	Hdeb16	1970	-	Mmi02	2274	+	10	Lsa04	3627	+	9
+SM0567	14	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1670	+	Harg09	1092	+	Hano09	2914	-	Hdeb16	1592	+		-1	unknown	0	Lsa04	4604	+	11
+SM0568	16	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1693	+	Harg09	1113	+	Hano09	2890	-	Hdeb16	1612	+	Mmi02	2519	-	3	Lsa04	4628	+	14
+SM0569	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1714	+	Harg09	1128	+	Hano09	2851	+	Hdeb16	1627	+		-1	unknown	0	Lsa04	4645	+	3
+SM0570	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1726	+	Harg09	1138	+	Hano09	2868	+	Hdeb16	1641	+		-1	unknown	0	Lsa04	4663	+	8
+SM0571	6	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han09	1740	+	Harg09	1151	+	Hano08	1767	-	Hdeb16	1651	+	Mmi02	2506	-	4	Lsa04	4672	+	5
+SM0572	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1761	+	Harg09	1171	+	Hano09	2823	+	Hdeb16	1668	+	Mmi02	2489	-	8	Lsa04	4682	+	5
+SM0573	50	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1842	+	Harg09	1235	+	Hano09	2755	-	Hdeb16	1743	+	Mmi02	2447	-	24	Lsa04	3733	+	30
+SM0574	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1896	+	Harg09	1281	+	Hano09	2651	-	Hdeb16	1796	+		-1	unknown	0	Lsa08	3326	-	5
+SM0575	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1936	+	Harg09	1323	+	Hano09	2565	-	Hdeb16	1839	+	Mmi02	2393	-	9	Lsa08	3258	-	11
+SM0576	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1960	+	Harg09	1343	+	Hano09	2528	-	Hdeb16	1858	+	Mmi02	2378	-	3	Lsa08	3225	-	7
+SM0577	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1979	+	Harg09	1356	+	Hano09	2509	+	Hdeb16	1885	+	Mmi02	2369	-	6	Lsa08	3177	-	4
+SM0578	14	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	1999	+	Harg09	1369	+	Hano09	2455	+	Hdeb16	1897	+	Mmi02	2347	-	10	Lsa04	3554	+	8
+SM0579	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2013	+	Harg09	1381	+	Hano09	2474	+	Hdeb16	1907	+	Mmi02	2338	-	4	Lsa04	3597	+	5
+SM0580	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2035	+	Harg09	1399	+	Hano09	2420	-	Hdeb16	1940	+	Mmi02	2293	-	5	Lsa04	3666	-	9
+SM0581	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2101	+	Harg09	1456	+	Hano09	4436	+	Hdeb16	586	-	Mmi19	577	-	6	Lsa04	3794	+	5
+SM0582	25	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2140	+	Harg09	1496	+	Hano09	4495	+	Hdeb16	557	-	Mmi19	536	-	17	Lsa04	3853	+	20
+SM0583	11	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2169	+	Harg09	1525	+	Hano09	4553	+	Hdeb16	526	-	Mmi19	512	-	5	Lsa04	3914	+	7
+SM0584	14	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2194	+	Harg09	1543	+	Hano09	4578	+	Hdeb16	511	-	Mmi19	487	-	9	Lsa04	3932	+	12
+SM0585	18	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2230	+	Harg09	1574	+	Hano09	4633	+	Hdeb16	472	-	Mmi19	464	-	9	Lsa04	3969	+	10
+SM0586	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2270	+	Harg09	1606	+	Hano09	4684	+	Hdeb16	448	-	Mmi19	431	-	6	Lsa04	4018	+	8
+SM0587	20	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2321	+	Harg09	1635	+	Hano09	4739	+	Hdeb16	414	-	Mmi19	384	-	14	Lsa04	4063	+	13
+SM0588	12	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2349	+	Harg09	1657	+	Hano09	4788	-	Hdeb16	390	-	Mmi19	336	-	7	Lsa04	4096	+	6
+SM0589	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2369	+	Harg09	1672	+	Hano09	4758	-	Hdeb16	377	-	Mmi19	313	-	6	Lsa04	4119	+	5
+SM0590	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2417	+	Harg09	1707	+	Hano09	4819	+	Hdeb16	343	-	Mmi19	304	-	6	Lsa04	4149	+	3
+SM0591	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2430	+	Harg09	1718	+	Hano09	4844	+	Hdeb16	332	-	Mmi19	291	-	6	Lsa04	4170	+	4
+SM0592	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2449	+	Harg09	1736	+	Hano09	4872	+	Hdeb16	315	-	Mmi19	264	-	4	Lsa04	4202	+	4
+SM0593	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2483	+	Harg09	1771	+	Hano09	4897	+	Hdeb16	295	-	Mmi19	246	-	6	Lsa04	4231	+	5
+SM0594	36	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2531	+	Harg09	1810	+	Hano09	4951	+	Hdeb16	247	-	Mmi19	190	-	24	Lsa04	4412	+	25
+SM0595	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2578	+	Harg09	1844	+	Hano09	4995	+	Hdeb16	215	-	Mmi19	144	-	4	Lsa04	4377	-	3
+SM0596	38	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2650	+	Harg09	1887	+	Hano09	3145	-	Hdeb16	1401	+	Mmi19	92	-	21	Lsa04	4334	+	28
+SM0597	16	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2722	+	Harg09	1950	+	Hano09	3049	-	Hdeb16	1464	+	Mmi02	2592	-	10	Lsa04	4499	+	11
+SM0598	18	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2748	+	Harg09	1972	+	Hano09	3017	-	Hdeb16	1495	+		-1	unknown	0	Lsa04	4530	+	10
+SM0599	16	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2786	+	Harg09	2001	+	Hano09	2957	-	Hdeb16	1562	+	Mmi19	32	-	5	Lsa04	4569	+	12
+SM0600	23	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2838	+	Harg09	2042	+	Hano09	4336	-	Hdeb16	656	+	Mmi19	649	+	18	Lsa04	3433	-	19
+SM0601	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2871	+	Harg09	2070	+	Hano09	4296	-	Hdeb16	679	+	Mmi19	678	+	3	Lsa04	3384	-	4
+SM0602	9	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2885	+	Harg09	2081	+	Hano09	4276	-	Hdeb16	691	+	Mmi19	693	+	5	Lsa04	3370	-	5
+SM0603	31	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2934	+	Harg09	2122	+	Hano09	4220	-	Hdeb16	728	+	Mmi19	727	+	18	Lsa04	3305	-	20
+SM0604	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	2979	+	Harg09	2158	+	Hano09	4148	-	Hdeb16	765	+	Mmi19	765	+	5	Lsa04	3248	-	4
+SM0605	33	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3022	+	Harg09	2197	+	Hano09	4082	-	Hdeb16	807	+	Mmi19	840	+	25		-1	unknown	0
+SM0606	46	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3097	+	Harg09	2255	+	Hano09	3961	-	Hdeb16	881	+	Mmi19	899	+	31	Lsa04	3081	-	33
+SM0607	17	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3165	+	Harg09	2307	+	Hano09	3867	-	Hdeb16	950	+	Mmi19	951	+	10	Lsa04	2965	-	10
+SM0608	19	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3187	+	Harg09	2332	+	Hano09	3819	-	Hdeb16	978	+	Mmi19	966	+	13	Lsa04	2930	-	14
+SM0609	6	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3213	+	Harg09	2353	+	Hano09	3792	-	Hdeb16	996	+	Mmi19	990	+	4	Lsa04	2881	-	4
+SM0610	37	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3265	+	Harg09	2391	+	Hano09	3714	-	Hdeb16	1037	+	Mmi19	1020	+	31		-1	unknown	0
+SM0611	23	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3349	+	Harg09	2450	+	Hano09	3629	-	Hdeb16	1098	+	Mmi19	1067	+	13	Lsa04	2088	+	17
+SM0612	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3372	+	Harg09	2467	+	Hano09	3596	-	Hdeb16	1123	+	Mmi19	1086	+	3	Lsa04	2121	+	3
+SM0613	25	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3403	+	Harg09	2489	+	Hano09	3553	-	Hdeb16	1150	+	Mmi19	1105	+	17	Lsa04	2160	+	18
+SM0614	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3431	+	Harg09	2509	+	Hano09	3519	-	Hdeb16	1169	+	Mmi19	1133	+	3	Lsa04	2188	+	3
+SM0615	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3439	+	Harg09	2517	+	Hano09	3505	-	Hdeb16	1179	+	Mmi19	1127	+	3	Lsa04	2206	+	6
+SM0616	24	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3501	+	Harg09	2571	+	Hano09	3410	-	Hdeb16	1222	+	Mmi19	1189	+	15	Lsa04	2287	+	15
+SM0617	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3532	+	Harg09	2595	+	Hano09	3356	-	Hdeb16	1250	+	Mmi19	1224	+	7	Lsa04	2320	+	7
+SM0618	17	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3566	+	Harg09	2618	+	Hano09	3319	-	Hdeb16	1274	+	Mmi19	1250	+	12	Lsa04	2353	+	6
+SM0619	9	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3598	+	Harg09	2645	+	Hano09	3287	-	Hdeb16	1303	+	Mmi19	1272	+	5	Lsa04	2395	+	4
+SM0620	9	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3623	+	Harg09	2667	+	Hano09	3248	-	Hdeb16	1327	+	Mmi19	1291	+	6	Lsa04	2797	-	5
+SM0621	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3658	+	Harg09	2694	+	Hano09	5021	+	Hdeb16	207	-	Mmi19	1311	+	4	Lsa04	2768	-	3
+SM0622	10	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3670	+	Harg09	2704	+	Hano09	5042	+	Hdeb16	196	-	Mmi19	1318	+	4	Lsa04	2757	-	7
+SM0623	7	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han09	3695	+	Harg09	2723	+	Hano01	2661	-	Hdeb16	173	-	Mmi19	1330	+	5	Lsa04	2710	-	6
+SM0624	7	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han09	3706	+	Harg09	2734	+	Hano01	2649	-	Hdeb16	165	-	Mmi19	1337	+	5	Lsa04	2694	-	4
+SM0625	5	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3741	+	Harg09	2764	+	Hano09	5104	+	Hdeb16	120	-		-1	unknown	0	Lsa04	2642	-	3
+SM0626	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3756	+	Harg09	2778	+	Hano09	5124	+	Hdeb16	109	-	Mmi19	1374	+	4	Lsa04	2617	-	5
+SM0627	7	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3772	+	Harg09	2791	+	Hano09	5145	+	Hdeb16	98	-	Mmi19	1380	+	4	Lsa04	2605	-	4
+SM0628	16	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3787	+	Harg09	2804	+	Hano09	5161	+	Hdeb16	86	-	Mmi19	1387	+	7	Lsa04	2583	-	12
+SM0629	16	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3830	+	Harg09	2839	+	Hano09	5232	+	Hdeb16	50	-	Mmi19	1432	+	14	Lsa04	2526	-	13
+SM0630	15	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3855	+	Harg09	2858	+	Hano09	5262	+	Hdeb16	31	-	Mmi19	1453	+	7	Lsa04	2500	-	10
+SM0631	8	collinear_9	C_col_09	S_Anc09	Anc09	Anc09	Anc09	Hano09	Han09	3884	+	Harg09	2884	+	Hano09	5303	+	Hdeb16	9	-	Mmi19	1478	+	7		-1	unknown	0
+SM0632	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	136	+	Harg10	866	-	Hano10	177	+	Hdeb19	895	-	Mmi16	151	+	4	Lsa06	2674	-	3
+SM0633	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	163	+	Harg10	851	-	Hano10	212	-	Hdeb19	868	-	Mmi13	1290	+	4	Lsa09	375	-	3
+SM0634	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	212	+	Harg10	783	+	Hano10	500	-	Hdeb19	702	+	Mmi13	1305	+	4	Lsa09	351	-	4
+SM0635	18	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	267	+	Harg10	812	+	Hano10	415	-	Hdeb19	738	+	Mmi13	1341	+	9	Lsa09	318	-	9
+SM0636	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	294	+	Harg10	837	+	Hano10	353	-	Hdeb19	761	+	Mmi13	1354	+	3	Lsa09	298	-	4
+SM0637	14	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	328	+	Harg10	751	-	Hano10	298	-	Hdeb19	792	+	Mmi13	1369	+	9	Lsa09	271	-	12
+SM0638	15	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	360	+	Harg10	728	-	Hano10	259	-	Hdeb19	814	+	Mmi13	1385	-	10	Lsa09	241	-	10
+SM0639	11	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	413	+	Harg10	694	-	Hano10	576	+	Hdeb19	337	+	Mmi13	1322	+	10	Lsa09	202	-	7
+SM0640	9	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	443	+	Harg10	672	-	Hano10	610	+	Hdeb19	360	+	Mmi13	1424	+	6	Lsa09	171	-	7
+SM0641	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	456	+	Harg10	660	-	Hano10	632	+	Hdeb19	374	+		-1	unknown	0	Lsa09	160	-	4
+SM0642	21	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	502	+	Harg10	620	-	Hano10	690	+	Hdeb19	411	+	Mmi13	1453	+	13	Lsa09	118	-	16
+SM0643	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	544	+	Harg10	599	-	Hano10	745	+	Hdeb19	446	+	Mmi13	1468	+	4	Lsa09	96	-	5
+SM0644	17	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	571	+	Harg10	575	-	Hano10	777	+	Hdeb19	472	+	Mmi13	1480	+	13		-1	unknown	0
+SM0645	8	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	618	+	Harg10	542	-	Hano10	848	+	Hdeb19	514	+	Mmi13	1504	+	6	Lsa09	32	-	3
+SM0646	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	650	+	Harg10	524	-	Hano10	878	+	Hdeb19	538	+	Mmi13	1552	+	6	Lsa09	12	-	4
+SM0647	22	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	681	+	Harg10	499	-	Hano10	946	+	Hdeb19	569	+	Mmi13	1558	+	4		-1	unknown	0
+SM0648	12	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	741	+	Harg10	464	-	Hano10	1043	+	Hdeb19	606	+	Mmi13	1581	+	10	Lsa09	1111	-	9
+SM0649	14	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	802	+	Harg10	426	-	Hano10	1120	+	Hdeb19	647	+	Mmi13	1612	+	8	Lsa09	1059	-	10
+SM0650	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	817	+	Harg10	401	+	Hano10	1185	-	Hdeb19	677	-		-1	unknown	0	Lsa09	1026	+	6
+SM0651	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	848	+	Harg10	389	-	Hano10	1206	+	Hdeb19	687	+	Mmi13	1632	+	3		-1	unknown	0
+SM0652	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	903	+	Harg10	361	-	Hano10	1263	+	Hdeb19	297	+		-1	unknown	0	Lsa09	983	-	4
+SM0653	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	916	+	Harg10	352	-	Hano10	1279	+	Hdeb19	309	+		-1	unknown	0	Lsa09	973	-	4
+SM0654	17	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1012	+	Harg10	312	-	Hano10	1388	+	Hdeb19	200	+	Mmi13	1042	-	10	Lsa09	780	+	12
+SM0655	18	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1065	+	Harg10	278	-	Hano10	1443	+	Hdeb19	248	+	Mmi13	1017	-	7	Lsa09	814	+	12
+SM0656	17	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1132	+	Harg10	231	-	Hano10	1563	+	Hdeb19	100	-	Mmi13	994	-	16	Lsa09	858	+	15
+SM0657	8	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1170	+	Harg10	207	-	Hano10	1611	+	Hdeb19	74	-		-1	unknown	0	Lsa09	890	+	6
+SM0658	25	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1201	+	Harg10	172	-	Hano10	1694	+	Hdeb19	43	-	Mmi13	940	-	17	Lsa09	919	+	22
+SM0659	15	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1350	+	Harg10	81	-	Hano10	1816	+	Hdeb21	743	-	Mmi11	1247	-	13	Lsa04	1883	+	13
+SM0660	30	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1477	+	Harg10	986	+	Hano10	1986	+	Hdeb21	638	-	Mmi11	1160	-	16	Lsa04	1985	+	17
+SM0661	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1521	+	Harg10	1022	+	Hano10	2082	-	Hdeb21	586	+	Mmi11	1133	-	6	Lsa05	3613	+	4
+SM0662	8	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1539	+	Harg10	1037	+	Hano10	2058	-	Hdeb21	602	+	Mmi11	1119	-	7	Lsa05	3591	-	5
+SM0663	35	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1610	+	Harg10	1085	+	Hano10	2189	+	Hdeb21	501	-	Mmi11	1090	-	28		-1	unknown	0
+SM0664	33	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1698	+	Harg10	1146	+	Hano10	2332	-	Hdeb21	400	+	Mmi11	1038	-	23	Lsa05	2501	+	23
+SM0665	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1755	+	Harg10	1190	+	Hano10	2262	-	Hdeb21	446	+	Mmi11	1016	-	4	Lsa05	2532	+	3
+SM0666	11	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1779	+	Harg10	1208	+	Hano10	2221	-	Hdeb21	471	+	Mmi11	989	-	6	Lsa05	2565	+	6
+SM0667	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1795	+	Harg10	1223	+	Hano10	2414	+	Hdeb21	348	-	Mmi11	979	-	8	Lsa05	2585	+	6
+SM0668	13	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1836	+	Harg10	1248	+	Hano10	2469	+	Hdeb21	306	-	Mmi11	966	-	6	Lsa05	2619	+	7
+SM0669	8	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1864	+	Harg10	1269	+	Hano10	2516	+	Hdeb21	278	-	Mmi11	950	-	7	Lsa05	2642	+	8
+SM0670	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1883	+	Harg10	1284	+	Hano10	2547	+	Hdeb21	262	-		-1	unknown	0	Lsa05	2655	+	4
+SM0671	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1899	+	Harg10	1301	-	Hano10	2589	-	Hdeb21	243	+		-1	unknown	0	Lsa05	2670	-	3
+SM0672	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1937	+	Harg10	1316	+	Hano10	2648	-	Hdeb21	228	-	Mmi11	918	-	5	Lsa05	2704	+	6
+SM0673	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	1951	+	Harg10	1326	+	Hano10	2608	-	Hdeb21	215	-	Mmi11	904	-	4	Lsa05	2690	+	5
+SM0674	17	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2049	+	Harg10	1395	+	Hano10	2698	+	Hdeb21	140	+	Mmi11	869	-	10	Lsa05	2777	+	14
+SM0675	21	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2114	+	Harg10	1443	+	Hano10	3219	-	Hdeb27	184	-	Mmi11	248	-	12	Lsa05	3111	-	15
+SM0676	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2158	+	Harg10	1484	+	Hano10	3136	-	Hdeb27	145	-	Mmi11	166	-	5	Lsa05	3074	-	4
+SM0677	9	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2203	+	Harg10	1515	+	Hano10	3062	-	Hdeb27	111	-	Mmi11	144	-	7	Lsa05	3037	-	7
+SM0678	15	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2252	+	Harg10	1552	+	Hano10	2994	-	Hdeb27	69	-	Mmi11	95	+	6	Lsa05	2991	-	10
+SM0679	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2283	+	Harg10	1577	+	Hano10	2945	-	Hdeb27	42	-	Mmi11	101	-	5	Lsa05	2965	-	6
+SM0680	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2329	+	Harg10	1610	+	Hano10	2869	-	Hdeb21	17	+	Mmi11	37	-	5	Lsa05	2921	-	6
+SM0681	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2343	+	Harg10	1619	+	Hano10	2850	-	Hdeb21	33	+		-1	unknown	0		-1	unknown	0
+SM0682	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2356	+	Harg10	1628	+	Hano10	2830	-	Hdeb21	45	+		-1	unknown	0	Lsa05	2881	-	4
+SM0683	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2382	+	Harg10	1647	+	Hano10	2802	-	Hdeb21	204	-		-1	unknown	0	Lsa05	2859	-	5
+SM0684	16	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2407	+	Harg10	1669	+	Hano10	2767	-	Hdeb21	182	-	Mmi11	7	-	3	Lsa05	2821	-	12
+SM0685	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2433	+	Harg10	1688	+	Hano10	2729	-	Hdeb21	158	-	Mmi11	857	+	5	Lsa05	2803	-	6
+SM0686	11	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2479	+	Harg10	1717	+	Hano10	3834	-	Hdeb27	576	-	Mmi11	558	-	6	Lsa05	2025	-	8
+SM0687	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2494	+	Harg10	1731	+	Hano10	3784	+	Hdeb27	559	-	Mmi11	546	-	3		-1	unknown	0
+SM0688	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2510	+	Harg10	1742	+	Hano10	3801	+	Hdeb27	550	-	Mmi11	543	-	4		-1	unknown	0
+SM0689	12	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2523	+	Harg10	1757	+	Hano10	3762	+	Hdeb27	530	+	Mmi11	526	+	5	Lsa05	1957	+	11
+SM0690	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2538	+	Harg10	1770	+	Hano10	3814	-	Hdeb27	542	+		-1	unknown	0	Lsa05	1975	+	4
+SM0691	12	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2568	+	Harg10	1793	+	Hano10	3721	-	Hdeb27	498	-	Mmi11	504	-	8	Lsa05	1923	-	8
+SM0692	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2595	+	Harg10	1814	+	Hano10	3677	-	Hdeb27	466	-	Mmi11	480	+	6		-1	unknown	0
+SM0693	12	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2626	+	Harg10	1834	+	Hano10	3647	-	Hdeb27	447	-		-1	unknown	0	Lsa05	1851	-	7
+SM0694	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2648	+	Harg10	1848	+	Hano10	3618	-	Hdeb27	426	-	Mmi11	412	+	7	Lsa05	1817	-	7
+SM0695	9	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2714	+	Harg10	1883	+	Hano10	3560	-	Hdeb27	379	-		-1	unknown	0		-1	unknown	0
+SM0696	10	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2727	+	Harg10	1897	+	Hano10	3525	-	Hdeb27	361	-	Mmi11	376	-	6	Lsa05	3314	-	5
+SM0697	29	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2818	+	Harg10	1944	+	Hano10	3437	-	Hdeb27	305	-	Mmi11	340	-	20	Lsa05	3254	-	22
+SM0698	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2846	+	Harg10	1969	+	Hano10	3379	-	Hdeb27	280	-	Mmi11	322	-	5	Lsa05	3222	-	4
+SM0699	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2853	+	Harg10	1975	+	Hano10	3363	-	Hdeb27	272	-	Mmi11	243	-	3	Lsa05	3206	-	4
+SM0700	7	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2882	+	Harg10	1995	+	Hano10	3322	-	Hdeb27	253	-	Mmi11	232	-	6	Lsa05	3185	-	5
+SM0701	6	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2942	+	Harg10	2042	+	Hano10	3907	+	Hdeb27	630	+	Mmi11	586	+	4	Lsa05	2123	+	4
+SM0702	13	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2959	+	Harg10	2059	+	Hano10	3931	+	Hdeb27	655	+	Mmi11	599	+	7	Lsa05	2143	+	8
+SM0703	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	2995	+	Harg10	2082	+	Hano10	4015	-	Hdeb27	681	+	Mmi11	619	+	4	Lsa05	2184	-	3
+SM0704	18	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3038	+	Harg10	2116	+	Hano10	4068	+	Hdeb27	728	+	Mmi11	643	+	12		-1	unknown	0
+SM0705	12	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3069	+	Harg10	2140	+	Hano10	4108	+	Hdeb27	750	+	Mmi11	657	+	6	Lsa05	2278	+	8
+SM0706	9	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3093	+	Harg10	2159	+	Hano10	4137	+	Hdeb27	769	+	Mmi11	666	+	7	Lsa05	2295	+	5
+SM0707	5	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3127	+	Harg10	2178	-	Hano10	4194	-	Hdeb27	815	-		-1	unknown	0	Lsa05	2342	-	3
+SM0708	21	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3181	+	Harg10	2204	+	Hano10	4239	+	Hdeb27	841	+	Mmi11	722	+	14		-1	unknown	0
+SM0709	29	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3237	+	Harg10	2248	+	Hano10	4321	+	Hdeb27	893	+	Mmi11	774	+	15		-1	unknown	0
+SM0710	9	collinear_9	C_col_10	S_Anc10	Anc10	Anc10	Anc10	Hano10	Han10	3281	+	Harg10	2284	+	Hano10	4397	+	Hdeb27	933	+	Mmi11	807	+	3	Lsa05	3433	-	5
+SM0711	18	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	17	+	Harg11	12	+	Hano11	22	+	Hdeb03	18	+	Mmi11	2241	-	10	Lsa09	1188	+	14
+SM0712	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	47	+	Harg11	33	+	Hano11	64	-	Hdeb03	44	+	Mmi11	2214	-	4		-1	unknown	0
+SM0713	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	78	+	Harg11	55	+	Hano11	99	+	Hdeb03	62	+		-1	unknown	0	Lsa09	1428	-	3
+SM0714	10	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	127	+	Harg11	80	+	Hano11	132	+	Hdeb03	90	+	Mmi11	2192	+	3	Lsa09	1375	-	7
+SM0715	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	151	+	Harg11	99	+	Hano11	150	+	Hdeb03	111	+		-1	unknown	0	Lsa09	1358	-	6
+SM0716	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	177	+	Harg11	121	+	Hano11	197	+	Hdeb03	131	+	Mmi11	1394	-	3	Lsa04	4108	-	3
+SM0717	14	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	195	+	Harg11	135	+	Hano11	224	+	Hdeb03	145	+	Mmi11	1383	-	7	Lsa04	4080	-	8
+SM0718	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	222	+	Harg11	157	+	Hano11	249	+	Hdeb03	171	+	Mmi08	1638	-	5		-1	unknown	0
+SM0719	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	245	+	Harg11	169	+	Hano11	257	-	Hdeb03	187	+		-1	unknown	0		-1	unknown	0
+SM0720	17	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	272	+	Harg11	188	+	Hano11	334	+	Hdeb03	204	+	Mmi08	1686	+	9	Lsa04	3973	-	6
+SM0721	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	313	+	Harg11	215	+	Hano11	374	+	Hdeb03	238	+	Mmi08	1759	+	6	Lsa04	3868	-	4
+SM0722	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	341	+	Harg11	235	+	Hano11	411	+	Hdeb03	261	+	Mmi08	1772	+	4	Lsa04	3789	-	5
+SM0723	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	349	+	Harg11	243	+	Hano11	431	+	Hdeb03	270	+	Mmi08	1779	+	5	Lsa04	3510	+	6
+SM0724	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	365	+	Harg11	254	+	Hano11	448	+	Hdeb03	283	+	Mmi08	1792	+	4		-1	unknown	0
+SM0725	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	373	+	Harg11	261	+	Hano11	456	+	Hdeb03	288	+	Mmi08	1795	+	3	Lsa04	3475	+	3
+SM0726	14	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	397	+	Harg11	278	+	Hano11	486	+	Hdeb03	303	+	Mmi08	1808	+	11	Lsa04	3451	-	6
+SM0727	11	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	441	+	Harg11	305	+	Hano11	541	+	Hdeb03	336	+	Mmi07	270	+	4	Lsa07	2562	+	5
+SM0728	21	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	491	+	Harg11	338	+	Hano11	583	+	Hdeb03	371	+	Mmi07	295	+	15	Lsa07	2596	+	17
+SM0729	11	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	539	+	Harg11	372	+	Hano11	644	+	Hdeb03	408	+	Mmi07	361	-	9	Lsa07	2662	+	8
+SM0730	14	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	619	+	Harg11	432	+	Hano11	768	+	Hdeb03	498	+		-1	unknown	0	Lsa07	2717	+	9
+SM0731	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	652	+	Harg11	450	+	Hano11	808	+	Hdeb03	622	-	Mmi07	426	+	4	Lsa07	2737	+	3
+SM0732	21	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	691	+	Harg11	479	+	Hano11	862	+	Hdeb03	593	-	Mmi07	462	+	20	Lsa07	2782	+	17
+SM0733	21	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	737	+	Harg11	512	+	Hano11	908	+	Hdeb03	559	-	Mmi07	511	+	16	Lsa07	2834	+	18
+SM0734	11	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	845	+	Harg11	568	+	Hano11	1020	+	Hdeb03	678	+	Mmi07	588	+	6	Lsa07	2888	+	8
+SM0735	15	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	895	+	Harg11	606	+	Hano11	1519	-	Hdeb03	988	-	Mmi07	892	-	9		-1	unknown	0
+SM0736	12	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	937	+	Harg11	637	+	Hano11	1460	-	Hdeb03	951	-	Mmi07	786	+	8	Lsa07	3098	-	8
+SM0737	9	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	969	+	Harg11	660	-	Hano11	1437	+	Hdeb03	938	+	Mmi07	812	-	7	Lsa07	3086	+	6
+SM0738	10	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1001	+	Harg11	691	+	Hano11	1369	-	Hdeb03	907	-	Mmi07	830	+	7	Lsa07	3071	-	6
+SM0739	16	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1032	+	Harg11	720	+	Hano11	1321	-	Hdeb03	880	-	Mmi07	850	+	11	Lsa07	3047	-	14
+SM0740	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1055	+	Harg11	739	+	Hano11	1288	-	Hdeb03	858	-	Mmi07	873	-	4		-1	unknown	0
+SM0741	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1104	+	Harg11	766	+	Hano11	1218	-	Hdeb03	808	-	Mmi07	755	-	3	Lsa07	2987	-	4
+SM0742	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1130	+	Harg11	788	+	Hano11	1187	-	Hdeb03	775	-	Mmi07	742	-	6	Lsa07	2970	-	7
+SM0743	11	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1142	+	Harg11	800	+	Hano11	1166	-	Hdeb03	762	-	Mmi07	636	-	8	Lsa07	2960	-	7
+SM0744	17	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1178	+	Harg11	819	+	Hano11	1127	-	Hdeb03	738	-	Mmi07	676	+	15	Lsa07	2946	-	15
+SM0745	9	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1203	+	Harg11	839	+	Hano11	1095	-	Hdeb03	718	-	Mmi07	717	+	6	Lsa07	2929	-	8
+SM0746	5	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1215	+	Harg11	848	+	Hano11	1084	-	Hdeb03	710	-		-1	unknown	0	Lsa07	2915	+	5
+SM0747	8	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1253	+	Harg11	872	+	Hano11	1604	+	Hdeb03	1053	+	Mmi07	880	+	6	Lsa07	2118	-	7
+SM0748	19	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1294	+	Harg11	900	+	Hano11	1649	+	Hdeb03	1093	+	Mmi07	928	+	10	Lsa07	2084	-	12
+SM0749	16	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1361	+	Harg11	951	+	Hano11	1744	+	Hdeb03	1148	+	Mmi07	973	+	7	Lsa07	2034	-	10
+SM0750	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1390	+	Harg11	983	+	Hano11	1786	+	Hdeb03	1173	+		-1	unknown	0	Lsa07	1996	-	5
+SM0751	40	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1560	+	Harg11	1088	+	Hano11	2061	+	Hdeb03	1346	-		-1	unknown	0	Lsa09	2525	-	19
+SM0752	12	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1643	+	Harg11	1213	-	Hano11	2211	+	Hdeb03	1291	-	Mmi06	337	+	6	Lsa05	4217	+	5
+SM0753	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1720	+	Harg11	1152	-	Hano11	2348	+	Hdeb03	1236	-	Mmi06	390	+	5		-1	unknown	0
+SM0754	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1761	+	Harg11	1257	+	Hano11	2368	-	Hdeb03	1223	-	Mmi06	401	-	3	Lsa05	4332	-	5
+SM0755	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1782	+	Harg11	1282	+	Hano11	2401	+	Hdeb03	1454	+		-1	unknown	0	Lsa05	4386	+	4
+SM0756	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	1803	+	Harg11	1307	+	Hano11	2413	+	Hdeb03	1468	+	Mmi06	481	+	4	Lsa05	4422	-	3
+SM0757	18	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2008	+	Harg11	1427	+	Hano11	2449	+	Hdeb03	1585	+		-1	unknown	0		-1	unknown	0
+SM0758	18	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2059	+	Harg11	1462	+	Hano11	2505	+	Hdeb03	1617	+		-1	unknown	0	Lsa05	4741	-	12
+SM0759	15	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2120	+	Harg11	1511	+	Hano11	2624	+	Hdeb03	1672	+	Mmi06	606	+	5	Lsa01	3027	+	7
+SM0760	9	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2178	+	Harg11	1560	+	Hano11	2704	+	Hdeb03	1876	-	Mmi06	588	-	3	Lsa01	3430	+	6
+SM0761	13	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2235	+	Harg11	1607	+	Hano11	2813	+	Hdeb03	1817	-	Mmi06	548	+	5	Lsa01	3474	+	5
+SM0762	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2293	+	Harg11	1659	+	Hano11	2913	+	Hdeb03	1775	-		-1	unknown	0	Lsa01	2924	-	3
+SM0763	18	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2319	+	Harg11	1678	+	Hano11	2952	+	Hdeb03	1752	-		-1	unknown	0		-1	unknown	0
+SM0764	12	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2354	+	Harg11	1706	+	Hano11	2997	+	Hdeb03	1725	-		-1	unknown	0		-1	unknown	0
+SM0765	10	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2390	+	Harg11	1734	+	Hano11	3052	+	Hdeb03	1690	-	Mmi06	730	-	4		-1	unknown	0
+SM0766	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2409	+	Harg11	1746	+	Hano11	3292	-	Hdeb03	1947	+	Mmi06	906	-	6	Lsa01	2185	+	6
+SM0767	12	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2432	+	Harg11	1771	+	Hano11	3230	-	Hdeb03	1964	+	Mmi06	868	-	6		-1	unknown	0
+SM0768	13	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2467	+	Harg11	1793	+	Hano11	3197	-	Hdeb03	1986	+	Mmi06	830	-	5	Lsa01	2264	+	5
+SM0769	18	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2519	+	Harg11	1825	+	Hano11	3153	-	Hdeb03	2029	+	Mmi06	804	-	7	Lsa01	2321	+	11
+SM0770	13	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2663	+	Harg11	1917	+	Hano11	3396	+	Hdeb03	2104	+	Mmi06	975	+	5	Lsa01	2079	-	9
+SM0771	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2740	+	Harg11	1962	+	Hano11	3474	+	Hdeb03	2167	+	Mmi06	1087	-	4	Lsa01	1985	-	3
+SM0772	11	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2849	+	Harg11	2040	+	Hano11	3605	+	Hdeb03	2246	+	Mmi06	1136	-	7	Lsa01	1866	-	4
+SM0773	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2877	+	Harg11	2067	+	Hano11	3692	+	Hdeb03	2282	+		-1	unknown	0		-1	unknown	0
+SM0774	12	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2921	+	Harg11	2102	+	Hano11	3754	+	Hdeb03	2337	+	Mmi06	1245	+	6	Lsa01	1749	-	7
+SM0775	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	2942	+	Harg11	2113	+	Hano11	3786	+	Hdeb03	2367	+	Mmi06	1249	+	3	Lsa01	1735	-	4
+SM0776	14	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	3058	+	Harg11	2167	+	Hano11	3910	+	Hdeb03	2394	+	Mmi06	1316	+	8	Lsa01	1677	-	5
+SM0777	42	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	3144	+	Harg11	2226	+	Hano11	3978	+	Hdeb03	2470	+	Mmi06	1370	+	25		-1	unknown	0
+SM0778	6	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	3202	+	Harg11	2271	+	Hano11	4052	+	Hdeb03	2524	+	Mmi06	1429	+	4		-1	unknown	0
+SM0779	26	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	3239	+	Harg11	2303	+	Hano11	4094	+	Hdeb03	2560	+	Mmi06	1458	+	12	Lsa01	1460	-	15
+SM0780	7	collinear_9	C_col_11	S_Anc11	Anc11	Anc11	Anc11	Hano11	Han11	3401	+	Harg11	2383	+	Hano11	4325	-	Hdeb03	2654	+	Mmi06	1550	+	5	Lsa01	1325	-	3
+SM0781	7	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han11	3412	+	Harg11	2393	+	Hano01	24	-	Hdeb03	2673	+	Mmi06	1623	+	4	Lsa01	1316	-	6
+SM0782	11	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han11	3423	+	Harg11	2403	+	Hano01	10	-	Hdeb03	2683	+	Mmi15	588	+	3	Lsa01	1274	-	10
+SM0783	21	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	19	+	Harg16	2921	-	Hano12	166	+	Hdeb25	1310	-	Mmi03	1870	+	8	Lsa05	3410	+	14
+SM0784	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	58	+	Harg16	2887	-	Hano12	221	-	Hdeb25	1274	-		-1	unknown	0	Lsa05	3469	+	3
+SM0785	18	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	97	+	Harg16	2853	-	Hano12	85	-	Hdeb25	1233	-	Mmi09	1068	+	7		-1	unknown	0
+SM0786	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	122	+	Harg16	2831	-	Hano12	45	-	Hdeb25	1175	-	Mmi11	726	-	3	Lsa05	2397	-	4
+SM0787	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	133	+	Harg16	2820	-	Hano12	33	-	Hdeb25	1164	-	Mmi09	1099	-	4	Lsa05	2384	-	7
+SM0788	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	155	+	Harg16	2802	-	Hano12	7	+	Hdeb25	1141	-		-1	unknown	0		-1	unknown	0
+SM0789	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	184	+	Harg16	2789	-	Hano12	341	+	Hdeb25	1117	-	Mmi09	1119	+	4		-1	unknown	0
+SM0790	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	211	+	Harg16	2777	-	Hano12	310	-	Hdeb25	1095	-		-1	unknown	0	Lsa05	2281	-	3
+SM0791	8	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	231	+	Harg16	2764	-	Hano12	287	-	Hdeb25	1082	-		-1	unknown	0	Lsa05	2252	-	4
+SM0792	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	259	+	Harg16	2737	-	Hano12	262	-	Hdeb25	1053	-	Mmi09	1479	-	6	Lsa05	2145	-	5
+SM0793	9	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han12	287	+	Harg16	2712	-	Hano04	3859	+	Hdeb25	1022	-	Mmi09	1473	+	4	Lsa05	2122	-	4
+SM0794	7	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han12	303	+	Harg16	2696	-	Hano04	3894	+	Hdeb25	1006	-	Mmi09	1456	-	3	Lsa05	2097	-	4
+SM0795	23	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	356	+	Harg16	2662	-	Hano12	407	+	Hdeb25	969	-	Mmi09	1421	-	14	Lsa05	2013	-	12
+SM0796	16	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	421	+	Harg16	2621	-	Hano12	501	+	Hdeb25	921	-	Mmi09	1351	-	10	Lsa05	1879	-	8
+SM0797	23	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	468	+	Harg16	2586	-	Hano12	568	+	Hdeb25	873	-	Mmi09	1305	+	11		-1	unknown	0
+SM0798	12	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	510	+	Harg16	2560	-	Hano12	631	+	Hdeb25	821	-	Mmi09	1280	-	5		-1	unknown	0
+SM0799	14	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	545	+	Harg16	2538	-	Hano12	677	+	Hdeb25	797	-	Mmi09	1269	-	9	Lsa05	3307	-	7
+SM0800	8	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	576	+	Harg16	2518	-	Hano12	708	+	Hdeb25	773	-	Mmi09	1260	-	4		-1	unknown	0
+SM0801	14	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	593	+	Harg16	2501	-	Hano12	730	+	Hdeb25	757	-	Mmi09	1241	-	5	Lsa05	3211	-	7
+SM0802	25	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	630	+	Harg16	2470	-	Hano12	795	+	Hdeb25	722	-		-1	unknown	0	Lsa05	3170	-	10
+SM0803	14	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	685	+	Harg16	2439	-	Hano12	862	+	Hdeb25	684	-		-1	unknown	0	Lsa05	3066	-	9
+SM0804	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	726	+	Harg16	2410	-	Hano12	934	+	Hdeb25	643	-	Mmi09	937	-	5		-1	unknown	0
+SM0805	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	745	+	Harg16	2398	-	Hano12	959	+	Hdeb25	615	-		-1	unknown	0		-1	unknown	0
+SM0806	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	820	+	Harg16	2343	-	Hano12	1056	+	Hdeb25	561	-	Mmi09	889	-	3	Lsa08	1402	+	3
+SM0807	19	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	853	+	Harg16	2310	-	Hano12	1110	+	Hdeb25	524	-	Mmi09	855	-	11	Lsa08	1336	-	11
+SM0808	7	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	889	+	Harg16	2285	-	Hano12	1169	+	Hdeb25	491	-	Mmi09	821	-	4	Lsa08	1304	-	3
+SM0809	8	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	902	+	Harg16	2275	-	Hano12	1196	+	Hdeb25	481	-		-1	unknown	0	Lsa08	1297	-	4
+SM0810	17	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	943	+	Harg16	2247	-	Hano12	1251	+	Hdeb25	445	-	Mmi09	794	-	8	Lsa08	1248	-	7
+SM0811	25	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1002	+	Harg16	2206	-	Hano12	1340	+	Hdeb25	390	-	Mmi09	758	-	13	Lsa08	1163	-	13
+SM0812	7	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1041	+	Harg16	2179	-	Hano12	1407	+	Hdeb25	363	-	Mmi09	733	-	5	Lsa08	1126	-	4
+SM0813	19	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1087	+	Harg16	2141	-	Hano12	1487	+	Hdeb25	318	-	Mmi09	699	-	9	Lsa08	1030	-	10
+SM0814	9	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1139	+	Harg16	2109	-	Hano12	1546	+	Hdeb25	278	-	Mmi09	649	-	5	Lsa08	985	-	7
+SM0815	28	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1195	+	Harg16	2075	-	Hano12	1633	+	Hdeb25	212	-	Mmi09	597	-	13		-1	unknown	0
+SM0816	6	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1260	+	Harg16	2025	-	Hano12	1722	+	Hdeb25	163	-		-1	unknown	0	Lsa08	845	+	3
+SM0817	8	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1277	+	Harg16	2013	-	Hano12	1766	+	Hdeb25	146	-		-1	unknown	0	Lsa08	839	-	3
+SM0818	6	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1290	+	Harg16	1999	-	Hano12	1789	+	Hdeb25	131	-	Mmi09	532	+	5	Lsa08	781	-	5
+SM0819	8	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1303	+	Harg16	1987	-	Hano12	1810	+	Hdeb25	119	-	Mmi09	539	-	4	Lsa08	771	-	5
+SM0820	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1330	+	Harg16	1966	-	Hano12	1840	+	Hdeb04	2195	-		-1	unknown	0	Lsa08	736	-	4
+SM0821	6	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1387	+	Harg16	1916	-	Hano12	1905	+	Hdeb04	2151	-	Mmi09	24	-	3		-1	unknown	0
+SM0822	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1402	+	Harg16	1897	-	Hano12	1924	+	Hdeb25	47	-		-1	unknown	0	Lsa08	578	-	4
+SM0823	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1461	+	Harg16	1848	-	Hano12	2374	-	Hdeb04	1843	+		-1	unknown	0		-1	unknown	0
+SM0824	6	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1479	+	Harg16	1834	-	Hano12	2353	-	Hdeb04	1867	+		-1	unknown	0		-1	unknown	0
+SM0825	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1490	+	Harg16	1823	-	Hano12	2329	-	Hdeb04	1882	+		-1	unknown	0		-1	unknown	0
+SM0826	10	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1505	+	Harg16	1812	-	Hano12	2316	-	Hdeb04	1898	+	Mmi09	144	-	3	Lsa08	425	-	8
+SM0827	16	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1537	+	Harg16	1783	-	Hano12	2268	-	Hdeb04	1928	+	Mmi09	1029	-	7	Lsa08	4282	-	13
+SM0828	18	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1602	+	Harg16	1726	-	Hano12	2171	-	Hdeb04	1987	+	Mmi09	992	-	10	Lsa08	4153	-	15
+SM0829	16	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1638	+	Harg16	1698	-	Hano12	2120	-	Hdeb04	2014	+	Mmi09	972	-	7	Lsa08	4084	-	6
+SM0830	13	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1690	+	Harg16	1659	-	Hano12	2033	-	Hdeb04	2062	+		-1	unknown	0	Lsa05	3024	-	8
+SM0831	6	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1719	+	Harg16	1638	-	Hano12	2003	-	Hdeb04	2084	+	Mmi09	1648	-	5	Lsa05	2998	-	3
+SM0832	30	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1764	+	Harg16	1602	-	Hano12	2445	+	Hdeb04	1800	-	Mmi09	1624	-	18	Lsa05	2917	-	18
+SM0833	15	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1806	+	Harg16	1572	-	Hano12	2528	+	Hdeb04	1756	-	Mmi09	1598	-	8	Lsa05	2829	-	6
+SM0834	5	hotspot_8	C_12_16_17	S_Anc12_Han12	Anc12	Anc12	Anc12	Hano12	Han12	1858	+	Harg16	1540	-	Hano12	2603	+	Hdeb04	1702	-		-1	unknown	0	Lsa05	2781	-	4
+SM0835	9	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	1878	+	Harg12	1262	+	Hano16	2599	-	Hdeb08	1484	+	Mmi18	460	-	8	Lsa08	3388	+	7
+SM0836	17	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	1910	+	Harg12	1283	+	Hano16	2530	-	Hdeb08	1515	+	Mmi18	427	-	11	Lsa08	3432	+	13
+SM0837	22	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	1976	+	Harg12	1326	+	Hano17	1898	+	Hdeb05	1401	+	Mmi05	2246	-	8	Lsa03	1556	-	16
+SM0838	15	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2005	+	Harg12	1354	+	Hano17	1945	+	Hdeb05	1428	+	Mmi05	2227	-	4	Lsa03	1503	-	11
+SM0839	28	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2055	+	Harg12	1394	+	Hano17	2317	-	Hdeb05	596	+	Mmi05	826	+	21	Lsa03	2169	+	18
+SM0840	19	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2125	+	Harg12	1441	+	Hano17	1986	+	Hdeb05	647	+	Mmi05	868	+	14	Lsa03	2245	+	13
+SM0841	5	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2179	+	Harg12	1481	+	Hano17	2073	+	Hdeb05	700	+	Mmi05	901	+	3	Lsa03	2300	+	4
+SM0842	5	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2196	+	Harg12	1488	+	Hano17	2089	+	Hdeb05	718	+	Mmi05	907	+	3	Lsa03	2311	+	3
+SM0843	10	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2243	+	Harg12	2069	-	Hano17	3208	-	Hdeb05	32	+		-1	unknown	0	Lsa05	1690	-	8
+SM0844	12	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2273	+	Harg12	2051	-	Hano17	3174	-	Hdeb05	71	+	Mmi05	162	+	5	Lsa05	1619	-	9
+SM0845	6	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2300	+	Harg12	2031	-	Hano17	3146	-	Hdeb05	87	+	Mmi05	171	-	3	Lsa05	1588	-	6
+SM0846	12	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2327	+	Harg12	2011	-	Hano17	3104	-	Hdeb05	121	+	Mmi05	147	-	7	Lsa05	1523	-	10
+SM0847	18	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2348	+	Harg12	1955	+	Hano17	3073	-	Hdeb05	144	+	Mmi05	249	+	11		-1	unknown	0
+SM0848	9	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2389	+	Harg12	1980	+	Hano17	3020	+	Hdeb05	170	+	Mmi05	22	+	7	Lsa05	1075	-	6
+SM0849	5	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2430	+	Harg12	1834	+	Hano17	2773	+	Hdeb05	310	-	Mmi05	562	-	5	Lsa03	1795	-	5
+SM0850	7	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2450	+	Harg12	1845	+	Hano17	2795	+	Hdeb05	294	-	Mmi05	554	-	5	Lsa03	1769	-	4
+SM0851	18	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2502	+	Harg12	1877	+	Hano17	2862	+	Hdeb05	265	-	Mmi05	522	-	12		-1	unknown	0
+SM0852	19	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2561	+	Harg12	1923	+	Hano17	2950	-	Hdeb05	230	+	Mmi05	419	-	15	Lsa05	942	+	13
+SM0853	5	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2669	+	Harg12	1527	+	Hano17	2161	+	Hdeb05	765	+	Mmi05	947	+	3	Lsa03	2376	+	3
+SM0854	21	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	2724	+	Harg12	1565	+	Hano17	2209	+	Hdeb05	886	+		-1	unknown	0		-1	unknown	0
+SM0855	7	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	2796	+	Harg12	154	-	Hano16	4646	-	Hdeb08	105	-	Mmi18	1364	+	7	Lsa04	306	-	6
+SM0856	15	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	2808	+	Harg12	142	-	Hano16	4625	-	Hdeb08	91	-	Mmi18	1373	+	10	Lsa04	285	-	10
+SM0857	5	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	2850	+	Harg12	117	-	Hano16	4573	-	Hdeb08	61	-	Mmi18	1389	+	4	Lsa04	263	-	4
+SM0858	18	hotspot_8	C_12_16_17	S_Anc16_Han12	Anc16	Anc16	Aag12	Hano16	Han12	3025	+	Harg12	17	-	Hano16	4690	-	Hdeb08	21	-	Mmi18	1478	+	7	Lsa04	64	-	17
+SM0859	5	hotspot_8	C_12_16_17	S_Anc17_Han12	Anc17	Anc17	Aag12	Hano17	Han12	3044	+	Harg12	2081	+	Hano17	3236	+	Hdeb05	15	-		-1	unknown	0	Lsa05	1718	+	3
+SM0860	17	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	24	+	Harg13	20	+	Hano13	38	+	Hdeb09	1804	+	Mmi08	656	-	13	Lsa08	899	+	12
+SM0861	23	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	65	+	Harg13	51	+	Hano13	86	+	Hdeb09	1848	+	Mmi08	619	-	16	Lsa08	941	+	13
+SM0862	14	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	149	+	Harg13	113	+	Hano13	425	+	Hdeb09	1758	-		-1	unknown	0	Lsa05	3926	-	7
+SM0863	5	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	187	+	Harg13	317	+	Hano04	2358	+	Hdeb01	1344	+		-1	unknown	0		-1	unknown	0
+SM0864	9	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	245	+	Harg13	358	+	Hano04	2394	+	Hdeb01	1386	+	Mmi12	1096	+	7	Lsa09	2957	+	5
+SM0865	5	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	383	+	Harg13	401	-	Hano13	867	-	Hdeb09	1417	-	Mmi06	250	-	4	Lsa05	4108	-	5
+SM0866	25	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	432	+	Harg13	477	+	Hano13	788	-	Hdeb09	1368	-		-1	unknown	0		-1	unknown	0
+SM0867	5	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	489	+	Harg13	524	+	Hano13	705	-	Hdeb09	1560	+	Mmi06	199	-	4	Lsa05	4012	-	5
+SM0868	14	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	560	+	Harg13	569	+	Hano13	645	-	Hdeb09	1622	-	Mmi06	187	-	9	Lsa05	3974	-	8
+SM0869	26	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	634	+	Harg13	627	+	Hano13	220	+	Hdeb09	1954	+		-1	unknown	0		-1	unknown	0
+SM0870	6	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	676	+	Harg13	659	+	Hano13	259	+	Hdeb09	1987	+		-1	unknown	0	Lsa08	193	+	4
+SM0871	21	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	727	+	Harg13	689	+	Hano13	300	+	Hdeb09	2015	+	Mmi08	1508	+	12	Lsa08	215	+	15
+SM0872	6	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	771	+	Harg13	720	-	Hano13	1520	-	Hdeb09	1048	+	Mmi03	530	-	4	Lsa06	129	-	5
+SM0873	15	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	799	+	Harg13	748	+	Hano13	1477	-	Hdeb09	1085	+	Mmi03	512	-	13	Lsa06	112	-	12
+SM0874	9	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	827	+	Harg13	773	+	Hano13	1751	+	Hdeb09	567	+	Mmi03	495	-	8		-1	unknown	0
+SM0875	54	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	913	+	Harg13	830	+	Hano13	1839	+	Hdeb09	622	+	Mmi03	451	-	38		-1	unknown	0
+SM0876	18	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1011	+	Harg13	917	+	Hano13	2383	-	Hdeb09	244	+		-1	unknown	0	Lsa06	1201	+	8
+SM0877	40	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1080	+	Harg13	980	+	Hano13	2301	-	Hdeb09	299	+	Mmi03	166	+	17	Lsa06	1053	-	20
+SM0878	8	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1146	+	Harg13	1033	+	Hano13	2258	+	Hdeb09	342	+	Mmi03	192	+	5	Lsa06	991	-	5
+SM0879	15	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1173	+	Harg13	1058	+	Hano13	2192	-	Hdeb09	367	+	Mmi03	215	+	10	Lsa06	955	-	10
+SM0880	35	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1226	+	Harg13	1100	+	Hano13	2125	-	Hdeb09	410	+		-1	unknown	0		-1	unknown	0
+SM0881	51	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1322	+	Harg13	1177	+	Hano13	2012	-	Hdeb09	486	+	Mmi03	255	+	27	Lsa06	801	-	39
+SM0882	51	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1433	+	Harg13	1273	+	Hano13	2481	+	Hdeb09	847	-	Mmi03	308	+	35	Lsa06	683	-	39
+SM0883	5	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1482	+	Harg13	1317	+	Hano13	2548	+	Hdeb09	796	-	Mmi03	350	+	4	Lsa06	629	-	5
+SM0884	5	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han13	1492	+	Harg13	1323	+	Hano11	3800	-	Hdeb09	787	-	Mmi03	354	+	3	Lsa06	621	-	3
+SM0885	36	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1531	+	Harg13	1354	+	Hano13	2578	+	Hdeb09	755	-	Mmi03	375	+	19		-1	unknown	0
+SM0886	7	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1590	+	Harg13	1391	+	Hano13	2651	+	Hdeb09	698	-	Mmi03	395	+	3	Lsa06	549	-	3
+SM0887	25	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1645	+	Harg13	1431	+	Hano13	2812	-	Hdeb09	201	-	Mmi03	111	-	19	Lsa06	1237	+	16
+SM0888	7	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1686	+	Harg13	308	-	Hano13	2768	-	Hdeb09	175	-	Mmi03	119	+	4	Lsa06	1263	-	4
+SM0889	6	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1713	+	Harg13	292	-	Hano13	2738	-	Hdeb09	162	-		-1	unknown	0	Lsa06	1332	+	6
+SM0890	11	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1743	+	Harg13	261	-	Hano13	2680	-	Hdeb09	133	-	Mmi03	69	-	3		-1	unknown	0
+SM0891	6	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1783	+	Harg13	232	-	Hano13	337	+	Hdeb09	2036	+	Mmi08	1536	+	5	Lsa08	238	+	5
+SM0892	12	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1805	+	Harg13	211	-	Hano13	368	+	Hdeb09	2048	+	Mmi08	1441	-	5	Lsa08	255	+	6
+SM0893	17	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1845	+	Harg13	180	-	Hano13	579	-	Hdeb09	1660	+	Mmi06	111	+	6	Lsa05	3778	+	12
+SM0894	5	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1870	+	Harg13	163	-	Hano13	513	-	Hdeb09	1684	+	Mmi06	118	+	3	Lsa05	3799	+	4
+SM0895	24	hotspot_8	C_04_07_13	S_Anc13_Han13	Anc13	Anc13	Aag13	Hano13	Han13	1896	+	Harg13	145	-	Hano13	479	-	Hdeb09	1708	+		-1	unknown	0	Lsa05	3833	+	17
+SM0896	13	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	1946	+	Harg13	1477	+	Hano04	2298	-	Hdeb01	1297	-	Mmi12	1018	-	6	Lsa09	2784	-	8
+SM0897	12	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	1969	+	Harg13	1496	+	Hano04	2258	-	Hdeb01	1264	-	Mmi12	1007	-	4		-1	unknown	0
+SM0898	5	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	1985	+	Harg13	1518	+	Hano04	2194	-	Hdeb01	1244	-		-1	unknown	0		-1	unknown	0
+SM0899	15	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2015	+	Harg13	1543	+	Hano04	2165	-	Hdeb01	1227	-	Mmi12	985	-	7	Lsa09	2656	-	5
+SM0900	61	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2122	+	Harg13	1619	+	Hano04	2038	-	Hdeb01	1107	-	Mmi12	944	-	31		-1	unknown	0
+SM0901	40	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2260	+	Harg13	1714	+	Hano04	1859	-	Hdeb01	966	-	Mmi12	807	-	18		-1	unknown	0
+SM0902	41	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2373	+	Harg13	1789	+	Hano04	1702	-	Hdeb01	856	-	Mmi12	764	-	21	Lsa05	1456	+	11
+SM0903	6	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2459	+	Harg13	1847	+	Hano04	939	+	Hdeb01	740	-	Mmi12	704	-	5	Lsa06	2001	-	4
+SM0904	10	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2509	+	Harg13	1868	+	Hano04	987	+	Hdeb01	703	-	Mmi12	666	-	5	Lsa06	2056	+	7
+SM0905	35	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2563	+	Harg13	1913	+	Hano04	1043	+	Hdeb01	643	-	Mmi12	630	-	13		-1	unknown	0
+SM0906	5	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2644	+	Harg13	1980	+	Hano04	1165	+	Hdeb01	569	-	Mmi12	592	-	4	Lsa06	2248	+	4
+SM0907	31	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2714	+	Harg13	2035	+	Hano04	1282	+	Hdeb01	498	-	Mmi12	503	-	20	Lsa06	2343	+	20
+SM0908	14	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2800	+	Harg13	2099	+	Hano04	1470	+	Hdeb01	410	-	Mmi12	445	-	7	Lsa06	2489	+	5
+SM0909	9	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2841	+	Harg13	2127	+	Hano04	1548	+	Hdeb01	382	-		-1	unknown	0		-1	unknown	0
+SM0910	5	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2863	+	Harg13	2143	+	Hano04	902	-	Hdeb01	358	-	Mmi12	423	-	4		-1	unknown	0
+SM0911	8	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2883	+	Harg13	2156	+	Hano04	882	-	Hdeb01	343	-		-1	unknown	0	Lsa03	3034	+	4
+SM0912	6	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	2918	+	Harg13	2184	+	Hano04	844	-	Hdeb01	306	-		-1	unknown	0		-1	unknown	0
+SM0913	14	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	3106	+	Harg13	2294	+	Hano04	596	-	Hdeb01	168	-	Mmi12	314	+	7	Lsa03	3173	+	6
+SM0914	10	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	3186	+	Harg13	2337	+	Hano04	344	+	Hdeb01	55	+	Mmi12	160	-	6	Lsa03	3480	-	7
+SM0915	11	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	3258	+	Harg13	2383	+	Hano04	431	+	Hdeb01	75	+	Mmi12	78	-	7	Lsa03	3368	-	9
+SM0916	14	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	3284	+	Harg13	2402	+	Hano04	469	+	Hdeb01	98	+	Mmi12	95	+	5	Lsa03	3328	-	8
+SM0917	9	hotspot_8	C_04_07_13	S_Arm04_13_Mmi12	Arm04_13_Mmi12	open_tie_A04_A07	Aag13	Hano04	Han13	3389	+	Harg13	2435	+	Hano04	193	-	Hdeb01	17	-	Mmi12	225	+	8	Lsa03	3534	+	7
+SM0918	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	144	+	Harg14	113	+	Hano14	197	+	Hdeb13	14	+	Mmi01	219	-	5	Lsa02	148	+	7
+SM0919	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	155	+	Harg14	122	+	Hano14	213	+	Hdeb13	26	+		-1	unknown	0		-1	unknown	0
+SM0920	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	181	+	Harg14	138	+	Hano14	249	-	Hdeb13	46	+		-1	unknown	0	Lsa02	184	+	7
+SM0921	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	210	+	Harg14	156	+	Hano14	277	+	Hdeb13	82	+	Mmi01	247	-	3	Lsa02	222	+	6
+SM0922	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	279	+	Harg14	204	+	Hano14	358	+	Hdeb13	121	+	Mmi01	653	-	6	Lsa02	287	+	5
+SM0923	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	332	+	Harg14	236	+	Hano14	426	+	Hdeb13	176	+	Mmi01	604	-	8	Lsa02	335	+	8
+SM0924	43	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	428	+	Harg14	292	+	Hano14	526	+	Hdeb13	229	+	Mmi01	499	-	26		-1	unknown	0
+SM0925	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	541	+	Harg14	366	+	Hano14	630	+	Hdeb13	311	+	Mmi01	375	-	3	Lsa02	537	+	4
+SM0926	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	575	+	Harg14	378	+	Hano14	654	+	Hdeb13	325	+	Mmi01	275	-	6	Lsa02	568	+	5
+SM0927	20	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	605	+	Harg14	400	+	Hano14	696	+	Hdeb13	353	+		-1	unknown	0		-1	unknown	0
+SM0928	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	637	+	Harg14	423	+	Hano14	738	+	Hdeb13	378	+	Mmi01	707	+	3	Lsa02	763	+	3
+SM0929	18	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	660	+	Harg14	445	+	Hano14	762	+	Hdeb13	397	+	Mmi01	727	+	16		-1	unknown	0
+SM0930	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	684	+	Harg14	458	+	Hano14	847	-	Hdeb13	409	+	Mmi01	827	+	4		-1	unknown	0
+SM0931	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	780	+	Harg14	493	+	Hano14	918	+	Hdeb13	486	+	Mmi01	895	+	9	Lsa02	833	+	8
+SM0932	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	798	+	Harg14	520	-	Hano14	937	+	Hdeb13	500	+	Mmi01	1017	-	3		-1	unknown	0
+SM0933	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	818	+	Harg14	506	-	Hano14	960	+	Hdeb13	528	+	Mmi01	927	+	9	Lsa02	864	+	8
+SM0934	43	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	887	+	Harg14	567	+	Hano14	1033	+	Hdeb13	606	+		-1	unknown	0		-1	unknown	0
+SM0935	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	971	+	Harg14	629	+	Hano14	1147	+	Hdeb13	686	+	Mmi01	1116	+	7	Lsa02	1029	+	5
+SM0936	14	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1025	+	Harg14	667	+	Hano14	1209	+	Hdeb13	739	+	Mmi01	1150	+	7	Lsa02	1071	+	7
+SM0937	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1092	+	Harg14	690	+	Hano14	1637	-	Hdeb13	1085	-	Mmi01	1170	+	7	Lsa02	1108	+	6
+SM0938	25	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1174	+	Harg14	748	+	Hano14	1486	-	Hdeb13	988	-	Mmi01	1230	+	19	Lsa02	1217	+	17
+SM0939	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1218	+	Harg14	785	+	Hano14	1400	-	Hdeb13	949	-	Mmi01	1256	+	5	Lsa02	1278	+	6
+SM0940	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1227	+	Harg14	794	+	Hano14	1375	-	Hdeb13	937	-	Mmi01	1267	+	4	Lsa02	1331	+	5
+SM0941	25	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1256	+	Harg14	821	+	Hano14	1349	-	Hdeb13	909	-	Mmi01	1292	+	21		-1	unknown	0
+SM0942	15	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1303	+	Harg14	858	+	Hano14	1282	-	Hdeb13	836	-	Mmi01	1327	+	10		-1	unknown	0
+SM0943	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1368	+	Harg14	912	+	Hano14	2444	-	Hdeb23	378	-	Mmi01	2272	-	7	Lsa02	1879	-	8
+SM0944	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1396	+	Harg14	929	+	Hano14	2382	-	Hdeb23	354	-	Mmi01	2254	-	4	Lsa02	1845	-	4
+SM0945	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1429	+	Harg14	968	-	Hano14	2318	+	Hdeb23	310	+	Mmi01	2221	+	9	Lsa02	1804	+	6
+SM0946	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1446	+	Harg14	955	-	Hano14	2337	+	Hdeb23	320	+	Mmi01	2214	+	4	Lsa02	1820	+	4
+SM0947	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1467	+	Harg14	981	+	Hano14	2304	-	Hdeb23	295	-	Mmi01	2217	-	8	Lsa02	1786	-	8
+SM0948	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1516	+	Harg14	1012	+	Hano14	2205	-	Hdeb23	258	-	Mmi01	2119	+	7	Lsa02	1742	-	5
+SM0949	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1531	+	Harg14	1026	+	Hano14	2180	-	Hdeb23	245	-	Mmi01	2131	+	6	Lsa02	1732	-	6
+SM0950	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1597	+	Harg14	1075	+	Hano14	2116	-	Hdeb23	181	-		-1	unknown	0	Lsa02	1647	+	5
+SM0951	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1614	+	Harg14	1084	+	Hano14	2100	+	Hdeb23	165	-	Mmi01	1584	-	3	Lsa02	1657	+	4
+SM0952	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1642	+	Harg14	1101	+	Hano14	1986	+	Hdeb23	147	-	Mmi01	1572	-	5	Lsa02	1673	+	5
+SM0953	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1674	+	Harg14	1123	+	Hano14	2021	+	Hdeb23	111	-		-1	unknown	0		-1	unknown	0
+SM0954	14	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1821	+	Harg14	1234	+	Hano14	1811	-	Hdeb13	1196	-	Mmi01	1470	-	10	Lsa02	1477	-	11
+SM0955	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1851	+	Harg14	1255	+	Hano14	1781	-	Hdeb13	1177	-	Mmi01	1448	-	6	Lsa02	1456	-	4
+SM0956	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1864	+	Harg14	1267	+	Hano14	1754	-	Hdeb13	1161	-	Mmi01	1418	-	8	Lsa02	1445	-	8
+SM0957	18	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1888	+	Harg14	1288	+	Hano14	1706	-	Hdeb13	1137	-	Mmi01	1404	-	14	Lsa02	1422	-	13
+SM0958	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1950	+	Harg14	1338	+	Hano14	2510	+	Hdeb23	437	+	Mmi01	2313	+	5	Lsa02	1978	+	5
+SM0959	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1964	+	Harg14	1353	+	Hano14	2528	+	Hdeb23	450	+	Mmi01	2324	+	3	Lsa02	1999	+	4
+SM0960	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	1988	+	Harg14	1375	+	Hano14	2566	+	Hdeb23	470	+		-1	unknown	0	Lsa02	2029	+	6
+SM0961	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2018	+	Harg14	1400	+	Hano14	2597	+	Hdeb23	490	+	Mmi01	2364	-	3	Lsa02	2059	+	4
+SM0962	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2035	+	Harg14	1416	+	Hano14	2615	+	Hdeb23	501	+	Mmi01	2394	+	5	Lsa02	2087	+	5
+SM0963	12	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2060	+	Harg14	1440	+	Hano14	2654	+	Hdeb23	521	+	Mmi01	2414	+	8	Lsa02	2112	+	9
+SM0964	23	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2088	+	Harg14	1464	+	Hano14	2690	+	Hdeb23	549	+	Mmi01	2453	+	16		-1	unknown	0
+SM0965	27	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2126	+	Harg14	1501	+	Hano14	2744	+	Hdeb23	586	+	Mmi01	2466	+	17		-1	unknown	0
+SM0966	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2161	+	Harg14	1528	+	Hano14	2797	+	Hdeb23	625	+	Mmi01	2514	-	3	Lsa02	2255	-	4
+SM0967	13	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2194	+	Harg14	1552	+	Hano14	2848	-	Hdeb23	650	+	Mmi01	2495	+	10	Lsa02	2222	-	8
+SM0968	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2223	+	Harg14	1571	+	Hano14	2827	+	Hdeb23	676	+	Mmi01	2527	+	3	Lsa02	2289	+	4
+SM0969	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2247	+	Harg14	1594	+	Hano14	2901	+	Hdeb23	699	+	Mmi01	2594	+	6		-1	unknown	0
+SM0970	20	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2301	+	Harg14	1633	+	Hano14	2970	+	Hdeb23	791	+	Mmi01	2561	+	10	Lsa02	2333	+	12
+SM0971	8	collinear_9	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han14	2338	+	Harg14	1667	+	Hano08	352	-	Hdeb23	829	+		-1	unknown	0	Lsa02	2410	+	7
+SM0972	31	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2375	+	Harg14	1695	+	Hano14	3055	+	Hdeb23	854	+	Mmi01	2650	+	23		-1	unknown	0
+SM0973	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2421	+	Harg14	1726	+	Hano14	3110	+	Hdeb23	890	+	Mmi01	2687	+	7	Lsa02	2480	+	7
+SM0974	13	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2441	+	Harg14	1739	+	Hano14	3136	+	Hdeb23	906	+	Mmi01	2703	+	7	Lsa02	2500	+	7
+SM0975	14	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2469	+	Harg14	1762	+	Hano14	3178	+	Hdeb23	926	+	Mmi01	2722	+	8	Lsa02	2531	+	7
+SM0976	11	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2513	+	Harg14	1790	+	Hano14	3227	+	Hdeb23	954	+	Mmi01	2740	+	6	Lsa02	2575	+	8
+SM0977	30	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2543	+	Harg14	1815	+	Hano14	3265	+	Hdeb23	988	+	Mmi01	2759	+	16	Lsa02	2832	+	20
+SM0978	22	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2607	+	Harg14	1873	+	Hano14	3331	+	Hdeb23	1044	+	Mmi01	2791	+	12		-1	unknown	0
+SM0979	13	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2644	+	Harg14	1903	+	Hano14	3357	+	Hdeb23	1076	+	Mmi01	2815	+	9	Lsa02	2755	-	10
+SM0980	20	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2677	+	Harg14	1922	+	Hano14	3389	+	Hdeb23	1097	+	Mmi01	2836	+	13	Lsa02	2726	-	10
+SM0981	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2698	+	Harg14	1976	-	Hano14	3416	+	Hdeb23	1117	+	Mmi01	2859	+	5	Lsa02	2697	-	4
+SM0982	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2727	+	Harg14	1952	-	Hano14	3446	+	Hdeb23	1147	+	Mmi01	2878	+	6	Lsa02	2665	-	6
+SM0983	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2751	+	Harg14	1937	-	Hano14	3466	+	Hdeb23	1158	+	Mmi01	2922	+	4	Lsa02	2651	-	4
+SM0984	14	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2781	+	Harg14	2004	+	Hano14	3496	+	Hdeb23	1187	+	Mmi01	2949	+	10	Lsa02	2621	-	9
+SM0985	27	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2813	+	Harg14	2043	+	Hano14	3539	+	Hdeb23	1216	+	Mmi01	2979	+	17	Lsa02	2909	+	20
+SM0986	28	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2894	+	Harg14	2101	+	Hano14	3613	+	Hdeb23	1269	+	Mmi01	3013	+	15	Lsa02	2971	+	22
+SM0987	14	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2931	+	Harg14	2136	+	Hano14	3657	+	Hdeb23	1307	+		-1	unknown	0		-1	unknown	0
+SM0988	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2951	+	Harg14	2159	+	Hano14	3688	+	Hdeb23	1323	+	Mmi01	3054	+	8	Lsa02	3113	+	6
+SM0989	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2966	+	Harg14	2172	+	Hano14	3708	+	Hdeb23	1336	+	Mmi01	3063	+	5	Lsa02	3102	-	3
+SM0990	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2978	+	Harg14	2182	+	Hano14	3728	+	Hdeb23	1351	+		-1	unknown	0	Lsa02	3092	-	3
+SM0991	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	2996	+	Harg14	2193	+	Hano14	3745	+	Hdeb23	1360	+	Mmi01	3136	-	4	Lsa02	3075	-	3
+SM0992	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3006	+	Harg14	2200	+	Hano14	3756	+	Hdeb23	1367	+		-1	unknown	0	Lsa02	3060	-	3
+SM0993	32	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3068	+	Harg14	2242	+	Hano14	3813	+	Hdeb23	1422	+	Mmi01	3181	+	21		-1	unknown	0
+SM0994	8	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3112	+	Harg14	2278	+	Hano14	3880	+	Hdeb23	1461	+	Mmi01	3211	+	6	Lsa02	3233	-	7
+SM0995	9	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3142	+	Harg14	2302	+	Hano14	3924	+	Hdeb23	1489	+	Mmi01	3235	+	4	Lsa02	3176	-	7
+SM0996	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3165	+	Harg14	2313	+	Hano14	3958	+	Hdeb23	1517	+	Mmi01	3244	+	3	Lsa02	3296	+	3
+SM0997	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3182	+	Harg14	2330	+	Hano14	3990	+	Hdeb23	1539	+	Mmi01	3260	+	3	Lsa02	3318	+	4
+SM0998	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3203	+	Harg14	2346	+	Hano14	4022	+	Hdeb23	1556	+	Mmi01	3293	+	4	Lsa02	3329	+	3
+SM0999	5	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3210	+	Harg14	2355	+	Hano14	4032	-	Hdeb23	1562	+	Mmi01	3272	+	3		-1	unknown	0
+SM1000	26	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3239	+	Harg14	2378	+	Hano14	4074	+	Hdeb23	1587	+	Mmi01	3323	+	20	Lsa02	3399	+	18
+SM1001	7	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3276	+	Harg14	2402	+	Hano14	4125	+	Hdeb23	1618	+	Mmi01	3350	+	3	Lsa02	3429	+	4
+SM1002	12	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3305	+	Harg14	2430	+	Hano14	4180	+	Hdeb23	1664	+	Mmi01	3372	+	8	Lsa02	3461	+	11
+SM1003	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3329	+	Harg14	2445	+	Hano14	4200	+	Hdeb23	1683	+	Mmi01	3391	-	3	Lsa02	3536	+	4
+SM1004	6	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3340	+	Harg14	2455	+	Hano14	4218	+	Hdeb23	1693	+	Mmi01	3382	-	3	Lsa02	3518	-	4
+SM1005	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3353	+	Harg14	2466	+	Hano14	4235	+	Hdeb23	1705	+	Mmi01	3423	+	4	Lsa02	3499	-	9
+SM1006	27	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3391	+	Harg14	2499	+	Hano14	4286	+	Hdeb23	1743	+	Mmi01	3441	+	14	Lsa02	3565	+	24
+SM1007	10	collinear_9	C_col_14	S_Anc14	Anc14	Anc14	Anc14	Hano14	Han14	3417	+	Harg14	2521	+	Hano14	4316	+	Hdeb23	1769	+	Mmi01	3458	+	5	Lsa02	3607	+	8
+SM1008	11	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	7	+	Harg15	7	+	Hano15	98	+	Hdeb06	12	+		-1	unknown	0	Lsa09	975	+	8
+SM1009	35	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	104	+	Harg15	77	+	Hano15	236	+	Hdeb06	101	+		-1	unknown	0		-1	unknown	0
+SM1010	8	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	166	+	Harg15	127	+	Hano15	326	+	Hdeb06	156	+		-1	unknown	0	Lsa09	68	+	6
+SM1011	10	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	192	+	Harg15	143	+	Hano15	374	+	Hdeb06	180	+	Mmi02	548	-	4		-1	unknown	0
+SM1012	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	211	+	Harg15	156	+	Hano15	407	+	Hdeb06	197	+		-1	unknown	0		-1	unknown	0
+SM1013	12	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	243	+	Harg15	180	+	Hano15	449	+	Hdeb06	223	+	Mmi02	526	-	5	Lsa09	153	+	7
+SM1014	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	267	+	Harg15	193	+	Hano15	480	+	Hdeb06	241	+		-1	unknown	0		-1	unknown	0
+SM1015	11	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	280	+	Harg15	207	+	Hano15	520	+	Hdeb06	260	+	Mmi02	489	-	8		-1	unknown	0
+SM1016	21	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	307	+	Harg15	231	+	Hano15	556	+	Hdeb06	284	+	Mmi02	463	-	9		-1	unknown	0
+SM1017	16	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	379	+	Harg15	275	+	Hano15	651	+	Hdeb06	348	+	Mmi02	387	+	10	Lsa09	328	+	8
+SM1018	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	402	+	Harg15	293	+	Hano15	697	+	Hdeb06	369	+		-1	unknown	0		-1	unknown	0
+SM1019	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	431	+	Harg15	321	+	Hano15	722	-	Hdeb06	402	+		-1	unknown	0		-1	unknown	0
+SM1020	7	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	442	+	Harg15	331	+	Hano15	709	-	Hdeb06	412	+		-1	unknown	0	Lsa05	1632	-	7
+SM1021	8	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	494	+	Harg15	371	+	Hano15	1084	-	Hdeb06	678	-	Mmi10	1057	-	5	Lsa05	1072	-	7
+SM1022	59	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	561	+	Harg15	421	+	Hano15	1011	-	Hdeb06	624	-		-1	unknown	0	Lsa07	448	+	39
+SM1023	8	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	698	+	Harg15	530	+	Hano15	1748	+	Hdeb06	1262	+	Mmi10	1264	+	5	Lsa03	2170	+	5
+SM1024	15	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	728	+	Harg15	549	+	Hano15	1779	+	Hdeb06	1291	+	Mmi10	1286	+	6	Lsa03	2269	+	7
+SM1025	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	757	+	Harg15	700	-	Hano15	1820	+	Hdeb06	1320	+		-1	unknown	0		-1	unknown	0
+SM1026	16	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	778	+	Harg15	685	-	Hano15	1841	+	Hdeb06	1338	+	Mmi10	1309	+	8	Lsa03	2365	+	10
+SM1027	19	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	829	+	Harg15	648	-	Hano15	1901	+	Hdeb06	1379	+	Mmi01	1644	+	6	Lsa03	2440	+	11
+SM1028	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	867	+	Harg15	627	-	Hano15	1955	+	Hdeb06	1428	+	Mmi01	1658	+	4	Lsa03	2501	+	4
+SM1029	23	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	888	+	Harg15	609	-	Hano15	1979	+	Hdeb06	1454	+	Mmi01	1666	+	12	Lsa03	2537	+	9
+SM1030	11	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	916	+	Harg15	580	-	Hano15	2017	+	Hdeb06	1482	+	Mmi01	1682	+	6	Lsa03	2592	+	7
+SM1031	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	939	+	Harg15	561	-	Hano15	2044	+	Hdeb06	1506	+	Mmi01	1695	+	3	Lsa03	2706	+	5
+SM1032	55	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	996	+	Harg15	764	+	Hano15	2106	+	Hdeb06	1554	+	Mmi01	1742	+	31	Lsa03	2757	+	32
+SM1033	12	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1095	+	Harg15	834	+	Hano15	2203	+	Hdeb06	1623	+	Mmi01	1775	+	7		-1	unknown	0
+SM1034	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1114	+	Harg15	849	+	Hano15	2234	+	Hdeb06	1637	+		-1	unknown	0	Lsa03	1721	-	3
+SM1035	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1124	+	Harg15	858	+	Hano15	2256	+	Hdeb06	1650	+	Mmi01	1793	+	4	Lsa03	1675	-	3
+SM1036	12	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1148	+	Harg15	876	+	Hano15	2292	+	Hdeb06	1671	+	Mmi01	1809	+	8	Lsa03	1501	-	9
+SM1037	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1182	+	Harg15	902	+	Hano15	2356	+	Hdeb06	1696	+	Mmi01	1823	+	3	Lsa03	1540	+	4
+SM1038	19	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1205	+	Harg15	925	+	Hano15	2389	+	Hdeb06	1720	+	Mmi01	1839	+	15	Lsa03	1579	-	17
+SM1039	12	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1292	+	Harg15	987	+	Hano15	2520	+	Hdeb06	1806	+	Mmi01	1879	+	8	Lsa03	1413	-	9
+SM1040	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1325	+	Harg15	1017	+	Hano15	2577	+	Hdeb06	1841	+	Mmi01	1898	+	4	Lsa03	1371	-	5
+SM1041	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1330	+	Harg15	1022	+	Hano15	2599	+	Hdeb06	1846	+	Mmi01	1901	+	3	Lsa03	1364	-	3
+SM1042	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1356	+	Harg15	1041	+	Hano15	1468	-	Hdeb06	1100	-	Mmi01	1908	+	3		-1	unknown	0
+SM1043	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1365	+	Harg15	1049	+	Hano15	1456	-	Hdeb06	1091	-	Mmi01	1915	+	4	Lsa03	1330	-	3
+SM1044	9	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1383	+	Harg15	1065	+	Hano15	1408	-	Hdeb06	1066	-	Mmi01	1922	+	5	Lsa03	1309	-	5
+SM1045	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1399	+	Harg15	1076	+	Hano15	1381	-	Hdeb06	1050	-		-1	unknown	0	Lsa03	1299	-	3
+SM1046	13	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1638	+	Harg15	1238	+	Hano15	1316	-	Hdeb06	849	-	Mmi10	1339	+	7	Lsa07	843	-	7
+SM1047	14	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1679	+	Harg15	1264	+	Hano15	1261	-	Hdeb06	807	-	Mmi10	1361	+	7	Lsa07	787	-	9
+SM1048	13	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1773	+	Harg15	1317	+	Hano15	1163	-	Hdeb06	725	-	Mmi10	1383	+	9	Lsa07	717	-	7
+SM1049	24	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1870	+	Harg15	1386	+	Hano15	851	+	Hdeb06	480	+		-1	unknown	0	Lsa07	626	-	10
+SM1050	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1905	+	Harg15	1412	+	Hano15	885	+	Hdeb06	518	+	Mmi10	1438	+	5	Lsa07	577	-	4
+SM1051	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1937	+	Harg15	1446	+	Hano15	1534	-	Hdeb06	1132	+		-1	unknown	0	Lsa03	1788	+	3
+SM1052	5	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1962	+	Harg15	1464	+	Hano15	1581	+	Hdeb06	1148	+	Mmi10	1162	+	3	Lsa03	2108	+	3
+SM1053	8	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	1988	+	Harg15	1483	+	Hano15	1615	+	Hdeb06	1167	+	Mmi10	1202	+	5	Lsa03	2069	-	4
+SM1054	9	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	2013	+	Harg15	1500	+	Hano15	1645	+	Hdeb06	1179	+	Mmi10	1219	+	4	Lsa03	1985	-	5
+SM1055	9	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	2035	+	Harg15	1518	+	Hano15	1670	+	Hdeb06	1192	+	Mmi10	1227	+	4	Lsa03	1964	-	4
+SM1056	13	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	2058	+	Harg15	1544	+	Hano15	1698	+	Hdeb06	1217	+	Mmi10	1247	+	6	Lsa03	1927	-	5
+SM1057	7	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	2097	+	Harg15	1577	+	Hano15	1721	+	Hdeb06	1240	+	Mmi10	1257	+	3	Lsa03	1870	+	4
+SM1058	36	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	2229	+	Harg15	1663	+	Hano15	2878	+	Hdeb06	2114	+	Mmi14	335	-	15		-1	unknown	0
+SM1059	8	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2295	+	Harg06	2578	-	Hano06	4224	+	Hdeb12	491	+	Mmi11	1707	-	6		-1	unknown	0
+SM1060	10	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2317	+	Harg06	2558	-	Hano06	4267	+	Hdeb12	308	+	Mmi11	1780	-	4	Lsa09	2181	+	3
+SM1061	25	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2376	+	Harg06	2515	-	Hano06	4324	+	Hdeb12	349	+	Mmi11	1916	-	12	Lsa09	2290	+	14
+SM1062	12	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2446	+	Harg06	2449	-	Hano06	4451	+	Hdeb12	25	+	Mmi11	1908	-	6	Lsa09	1642	+	6
+SM1063	11	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2464	+	Harg06	2430	-	Hano06	4478	+	Hdeb12	45	+	Mmi11	1883	-	5	Lsa09	1709	+	6
+SM1064	7	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2497	+	Harg06	2402	-	Hano06	4510	+	Hdeb12	66	+	Mmi11	1858	-	5	Lsa09	1733	+	6
+SM1065	6	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2518	+	Harg06	2391	-	Hano06	4122	-	Hdeb12	428	-	Mmi11	1697	-	4	Lsa08	3221	+	3
+SM1066	9	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2533	+	Harg06	2378	-	Hano06	4066	-	Hdeb12	411	-	Mmi11	1678	-	4	Lsa08	3269	+	5
+SM1067	13	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2558	+	Harg06	2358	-	Hano06	4030	-	Hdeb12	394	-	Mmi11	1661	-	8	Lsa08	3309	-	8
+SM1068	9	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2611	+	Harg06	2329	-	Hano06	3938	-	Hdeb12	522	+	Mmi11	1628	-	6	Lsa04	4678	-	5
+SM1069	12	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2648	+	Harg06	2297	-	Hano06	3899	+	Hdeb12	552	+	Mmi11	1609	-	8	Lsa04	4633	-	4
+SM1070	8	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2666	+	Harg06	2281	-	Hano06	3863	-	Hdeb12	566	+	Mmi11	1574	-	4	Lsa04	4545	-	5
+SM1071	11	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2718	+	Harg06	2241	-	Hano06	3758	-	Hdeb12	892	-	Mmi11	1548	-	7	Lsa04	4474	-	5
+SM1072	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2739	+	Harg06	2226	-	Hano06	3732	-	Hdeb12	787	-		-1	unknown	0		-1	unknown	0
+SM1073	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2795	+	Harg06	2156	+	Hano06	3634	-	Hdeb12	749	-	Mmi11	1470	+	3		-1	unknown	0
+SM1074	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2811	+	Harg06	2169	+	Hano06	3623	-	Hdeb12	734	-		-1	unknown	0		-1	unknown	0
+SM1075	8	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2843	+	Harg06	2192	+	Hano06	3575	-	Hdeb12	713	-		-1	unknown	0	Lsa04	4435	+	3
+SM1076	13	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2865	+	Harg06	2141	-	Hano06	3523	-	Hdeb12	673	-	Mmi11	1500	+	5		-1	unknown	0
+SM1077	12	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2930	+	Harg06	2087	-	Hano06	3427	+	Hdeb12	611	-	Mmi11	1420	-	5	Lsa04	4172	-	7
+SM1078	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2944	+	Harg06	2072	-	Hano06	3447	+	Hdeb12	596	-		-1	unknown	0	Lsa04	4157	-	4
+SM1079	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	2955	+	Harg06	1764	+	Hano06	3456	+	Hdeb12	590	-		-1	unknown	0		-1	unknown	0
+SM1080	30	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3002	+	Harg06	1804	+	Hano06	3303	-	Hdeb12	953	+		-1	unknown	0	Lsa09	1276	+	23
+SM1081	11	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3059	+	Harg06	1846	+	Hano06	3204	-	Hdeb12	998	+	Mmi02	118	-	4	Lsa09	1498	-	7
+SM1082	9	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3112	+	Harg06	1870	-	Hano06	3098	-	Hdeb12	1046	+	Mmi17	1286	+	6	Lsa07	2692	+	6
+SM1083	14	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3141	+	Harg06	1917	+	Hano06	3037	-	Hdeb12	1083	+	Mmi17	1362	-	3	Lsa07	2746	+	6
+SM1084	6	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3178	+	Harg06	1952	+	Hano06	2970	-	Hdeb12	1117	+		-1	unknown	0	Lsa07	2830	+	5
+SM1085	6	hotspot_8	C_06_15	S_Anc15_Han15	Anc15	Anc15	Anc15	Hano15	Han15	3238	+	Harg15	1709	-	Hano15	2966	-	Hdeb06	2162	-		-1	unknown	0	Lsa02	1168	-	3
+SM1086	12	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3343	+	Harg06	2602	+	Hano06	4185	-	Hdeb12	466	-	Mmi11	1722	+	5	Lsa09	2331	+	5
+SM1087	10	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3362	+	Harg06	2620	+	Hano06	4152	-	Hdeb12	444	-	Mmi11	1745	-	6	Lsa04	3549	+	5
+SM1088	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3414	+	Harg06	2659	+	Hano06	4576	+	Hdeb12	94	+		-1	unknown	0	Lsa09	1815	+	3
+SM1089	23	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3440	+	Harg06	2679	+	Hano06	4618	+	Hdeb12	116	+	Mmi11	1987	+	14	Lsa09	1885	+	15
+SM1090	19	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3514	+	Harg06	2741	+	Hano06	4701	+	Hdeb12	182	+	Mmi11	2036	+	5	Lsa09	2003	+	8
+SM1091	11	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3551	+	Harg06	2772	+	Hano06	4752	+	Hdeb12	216	+	Mmi11	2111	+	4	Lsa09	2104	+	6
+SM1092	5	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3564	+	Harg06	2785	+	Hano06	4769	+	Hdeb12	233	+		-1	unknown	0		-1	unknown	0
+SM1093	8	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3571	+	Harg06	2792	+	Hano06	4778	+	Hdeb12	240	+	Mmi11	2077	+	3		-1	unknown	0
+SM1094	6	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3584	+	Harg06	2805	+	Hano06	4795	+	Hdeb12	252	+		-1	unknown	0	Lsa04	2535	-	3
+SM1095	14	hotspot_8	C_06_15	S_Anc06_Han15	Anc06	Anc06	Anc06	Hano06	Han15	3600	+	Harg06	2818	+	Hano06	4811	+	Hdeb12	276	+	Mmi08	2257	+	9		-1	unknown	0
+SM1096	19	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	19	+	Harg16	14	+	Hano12	5325	+	Hdeb04	30	+		-1	unknown	0	Lsa04	2179	+	9
+SM1097	8	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	53	+	Harg16	48	+	Hano12	5376	+	Hdeb04	61	+	Mmi08	2085	+	3	Lsa04	2233	+	5
+SM1098	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	81	+	Harg16	62	+	Hano12	5405	+	Hdeb04	83	+		-1	unknown	0		-1	unknown	0
+SM1099	15	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	135	+	Harg16	88	+	Hano12	5435	-	Hdeb04	122	+	Mmi08	2104	+	9	Lsa04	2336	+	8
+SM1100	6	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han16	161	+	Harg16	115	+	Hano08	77	+	Hdeb04	146	+		-1	unknown	0		-1	unknown	0
+SM1101	22	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	209	+	Harg16	150	+	Hano12	5242	-	Hdeb04	177	+	Mmi08	2129	+	14		-1	unknown	0
+SM1102	12	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	240	+	Harg16	178	+	Hano12	5187	-	Hdeb04	215	+	Mmi08	2158	+	5	Lsa04	2769	-	5
+SM1103	17	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	267	+	Harg16	196	+	Hano12	5153	-	Hdeb04	238	+	Mmi08	2196	-	5	Lsa04	2732	-	9
+SM1104	8	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	304	+	Harg16	225	+	Hano12	5109	-	Hdeb04	266	+	Mmi08	2211	-	3	Lsa04	3132	-	3
+SM1105	12	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	328	+	Harg16	250	+	Hano12	5074	-	Hdeb04	287	+	Mmi08	1890	+	5	Lsa04	3107	-	4
+SM1106	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	350	+	Harg16	267	+	Hano12	5066	+	Hdeb04	314	+	Mmi08	1906	+	3	Lsa04	3045	-	4
+SM1107	8	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	359	+	Harg16	277	+	Hano12	5026	-	Hdeb04	324	+	Mmi08	1915	+	5	Lsa04	3020	-	5
+SM1108	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	369	+	Harg16	285	+	Hano12	5008	-	Hdeb04	332	+		-1	unknown	0		-1	unknown	0
+SM1109	14	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	407	+	Harg16	309	+	Hano12	4966	-	Hdeb04	366	+	Mmi08	1947	+	7	Lsa04	2961	-	6
+SM1110	10	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	454	+	Harg16	358	-	Hano12	4924	-	Hdeb04	403	+	Mmi08	1962	+	7	Lsa04	2917	-	3
+SM1111	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	482	+	Harg16	328	-	Hano12	4879	-	Hdeb04	422	+	Mmi08	1978	+	3		-1	unknown	0
+SM1112	10	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	505	+	Harg16	385	+	Hano12	4839	-	Hdeb04	449	+	Mmi08	1989	+	5		-1	unknown	0
+SM1113	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	551	+	Harg16	418	+	Hano12	4779	-	Hdeb04	478	+	Mmi08	2014	+	5	Lsa04	2071	+	4
+SM1114	14	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	571	+	Harg16	438	+	Hano12	4747	-	Hdeb04	500	+	Mmi08	2026	+	6	Lsa04	2106	+	7
+SM1115	13	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	599	+	Harg16	463	+	Hano12	4224	+	Hdeb04	754	-	Mmi07	126	+	11	Lsa07	2353	+	9
+SM1116	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	628	+	Harg16	487	+	Hano12	4268	+	Hdeb04	731	-	Mmi07	144	+	5	Lsa07	2435	-	5
+SM1117	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	671	+	Harg16	1049	-	Hano12	4326	+	Hdeb04	702	-	Mmi07	156	+	3	Lsa07	2401	-	5
+SM1118	18	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	693	+	Harg16	1029	-	Hano12	4355	+	Hdeb04	683	-	Mmi07	181	+	13	Lsa07	2381	-	12
+SM1119	7	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	721	+	Harg16	1010	-	Hano12	4405	+	Hdeb04	658	-	Mmi07	193	+	5	Lsa07	2469	+	4
+SM1120	7	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	762	+	Harg16	978	-	Hano12	4694	-	Hdeb04	523	+	Mmi07	217	+	5	Lsa07	2512	+	5
+SM1121	11	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	799	+	Harg16	960	-	Hano12	4636	-	Hdeb04	542	+	Mmi07	237	+	4	Lsa07	2524	+	4
+SM1122	17	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	868	+	Harg16	904	+	Hano12	4496	-	Hdeb04	626	+	Mmi08	1854	-	6	Lsa04	3179	-	8
+SM1123	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	939	+	Harg16	859	-	Hano12	3968	+	Hdeb04	888	-		-1	unknown	0	Lsa07	2200	+	3
+SM1124	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	957	+	Harg16	840	-	Hano12	4002	+	Hdeb04	870	-	Mmi07	62	+	4	Lsa07	2251	+	5
+SM1125	29	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1023	+	Harg16	786	-	Hano12	4132	+	Hdeb04	812	-		-1	unknown	0	Lsa07	2311	+	15
+SM1126	21	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1097	+	Harg16	729	-	Hano12	3861	-	Hdeb04	923	+	Mmi07	1380	-	5	Lsa08	2785	+	19
+SM1127	10	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1135	+	Harg16	702	-	Hano12	3789	-	Hdeb04	963	+	Mmi07	1352	-	9	Lsa08	2821	+	6
+SM1128	7	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1161	+	Harg16	681	-	Hano12	3744	-	Hdeb04	980	+	Mmi07	1328	-	5	Lsa08	2837	+	5
+SM1129	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1204	+	Harg16	653	-	Hano12	3683	-	Hdeb04	1020	+	Mmi07	1284	-	5	Lsa08	2879	+	5
+SM1130	5	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1216	+	Harg16	638	-	Hano12	3647	-	Hdeb04	1031	+	Mmi07	1286	+	3	Lsa08	2913	+	4
+SM1131	19	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1277	+	Harg16	597	-	Hano12	3563	-	Hdeb04	1072	+	Mmi07	1211	+	13	Lsa08	2960	+	17
+SM1132	6	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1313	+	Harg16	555	+	Hano12	3532	-	Hdeb04	1097	+	Mmi07	1232	+	3	Lsa08	3008	+	6
+SM1133	9	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1483	+	Harg16	1104	-	Hano12	3403	-	Hdeb04	1195	-	Mmi03	848	-	9		-1	unknown	0
+SM1134	18	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1513	+	Harg16	1140	+	Hano12	3315	-	Hdeb04	1247	-	Mmi03	914	+	10	Lsa05	748	-	13
+SM1135	8	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1576	+	Harg16	1185	+	Hano12	3248	-	Hdeb04	1281	+		-1	unknown	0	Lsa06	3067	+	7
+SM1136	15	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1606	+	Harg16	1211	+	Hano12	3208	-	Hdeb04	1310	+	Mmi02	102	+	4	Lsa09	1504	-	5
+SM1137	25	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1650	+	Harg16	1249	+	Hano12	3139	-	Hdeb04	1361	+	Mmi02	131	+	20		-1	unknown	0
+SM1138	23	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1718	+	Harg16	1306	+	Hano12	3056	-	Hdeb04	1422	+	Mmi02	181	+	15	Lsa09	1560	+	21
+SM1139	8	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1755	+	Harg16	1336	+	Hano12	3007	-	Hdeb04	1453	+	Mmi02	205	+	8	Lsa09	1694	-	7
+SM1140	15	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1783	+	Harg16	1355	+	Hano12	2961	-	Hdeb04	1480	+		-1	unknown	0		-1	unknown	0
+SM1141	22	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1855	+	Harg16	1407	+	Hano12	2860	-	Hdeb04	1544	+	Mmi09	314	+	8	Lsa05	2516	+	9
+SM1142	12	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1917	+	Harg16	1449	+	Hano12	2763	-	Hdeb04	1600	+	Mmi09	435	+	8	Lsa05	2618	+	8
+SM1143	11	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1944	+	Harg16	1466	+	Hano12	2726	-	Hdeb04	1620	+	Mmi09	428	-	8	Lsa05	2658	+	6
+SM1144	9	hotspot_8	C_12_16_17	S_Anc12_Han16	Anc12	Anc12	Anc12	Hano12	Han16	1994	+	Harg16	1505	+	Hano12	2652	-	Hdeb04	1665	+		-1	unknown	0	Lsa05	2730	+	3
+SM1145	14	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2043	+	Harg12	1240	-	Hano16	2649	+	Hdeb08	1452	-	Mmi18	487	+	14	Lsa04	1742	-	7
+SM1146	17	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2095	+	Harg12	1203	-	Hano16	2702	+	Hdeb08	1409	-	Mmi18	531	+	12	Lsa04	1617	-	14
+SM1147	19	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2160	+	Harg12	1155	-	Hano16	2839	+	Hdeb08	1352	-	Mmi18	576	+	16	Lsa04	1664	+	13
+SM1148	10	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2196	+	Harg12	1130	-	Hano16	2884	+	Hdeb08	1315	-	Mmi18	597	+	7		-1	unknown	0
+SM1149	16	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2252	+	Harg12	1085	-	Hano16	3219	-	Hdeb08	1129	+	Mmi18	627	+	10	Lsa04	1555	-	9
+SM1150	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2278	+	Harg12	1068	-	Hano16	3192	-	Hdeb08	1158	+	Mmi18	646	+	6	Lsa04	1509	-	7
+SM1151	10	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2337	+	Harg12	1028	-	Hano16	3131	-	Hdeb08	1201	+	Mmi18	681	+	7	Lsa04	1437	-	7
+SM1152	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2359	+	Harg12	1010	-	Hano16	3101	-	Hdeb08	1216	+	Mmi18	692	+	4	Lsa04	1423	-	5
+SM1153	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2373	+	Harg12	996	-	Hano16	3083	-	Hdeb08	1228	+	Mmi18	705	+	7	Lsa04	1405	-	6
+SM1154	22	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2421	+	Harg12	964	-	Hano16	3022	-	Hdeb08	1259	+	Mmi18	724	+	16	Lsa04	1357	-	15
+SM1155	6	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2466	+	Harg12	928	-	Hano16	3248	-	Hdeb08	1108	-	Mmi18	747	+	3		-1	unknown	0
+SM1156	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2498	+	Harg12	905	-	Hano16	3283	+	Hdeb08	1064	-	Mmi18	774	+	3	Lsa04	1303	-	4
+SM1157	17	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2516	+	Harg12	890	-	Hano16	3317	+	Hdeb08	1048	-	Mmi18	784	+	10	Lsa04	1286	-	14
+SM1158	11	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2552	+	Harg12	868	-	Hano16	3360	+	Hdeb08	1022	-	Mmi18	803	+	7	Lsa04	1264	-	7
+SM1159	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2605	+	Harg12	843	-	Hano16	3435	+	Hdeb08	977	-	Mmi18	819	+	5	Lsa04	1205	-	6
+SM1160	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2845	+	Harg12	686	-	Hano16	3526	+	Hdeb08	770	-	Mmi18	951	+	6	Lsa04	970	+	5
+SM1161	25	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2885	+	Harg12	648	-	Hano16	3587	+	Hdeb08	726	-	Mmi18	967	+	12	Lsa04	991	+	16
+SM1162	6	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2919	+	Harg12	624	-	Hano16	3647	+	Hdeb08	693	-	Mmi18	976	+	3	Lsa04	946	-	4
+SM1163	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2949	+	Harg12	609	-	Hano16	3666	+	Hdeb08	671	-	Mmi18	987	+	6	Lsa04	923	-	5
+SM1164	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	2984	+	Harg12	581	-	Hano16	3704	+	Hdeb08	647	-		-1	unknown	0	Lsa04	875	+	3
+SM1165	6	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3001	+	Harg12	565	-	Hano16	3734	+	Hdeb08	632	-	Mmi18	1021	+	4	Lsa04	852	-	3
+SM1166	14	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3053	+	Harg12	534	-	Hano16	3818	+	Hdeb08	585	-	Mmi18	1042	+	7	Lsa04	807	-	8
+SM1167	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3073	+	Harg12	519	-	Hano16	3847	+	Hdeb08	567	-		-1	unknown	0		-1	unknown	0
+SM1168	8	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3098	+	Harg12	493	-	Hano16	3888	+	Hdeb08	541	-	Mmi18	1072	+	5	Lsa04	772	-	6
+SM1169	6	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3129	+	Harg12	473	-	Hano16	3951	+	Hdeb08	503	-	Mmi18	1089	+	3		-1	unknown	0
+SM1170	10	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3144	+	Harg12	460	-	Hano16	3971	+	Hdeb08	488	-	Mmi18	1096	+	5	Lsa04	727	-	5
+SM1171	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3183	+	Harg12	441	-	Hano16	4020	+	Hdeb08	450	-	Mmi18	1111	+	3	Lsa04	695	-	3
+SM1172	9	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3203	+	Harg12	422	-	Hano16	4073	-	Hdeb08	427	-	Mmi18	1128	+	9		-1	unknown	0
+SM1173	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3218	+	Harg12	409	-	Hano16	4048	-	Hdeb08	416	-	Mmi18	1143	+	5	Lsa04	670	-	3
+SM1174	12	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3249	+	Harg12	384	-	Hano16	4134	+	Hdeb08	389	-	Mmi18	1166	+	9	Lsa04	646	-	7
+SM1175	7	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3294	+	Harg12	360	-	Hano16	4192	+	Hdeb08	352	-	Mmi18	1207	+	5	Lsa04	582	-	4
+SM1176	6	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3317	+	Harg12	343	-	Hano16	4217	+	Hdeb08	337	-		-1	unknown	0		-1	unknown	0
+SM1177	14	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3349	+	Harg12	317	-	Hano16	4246	+	Hdeb08	311	-	Mmi18	1226	+	8	Lsa04	566	-	6
+SM1178	7	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3389	+	Harg12	289	-	Hano16	4300	+	Hdeb08	277	-		-1	unknown	0		-1	unknown	0
+SM1179	13	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3425	+	Harg12	261	-	Hano16	4368	+	Hdeb08	231	-	Mmi18	1256	+	7	Lsa04	507	-	8
+SM1180	10	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3467	+	Harg12	237	-	Hano16	4420	-	Hdeb08	201	-	Mmi18	1285	-	6	Lsa04	449	+	5
+SM1181	5	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3484	+	Harg12	219	-	Hano16	4386	-	Hdeb08	181	-	Mmi18	1263	-	3	Lsa04	481	+	5
+SM1182	11	hotspot_8	C_12_16_17	S_Anc16_Han16	Anc16	Anc16	Aag12	Hano16	Han16	3504	+	Harg12	203	-	Hano16	4492	-	Hdeb08	161	-	Mmi18	1313	+	6	Lsa04	354	+	7
+SM1183	14	hotspot_8	C_12_16_17	S_Anc17_Han16	Anc17	Anc17	Aag12	Hano17	Han16	3528	+	Harg12	1599	+	Hano17	2395	+	Hdeb05	554	-	Mmi05	789	-	11	Lsa03	2126	-	11
+SM1184	59	hotspot_8	C_12_16_17	S_Anc17_Han16	Anc17	Anc17	Aag12	Hano17	Han16	3604	+	Harg12	1671	+	Hano17	2499	-	Hdeb05	484	+	Mmi05	728	-	45	Lsa03	2035	-	39
+SM1185	27	hotspot_8	C_12_16_17	S_Anc17_Han16	Anc17	Anc17	Aag12	Hano17	Han16	3684	+	Harg12	1759	+	Hano17	2635	+	Hdeb05	406	+	Mmi05	662	-	18	Lsa03	1914	-	22
+SM1186	9	hotspot_8	C_12_16_17	S_Anc17_Han16	Anc17	Anc17	Aag12	Hano17	Han16	3721	+	Harg12	1798	+	Hano17	2694	+	Hdeb05	352	-	Mmi05	615	-	7	Lsa03	1862	-	6
+SM1187	10	hotspot_8	C_12_16_17	S_Anc17_Han16	Anc17	Anc17	Aag12	Hano17	Han16	3744	+	Harg12	1824	+	Hano17	2746	+	Hdeb05	324	-	Mmi05	586	-	10	Lsa03	1815	-	8
+SM1188	8	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	11	+	Harg17	7	+	Hano17	9	+	Hdeb05	2604	-	Mmi05	1281	+	5	Lsa03	152	+	6
+SM1189	12	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	26	+	Harg17	23	+	Hano17	26	+	Hdeb05	2593	-	Mmi05	1295	+	7	Lsa03	191	+	7
+SM1190	5	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	41	+	Harg17	33	+	Hano17	38	+	Hdeb05	2579	-		-1	unknown	0		-1	unknown	0
+SM1191	7	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	51	+	Harg17	40	+	Hano17	46	+	Hdeb05	2572	-	Mmi05	1307	+	5	Lsa03	213	+	4
+SM1192	12	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	67	+	Harg17	57	+	Hano17	72	+	Hdeb05	2555	-	Mmi05	1322	+	6	Lsa03	229	+	5
+SM1193	26	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	97	+	Harg17	79	+	Hano17	109	+	Hdeb05	2532	-	Mmi05	1392	+	20	Lsa03	365	+	20
+SM1194	27	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	141	+	Harg17	117	+	Hano17	159	+	Hdeb05	2489	-	Mmi05	1424	+	20		-1	unknown	0
+SM1195	30	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	188	+	Harg17	154	+	Hano17	203	+	Hdeb05	2449	-	Mmi05	1453	+	16	Lsa03	285	+	18
+SM1196	18	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	225	+	Harg17	187	+	Hano17	262	+	Hdeb05	2405	-	Mmi05	1487	+	10	Lsa03	440	+	14
+SM1197	19	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	255	+	Harg17	216	+	Hano17	293	+	Hdeb05	2378	-	Mmi05	1504	+	13	Lsa03	474	+	12
+SM1198	26	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	294	+	Harg17	251	+	Hano17	342	+	Hdeb05	2339	-	Mmi05	1530	+	18	Lsa03	586	-	20
+SM1199	5	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	376	+	Harg17	288	+	Hano17	411	+	Hdeb05	2251	-		-1	unknown	0	Lsa03	545	-	3
+SM1200	9	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	385	+	Harg17	296	+	Hano17	426	+	Hdeb05	2242	-	Mmi05	1583	+	4	Lsa03	532	-	6
+SM1201	22	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	457	+	Harg17	335	+	Hano17	487	+	Hdeb05	1869	+	Mmi05	1774	+	18	Lsa03	510	-	14
+SM1202	9	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	482	+	Harg17	357	+	Hano17	531	+	Hdeb05	1897	+	Mmi05	1752	-	7	Lsa03	636	+	5
+SM1203	49	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	523	+	Harg17	398	+	Hano17	579	+	Hdeb05	1941	+	Mmi05	1744	-	21	Lsa03	688	+	30
+SM1204	6	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	578	+	Harg17	442	+	Hano17	641	+	Hdeb05	1999	+	Mmi05	1697	+	5	Lsa03	751	+	4
+SM1205	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	594	+	Harg17	454	+	Hano16	4330	-	Hdeb05	2013	+		-1	unknown	0	Lsa03	767	+	5
+SM1206	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	603	+	Harg17	463	+	Hano16	4323	-	Hdeb05	2023	+		-1	unknown	0	Lsa03	778	+	4
+SM1207	5	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	630	+	Harg17	483	+	Hano17	690	-	Hdeb05	2060	+		-1	unknown	0	Lsa03	804	+	3
+SM1208	16	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	647	+	Harg17	498	+	Hano17	675	-	Hdeb05	2072	+		-1	unknown	0	Lsa03	822	+	11
+SM1209	24	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	686	+	Harg17	527	+	Hano17	736	+	Hdeb05	2106	+	Mmi05	1854	+	14	Lsa03	860	+	11
+SM1210	13	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	722	+	Harg17	556	+	Hano17	777	+	Hdeb05	2137	+	Mmi05	1874	+	7	Lsa03	919	+	9
+SM1211	6	hotspot_8	unknown	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	unknown_unclassified	Han17	737	+	Harg17	570	+	Hano01	924	-	Hdeb05	2151	+	Mmi05	1894	+	4		-1	unknown	0
+SM1212	9	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	754	+	Harg17	584	+	Hano17	803	-	Hdeb05	2164	+	Mmi05	1902	+	7	Lsa03	990	+	6
+SM1213	21	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	783	+	Harg17	608	+	Hano17	839	+	Hdeb05	2187	+	Mmi05	1924	+	7	Lsa03	1020	+	12
+SM1214	53	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	864	+	Harg17	671	+	Hano17	916	+	Hdeb05	1774	-	Mmi05	1970	+	34		-1	unknown	0
+SM1215	51	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	999	+	Harg17	757	+	Hano17	1048	+	Hdeb05	1676	-	Mmi05	2033	+	35	Lsa03	1233	+	30
+SM1216	28	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1072	+	Harg17	823	+	Hano17	1131	+	Hdeb05	1613	-	Mmi05	2081	+	18	Lsa03	1334	+	18
+SM1217	29	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1154	+	Harg17	877	+	Hano17	1223	+	Hdeb05	1545	-	Mmi05	2157	+	16	Lsa03	1404	+	17
+SM1218	37	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1232	+	Harg17	923	+	Hano17	1276	+	Hdeb05	1473	-	Mmi05	2205	+	19	Lsa03	1459	+	19
+SM1219	38	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1317	+	Harg17	993	+	Hano17	1359	+	Hdeb05	1027	-	Mmi05	1015	+	20	Lsa03	2518	+	21
+SM1220	10	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1383	+	Harg17	1040	+	Hano17	1429	+	Hdeb05	980	-	Mmi05	1047	+	4	Lsa03	2680	+	8
+SM1221	34	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1444	+	Harg17	1084	+	Hano17	1487	+	Hdeb05	938	-	Mmi05	1091	+	20	Lsa03	2643	-	21
+SM1222	30	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1496	+	Harg17	1133	+	Hano17	1532	+	Hdeb05	1098	+	Mmi05	1139	+	22		-1	unknown	0
+SM1223	8	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1534	+	Harg17	1168	+	Hano17	1600	-	Hdeb05	1135	+	Mmi05	1174	+	8		-1	unknown	0
+SM1224	7	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1560	+	Harg17	1185	+	Hano17	1573	-	Hdeb05	1160	+	Mmi05	1196	+	3	Lsa03	41	+	3
+SM1225	27	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1601	+	Harg17	1222	+	Hano17	1670	+	Hdeb05	1194	+	Mmi05	1215	+	18	Lsa03	78	+	14
+SM1226	6	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1636	+	Harg17	1248	+	Hano17	1702	+	Hdeb05	1217	+		-1	unknown	0		-1	unknown	0
+SM1227	36	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1680	+	Harg17	1283	+	Hano17	1745	+	Hdeb05	1267	+		-1	unknown	0		-1	unknown	0
+SM1228	17	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1740	+	Harg17	1330	+	Hano17	1821	+	Hdeb05	1313	+	Mmi05	2283	-	9	Lsa03	1638	-	13
+SM1229	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	1810	+	Harg17	1406	-	Hano16	2298	-	Hdeb08	1622	+	Mmi18	346	+	5	Lsa08	3507	-	5
+SM1230	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	1821	+	Harg17	1394	-	Hano16	2277	-	Hdeb08	1634	+	Mmi18	366	+	4	Lsa08	3486	-	5
+SM1231	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	1850	+	Harg17	1377	-	Hano16	2444	+	Hdeb08	1549	-		-1	unknown	0	Lsa08	3471	-	3
+SM1232	7	hotspot_8	C_12_16_17	S_Anc17_Han17	Anc17	Anc17	Aag17	Hano17	Han17	1875	+	Harg17	1360	-	Hano17	1844	+	Hdeb05	1341	-	Mmi05	2259	+	3	Lsa03	1586	+	3
+SM1233	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	1897	+	Harg17	1436	+	Hano16	2395	+	Hdeb08	1577	-		-1	unknown	0	Lsa08	3550	+	4
+SM1234	10	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	1931	+	Harg17	1458	+	Hano16	2244	-	Hdeb08	1652	+	Mmi18	174	-	8	Lsa08	3575	+	9
+SM1235	43	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2022	+	Harg17	1534	+	Hano16	2121	-	Hdeb08	1718	+		-1	unknown	0	Lsa08	3642	+	33
+SM1236	25	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2138	+	Harg17	1626	+	Hano16	1926	-	Hdeb08	1825	+		-1	unknown	0		-1	unknown	0
+SM1237	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2177	+	Harg17	1657	+	Hano16	1864	-	Hdeb08	1855	+		-1	unknown	0	Lsa08	3889	+	5
+SM1238	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2199	+	Harg17	1669	+	Hano16	1859	-	Hdeb08	1869	+		-1	unknown	0		-1	unknown	0
+SM1239	10	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2292	+	Harg17	1714	+	Hano16	1799	-	Hdeb08	1925	+	Mmi10	981	-	4	Lsa08	3503	+	4
+SM1240	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2317	+	Harg17	1732	-	Hano16	1765	-	Hdeb08	1952	+	Mmi10	968	-	5	Lsa04	1750	-	4
+SM1241	29	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2352	+	Harg17	1768	+	Hano16	1731	-	Hdeb08	1985	+	Mmi10	941	-	18	Lsa04	1694	-	11
+SM1242	11	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2411	+	Harg17	1818	+	Hano16	1641	-	Hdeb08	2029	+	Mmi10	821	+	11	Lsa08	3859	-	8
+SM1243	5	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2467	+	Harg17	1858	+	Hano16	1583	-	Hdeb08	2080	+		-1	unknown	0		-1	unknown	0
+SM1244	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2504	+	Harg17	1881	+	Hano16	1541	-	Hdeb08	2103	+	Mmi10	903	-	4	Lsa04	1562	-	3
+SM1245	9	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2523	+	Harg17	1894	+	Hano16	1487	-	Hdeb08	2116	+	Mmi10	774	+	6	Lsa04	1470	-	5
+SM1246	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2549	+	Harg17	1916	+	Hano16	1437	-	Hdeb08	2147	+	Mmi10	636	+	3	Lsa04	1439	-	4
+SM1247	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2564	+	Harg17	1929	+	Hano16	1420	-	Hdeb08	2156	+	Mmi10	644	+	3	Lsa04	1418	-	6
+SM1248	9	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2598	+	Harg17	1956	+	Hano16	1361	-	Hdeb08	2197	+		-1	unknown	0		-1	unknown	0
+SM1249	11	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2664	+	Harg17	1996	+	Hano16	1233	+	Hdeb08	2281	-	Mmi10	694	+	5	Lsa04	1255	-	6
+SM1250	13	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2700	+	Harg17	2023	+	Hano16	1287	+	Hdeb08	2249	-	Mmi10	723	+	9	Lsa04	1139	-	8
+SM1251	14	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2731	+	Harg17	2050	+	Hano16	1332	+	Hdeb08	2225	-	Mmi10	741	-	7	Lsa04	1083	+	10
+SM1252	13	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2780	+	Harg17	2087	+	Hano16	1099	-	Hdeb08	2351	+	Mmi10	624	-	4	Lsa04	986	-	5
+SM1253	14	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2823	+	Harg17	2118	+	Hano16	1026	-	Hdeb08	2383	+	Mmi10	578	+	6	Lsa04	945	-	8
+SM1254	8	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	2900	+	Harg17	2167	+	Hano16	930	-	Hdeb28	544	+	Mmi10	552	-	3	Lsa04	883	-	7
+SM1255	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3098	+	Harg17	2304	+	Hano16	405	+	Hdeb08	2526	+	Mmi10	385	-	5	Lsa04	714	-	5
+SM1256	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3201	+	Harg17	2363	+	Hano16	589	+	Hdeb28	312	-	Mmi10	297	-	4	Lsa04	616	-	4
+SM1257	8	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3244	+	Harg17	2394	+	Hano16	840	-	Hdeb28	205	+	Mmi10	178	+	6	Lsa04	344	+	3
+SM1258	37	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3323	+	Harg17	2455	+	Hano16	728	-	Hdeb28	254	+	Mmi10	241	+	24		-1	unknown	0
+SM1259	8	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3392	+	Harg17	2501	+	Hano16	10	+	Hdeb28	180	-	Mmi10	4	+	4	Lsa04	19	+	6
+SM1260	10	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3404	+	Harg17	2516	+	Hano16	29	+	Hdeb28	168	-	Mmi10	13	+	5	Lsa04	60	-	6
+SM1261	12	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3435	+	Harg17	2538	+	Hano16	53	+	Hdeb28	145	-	Mmi10	27	+	7		-1	unknown	0
+SM1262	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3452	+	Harg17	2554	-	Hano16	76	-	Hdeb28	126	+	Mmi10	41	-	6	Lsa04	111	-	6
+SM1263	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3470	+	Harg17	2567	+	Hano16	95	+	Hdeb28	107	-	Mmi10	47	+	3	Lsa04	154	+	5
+SM1264	9	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3498	+	Harg17	2590	+	Hano16	121	+	Hdeb28	80	-	Mmi10	68	+	6	Lsa04	192	+	6
+SM1265	7	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3509	+	Harg17	2601	+	Hano16	134	+	Hdeb28	72	-		-1	unknown	0	Lsa04	227	+	5
+SM1266	15	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3546	+	Harg17	2627	+	Hano16	237	-	Hdeb28	31	-	Mmi10	89	+	8	Lsa04	290	+	6
+SM1267	6	hotspot_8	C_12_16_17	S_Anc16_Han17	Anc16	Anc16	Aag17	Hano16	Han17	3583	+	Harg17	2655	+	Hano16	201	-	Hdeb28	11	-	Mmi10	112	+	5	Lsa04	319	+	5

@@ -1,0 +1,412 @@
+wallaby_chr	wallaby_arm	fish_order	raw_gene	gene_symbol	band	conserved_segment	ancestral_chr	opossum_monDom5_chr	opossum_monDom5_mb	human_chr	human_mb	mapping_source
+1	p	1	UJ	UJ	1p2	C1	M1	unknown	unknown	unknown	unknown	Deakin et al, 2007
+1	p	2	RAMP3	RAMP3	1p1	C1	M1	6	274	7	45	Deakin2013_new
+1	p	3	PRKCD	PRKCD	1p1	C1	M1	6	275	3	53	Deakin2013_new
+1	p	4	CAMP	CAMP	1p1	C1	M1	6	195	unknown	unknown	Deakin2013_new
+1	p	5	CAMP	CAMP	1p1	C1	M1	6	195	unknown	unknown	Deakin2013_new
+1	p	6	CAMP	CAMP	1p1	C1	M1	6	195	unknown	unknown	Deakin2013_new
+1	p	7	PLXNB1	PLXNB1	1p1	C1	M1	6	194	3	48	Deakin2013_new
+1	p	8	AQP8	AQP8	1p1	C1	M1	6	143	16	25	Deakin2013_new
+1	p	9	HBA	HBA	1p1	C1	M1	6	149	16	0.2	Deakin2013_new
+1	p	10	KIAA0020	PUM3	1p1	C1	M1	6	164	9	2	Deakin2013_new
+1	p	11	LPPR1	PLPPR1	1p1	C1	M1	6	193	9	103	Deakin2013_new
+1	p	12	VCP	VCP	1p1	C1	M1	6	123	9	35	Deakin2013_new
+1	p	13	HS3ST2	HS3ST2	1p1	C1	M1	6	121	16	22	Deakin2013_new
+1	p	14	MYH11	MYH11	1p1	C1	M1	6	104	16	15	Deakin2013_new
+1	p	15	ACO1	ACO1	1p1	C1	M1	6	50	9	32	Deakin2013_new
+1	q	16	RAB27A	RAB27A	1q1	C8	M2	1	166	15	55	Deakin2013_new
+1	q	17	ASB7	ASB7	1q1	C8	M2	1	140	15	101	Deakin2013_new
+1	q	18	MGEA5	OGA	1q2.1	C8	M2	1	110	10	103	Deakin2013_new
+1	q	19	PDZD8	PDZD8	1q2.1	C8	M2	1	92	10	119	Deakin2013_new
+1	q	20	CBFA2T3	CBFA2T3	1q1 - 1q2.1	C8	M2	1	696	16	88	NISC BAC (GenBank Accession AC154071.2)
+1	q	20	GALNS	GALNS	1q1 - 1q2.1	C8	M2	1	696	16	88	NISC BAC (GenBank Accession AC154071.2)
+1	q	21	MINPP1	MINPP1	1q2.2	C8	M2	1	13	10	89	Deakin2013_new
+1	q	22	SENP8	SENP8	1q2.2	C8	M2	1	66	15	72	Deakin2013_new
+1	q	23	PTPN9	PTPN9	1q2.2	C8	M2	1	35	15	75	Deakin2013_new
+1	q	24	TCERG1L	TCERG1L	1q2.2	C8	M2	1	1.4	10	132	Deakin2013_new
+1	q	25	BAZ1A	BAZ1A	1q2.3	C9	M2	1	285	14	35	Deakin2013_new
+1	q	26	IgH	IgH	1q2.3	C9	M2	1	297	14	106	Sanderson et al, 2009
+1	q	27	IL5	IL5	1q2.3	C9	M2	1	307	5	131	Hawken et al, 1999
+1	q	28	ENSM13809	ENSM13809	1q2.3	C9	M2	1	308	14	105	Deakin2013_new
+1	q	29	TMEM179	TMEM179	1q2.3	C9	M2	1	309	14	104	Longo et al, 2009
+1	q	30	DIO3	DIO3	1q2.3	C9	M2	1	315	14	102	Edwards et al, 2007
+1	q	31	DLK1	DLK1	1q2.3	C9	M2	1	317	14	101	Edwards et al, 2007
+1	q	32	SETD3	SETD3	1q2.3	C9	M2	1	320	14	99	Deakin2013_new
+1	q	33	SERPINA1	SERPINA1	1q2.3	C9	M2	1	328	14	94	Deakin2013_new
+1	q	34	NUDCD2	NUDCD2	1q2.3	C9	M2	1	360	5	162	Deakin2013_new
+1	q	35	UIMC1	UIMC1	1q3	C9	M2	1	380	5	176	Deakin2013_new
+1	q	36	TGIF2	TGIF2	1q3	C9	M2	1	390	20	35	Hu et al, 2011
+1	q	37	NR5A1	NR5A1	1q3	C9	M2	1	418	9	127	Whitworth et al, 2001
+1	q	38	GAPVD1	GAPVD1	1q3	C9	M2	1	419	9	128	Deakin2013_new
+1	q	39	WTIP	WTIP	1q3	C9	M2	1	425	19	34	Deakin2013_new
+1	q	40	CYLD	CYLD	1q3	C9	M2	1	439	16	50	Deakin2013_new
+1	q	41	SNPRB'	SNRPB	1q3	C9	M2	1	450	20	2	Rapkins et al, 2006
+1	q	42	TSC1	TSC1	1q3	C9	M2	1	459	9	135	Deakin2013_new
+1	q	43	NOTCH1	NOTCH1	1q3	C9	M2	1	465	9	139	NISC BAC (GenBank Accession AC148741.2)
+1	q	43	INPP5E	INPP5E	1q3	C9	M2	1	465	9	139	NISC BAC (GenBank Accession AC148741.2)
+1	q	43	PMPCA	PMPCA	1q3	C9	M2	1	465	9	139	NISC BAC (GenBank Accession AC148741.2)
+1	q	44	LSM14B	LSM14B	1q3	C9	M2	1	478	20	60	Deakin2013_new
+1	q	45	GNAS	GNAS	1q3	C9	M2	1	483	20	57	Edwards et al, 2007
+1	q	46	AEBP1	AEBP1	1q3	C9	M2	1	501	7	44	Deakin2013_new
+1	q	47	CRIM1	CRIM1	1q3	C9	M2	1	521	2	36	Deakin2013_new
+1	q	48	FDFT1	FDFT1	1q4.1	C9	M2	1	559	8	11	Deakin2013_new
+1	q	49	DEFB	DEFB	1q4.1-1q4.2	C9	M2	unknown	unknown	unknown	unknown	Deakin2013_new
+1	q	50	DEFB	DEFB	1q4.1-1q4.2	C9	M2	unknown	unknown	unknown	unknown	Deakin2013_new
+1	q	51	FOXA2	FOXA2	1q4.2	C9	M2	1	598	20	22	Deakin2013_new
+1	q	52	BMP2	BMP2	1q4.2	C9	M2	1	619	20	6	Deakin2013_new
+1	q	53	PRNP	PRNP	1q4.2	C9	M2	1	563	20	4	Premzl et al, 2005
+1	q	54	SPTBN1	SPTBN1	1q4.3	C9	M2	1	640	2	54	Deakin2013_new
+1	q	55	WWOX	WWOX	1q5	C9	M2	1	667	16	78	Deakin2013_new
+1	q	56	DHX38	DHX38	1q5	C9	M2	1	702	16	72	Deakin2013_new
+1	q	57	IGK	IGK	1q5	C9	M2	1	715	2	89	Sanderson et al, 2009
+1	q	58	SUCLG1	SUCLG1	1q5	C9	M2	1	719	2	84	Deakin2013_new
+1	q	59	ADRA1A	ADRA1A	1q5	C9	M2	1	735	8	26	Deakin2013_new
+1	q	60	R3HCC1	R3HCC1	1q5	C9	M2	1	739	8	23	Deakin2013_new
+1	q	61	LPIN1	LPIN1	1q5	C9	M2	1	741	2	11	Deakin2013_new
+1	q	62	UC	UC	1q5	C9	M2	unknown	unknown	unknown	unknown	Deakin et al, 2007
+2	p	1	IGF2	IGF2	2p1	Meu2p	unknown	5	unknown	11	2	Edwards et al, 2007
+2	p	2	CD81	CD81	2p1	Meu2p	unknown	unknown	unknown	11	2	Edwards et al, 2007
+2	p	3	MRPL23	MRPL23	2p1	Meu2p	unknown	Un	73	11	2	Edwards et al, 2007
+2	p	4	TSSC4	TSSC4	2p1	Meu2p	unknown	Un	76	11	2	Deakin2013_new
+2	p	5	MUC2	MUC2	2p1	Meu2p	unknown	Un	82	11	1	Edwards et al, 2011
+2	p	6	MUC5B	MUC5B	2p1	Meu2p	unknown	Un	26	11	1	Edwards et al, 2011
+2	p	7	MUC6	MUC6	2p1	Meu2p	unknown	Un	53	11	1	Edwards et al, 2011
+2	p	8	BET1L	BET1L	2p1	Meu2p	unknown	Un	15	11	167	Deakin2013_new
+2	p	9	AIP	AIP	2p1	Meu2p	unknown	8	11	11	67	Deakin2013_new
+2	q	10	SENP2	SENP2	2q1	C13	M4	2	541	3	185	Deakin2013_new
+2	q	11	RNPEPL1	RNPEPL1	2q1	C13	M4	2	537	2	241	Deakin2013_new
+2	q	12	ASB1	ASB1	2q1	C13	M4	2	531	2	239	Deakin2013_new
+2	q	13	EIF4H	EIF4H	2q1	C13	M4	2	530	7	73	Deakin2013_new
+2	q	14	MYEOV2	MYEOV2	2q1	C13	M4	2	527	2	241	Deakin2013_new
+2	q	15	ATG16L1	ATG16L1	2q1	C13	M4	2	520	2	234	Deakin2013_new
+2	q	16	TPST1	TPST1	2q1	C13	M4	2	507	7	65	Deakin2013_new
+2	q	17	C17orf76	FAM211A	2q1	C13	M4	2	507	17	16	Deakin2013_new
+2	q	18	SSH2	SSH2	2q1	C13	M4	2	514	17	27	Deakin2013_new
+2	q	19	COL11A2	COL11A2	2q1	C13	M4	2	270	6	33	Deakin et al, 2007
+2	q	20	DMB	DMB	2q1	C13	M4	2	270	6	32	Siddle et al, 2011
+2	q	21	PSMB9	PSMB9	2q1	C13	M4	2	270	6	32	Siddle et al, 2011
+2	q	22	TAP1B	TAP1B	2q1	C13	M4	2	270	6	32	Siddle et al, 2011
+2	q	23	PSMB8	PSMB8	2q1	C13	M4	2	270	6	32	Siddle et al, 2011
+2	q	24	UP	UP	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	25	UK	UK	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	26	UE	UE	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	27	UL	UL	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	28	UO	UO	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	29	UM	UM	2q1	C13	M4	unknown	unknown	unknown	unknown	Siddle et al, 2009
+2	q	30	TAP2B	TAP2B	2q1	C13	M4	unknown	unknown	6	32	Siddle et al, 2011
+2	q	31	TAP2	TAP2	2q1	C13	M4	2	269	6	32	Deakin et al, 2007
+2	q	32	DAA	DAA	2q1	C13	M4	unknown	unknown	unknown	unknown	Deakin et al, 2007
+2	q	33	DBB	DBB	2q1	C13	M4	unknown	unknown	unknown	unknown	Deakin et al, 2007
+2	q	34	C6orf47	C6orf47	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	35	APOM	APOM	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	36	BAT3	BAG6	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	37	BAT2	PRRC2A	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	38	AIF1	AIF1	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	39	NCR3	NCR3	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	40	LTB	LTB	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	41	TNF	TNF	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	42	LTA	LTA	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	43	NFKBIL1	NFKBIL1	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	44	MCCD1	MCCD1	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	45	BAT1	DDX39B	2q1	C13	M4	2	267	6	29	Deakin et al, 2006
+2	q	46	MIC	MIC	2q1	C13	M4	2	267	6	31	Deakin et al, 2006
+2	q	47	POU5F1	POU5F1	2q1	C13	M4	2	267	6	31	Deakin et al, 2007
+2	q	48	GNL1	GNL1	2q1	C13	M4	2	266	6	30	Deakin et al, 2007
+2	q	49	TRIM39	TRIM39	2q1	C13	M4	2	266	6	30	Deakin et al, 2007
+2	q	50	MUC3A	MUC3A	2q1	C13	M4	2	256	7	100	Edwards et al, 2011
+2	q	51	CLDN15	CLDN15	2q2	C13	M4	2	256	7	100	Deakin2013_new
+2	q	52	C17orf101	OGFOD3	2q2	C13	M4	2	264	17	80	Deakin2013_new
+2	q	53	PIK3R5	PIK3R5	2q2	C13	M4	2	251	17	8	Deakin2013_new
+2	q	54	PGBD2	PGBD2	2q2	C13	M4	2	249	1	249	Deakin2013_new
+2	q	55	RUNX2	RUNX2	2q1	C13	M4	2	290	6	45	NISC BAC(GenBank Accession AC148427.2)
+2	q	56	MRPS10	MRPS10	2q1	C13	M4	2	286	6	42	Deakin2013_new
+2	q	57	KHDRBS2	KHDRBS2	2q2	C13	M4	2	309	6	62	Deakin2013_new
+2	q	58	C6orf190	THEMIS	2q2	C13	M4	2	400	6	128	Deakin2013_new
+2	q	59	IGF2R	IGF2R	2q2	C13	M4	2	442	6	160	Deakin2013_new
+2	q	60	T	TBXT	2q2	C13	M4	2	449	6	166	NISC BAC (GenBank Accession AC148563.3)
+2	q	61	PDCD2	PDCD2	2q2	C13	M4	2	456	6	170	Deakin2013_new
+2	q	62	USF1	USF1	2q2	C13	M4	2	456	1	161	Deakin2013_new
+2	q	63	RORC	RORC	2q3	C13	M4	2	497	1	151	Deakin2013_new
+2	q	64	HNF1B	HNF1B	2q3	C13	M4	2	498	17	36	Deakin2013_new
+2	q	65	MXRA7	MXRA7	2q3	C14	M4	2	242	17	74	Deakin2013_new
+2	q	66	CD7	CD7	2q3	C14	M4	2	230	17	80	Deakin2013_new
+2	q	67	PECAM1	PECAM1	2q3	C14	M4	2	230	17	62	Deakin2013_new
+2	q	68	OVGP1	OVGP1	2q3	C14	M4	2	481	1	111	Edwards et al, 2011
+2	q	69	NOL11	NOL11	2q3	C14	M4	2	229	17	65	Deakin2013_new
+2	q	70	SOX9	SOX9	2q3	C14	M4	2	218	17	70	Pask et al, 2002
+2	q	71	TEX2	TEX2	2q3	C14	M4	2	211	17	62	Deakin2013_new
+2	q	72	ST6GALNAC2	ST6GALNAC2	2q3	C14	M4	2	211	17	74	Deakin2013_new
+2	q	73	SOST	SOST	2q3	C14	M4	2	192	17	41	Deakin2013_new
+2	q	74	BRCA117_41	BRCA1	2q3	C14	M4	2	193	17	41	Wakefield and Alsop, 2006
+2	q	75	DDX52	DDX52	2q3	C14	M4	2	186	17	35	Deakin2013_new
+2	q	76	CA4	CA4	2q3	C14	M4	2	184	17	58	Deakin2013_new
+2	q	77	PGLYRP4	PGLYRP4	2q3	C14	M4	2	187	1	153	Deakin2013_new
+2	q	78	MTX1	MTX1	2q3	C14	M4	2	189	1	155	NISC BAC (GenBank Accession AC148209.2)
+2	q	78	GBA	GBA	2q3	C14	M4	2	189	1	155	NISC BAC (GenBank Accession AC148209.2)
+2	q	79	MUC1	MUC1	2q3	C14	M4	2	189	1	155	Edwards et al, 2011
+2	q	80	FCRL4	FCRL4	2q3	C14	M4	2	168	1	157	Deakin2013_new
+2	q	81	AHCTF1	AHCTF1	2q4	C14	M4	2	140	1	247	Deakin2013_new
+2	q	82	ELTD1	ADGRL4	2q5	C14	M4	2	51	1	79	Deakin2013_new
+2	q	83	ACOT11	ACOT11	2q5	C14	M4	2	38	1	55	Deakin2013_new
+2	q	84	CLCAC3	CLCA3	2q5	C14	M4	2	38	1	87	Deakin2013_new
+2	q	85	FAM69A	DIPK1A	2q5	C14	M4	2	11	1	93	Deakin2013_new
+2	q	86	ANXA11	ANXA11	2q5	C14	M4	2	11	1	57	Deakin2013_new
+2	q	87	FOXD3	FOXD3	2q5	C14	M4	2	28	1	63	NISC BAC (GenBank Accession AC159576.2)
+2	q	88	ST6GALNAC5	ST6GALNAC5	2q5	C14	M4	2	1	1	77	Deakin2013_new
+3	p	1	CLASP2	CLASP2	3p2.3-3	C2	M1	6	291	3	33	Deakin2013_new
+3	p	2	WDR48	WDR48	3p2.3-3	C2	M1	6	288	3	39	Deakin2013_new
+3	p	3	NT5C3	NT5C3A	3p2.3-3	C2	M1	6	291	7	33	Deakin2013_new
+3	p	4	TCRG	TCRG	3p2.3-3	C2	M1	6	283	7	38	Sanderson et al, 2009
+3	p	5	ANLN	ANLN	3p2.3-3	C2	M1	6	289	7	36	Deakin2013_new
+3	p	6	NEUROD6	NEUROD6	3p2.3-3	C2	M1	6	287	7	31	Deakin2013_new
+3	p	7	TXNDC3	NME8	3p2.3-3	C2	M1	6	283	7	37	Deakin2013_new
+3	p	8	BLVRA	BLVRA	3p2.3-3	C2	M1	6	258	7	43	Deakin2013_new
+3	p	9	TBX20	TBX20	3p2.3	C2	M1	6	207	7	35	Deakin2013_new
+3	p	10	DMRT1	DMRT1	3p2.3	C2	M1	6	99	9	0.8	El-Mogharbel et al, 2005
+3	p	11	RPS6	RPS6	3p2.3	C2	M1	6	13	9	19	Deakin2013_new
+3	p	12	QPRT	QPRT	3p2.3	C2	M1	6	85	16	29	Deakin2013_new
+3	p	13	FBLN2	FBLN2	3p2.3	C3	M1	6	255	3	13	Deakin2013_new
+3	p	14	CHL1	CHL1	3p2.3	C3	M1	6	230	3	0.2	Deakin2013_new
+3	p	15	CHCHD4	CHCHD4	3p2.3	C3	M1	6	249	3	14	Deakin2013_new
+3	p	16	UROC1	UROC1	3p2.3	C3	M1	6	249	3	126	Deakin2013_new
+3	p	17	NINJ1	NINJ1	3p2.3	C3	M1	6	258	9	95	Deakin2013_new
+3	p	18	GRB10	GRB10	3p2.3	C3	M1	6	267	7	50	Edwards et al, 2007
+3	p	19	ADCY1	ADCY1	3p2.3	C3	M1	6	273	7	45	Deakin2013_new
+3	p	20	LFNG	LFNG	3p2.3	C3	M1	6	77	7	2	Deakin2013_new
+3	p	21	KCNJ12	KCNJ12	3p2.3	C3	M1	6	83	17	21	Deakin2013_new
+3	p	22	KIAA0368	ECPAS	3p2.3	C3	M1	6	54	9	114	Deakin2013_new
+3	p	23	GABBR2	GABBR2	3p2.3	C3	M1	6	86	9	101	Deakin2013_new
+3	p	24	XYLT1	XYLT1	3p2.1-3q2.2	C3	M1	6	56	16	17	Deakin2013_new
+3	p	25	PRDM6	PRDM6	3p2.1	C3	M1	6	3.1	5	122	Deakin2013_new
+3	p	26	KDELR2	KDELR2	3p2.1	C3	M1	6	61	7	6	Deakin2013_new
+3	p	27	HABP4	HABP4	3p2.1	C3	M1	6	19	9	99	Deakin2013_new
+3	p	28	ERAF	AHSP	3p2.1	C3	M1	6	26	16	31	Deakin2013_new
+3	p	29	RECK	RECK	3p2.1	C3	M1	6	26	9	36	Deakin2013_new
+3	p	30	MED9	MED9	3p2.1	C3	M1	6	73	17	17	Deakin2013_new
+3	p	31	KIAA1024L	KIAA1024L	3p1	C3	M1	6	0.412	5	129	Deakin2013_new
+3	p	32	SMCR7	MIEF2	3p1	C3	M1	6	12	17	18	Deakin2013_new
+3	q	33	CERK	CERK	3q1	C15	M5	8	3	22	47	Deakin2013_new
+3	q	34	GRAP2	GRAP2	3q1	C15	M5	8	63	22	40	Deakin2013_new
+3	q	35	MKL1	MRTFA	3q1	C15	M5	8	9.6	22	40	Deakin2013_new
+3	q	36	ACO2	ACO2	3q1	C15	M5	Un	28	22	41	Deakin2013_new
+3	q	37	NAGA	NAGA	3q1	C15	M5	8	17.8	22	42	Deakin2013_new
+3	q	38	NOL12	NOL12	3q1	C15	M5	8	92	22	38	Deakin2013_new
+3	q	39	C22orf28	RTCB	3q1	C15	M5	8	87	22	32	Deakin2013_new
+3	q	40	ASCL4	ASCL4	3q1	C15	M5	8	87	12	108	Deakin2013_new
+3	q	41	LUM	LUM	3q1	C15	M5	8	67.3	12	91	Deakin2013_new
+3	q	42	LYZ	LYZ	3q2.1	C15	M5	8	26	12	69	Edwards et al, 2011
+3	q	43	IPO8	IPO8	3q2.1-2.2	C15	M5	8	7	12	30	Deakin2013_new
+3	q	44	GRASP	GRASP	3q2.2	C15	M5	8	18	12	52	Deakin2013_new
+3	q	45	PRPH	PRPH	3q2.3	C15	M5	8	27	12	49	Deakin2013_new
+3	q	46	GLT8D3	GXYLT1	3q2.3	C15	M5	8	63.2	12	42	Deakin2013_new
+3	q	47	CACNA1C	CACNA1C	3q2.3	C15	M5	8	119	12	2	Deakin2013_new
+3	q	48	CAPZA3	CAPZA3	3q2.3	C15	M5	8	99.8	12	18	Deakin2013_new
+3	q	49	ARNTL2	ARNTL2	3q2.3	C15	M5	8	127	12	27	Deakin2013_new
+3	q	50	SLC38A4	SLC38A4	3q2.3	C15	M5	8	122	12	47	Edwards et al, 2007
+3	q	51	USP41	USP41	3q2.3	C15	M5	8	121	22	20	Deakin2013_new
+3	q	52	ECHDC3	ECHDC3	3q2.3	C16	M5	8	135	10	11	Deakin2013_new
+3	q	53	DCLRE1C	DCLRE1C	3q2.3	C16	M5	8	139	10	14	Deakin2013_new
+3	q	54	C7orf23	DMTF1	3q2.3	C16	M5	8	139	7	86	Deakin2013_new
+3	q	55	FGL2	FGL2	3q2.3	C16	M5	8	153	7	76	Deakin2013_new
+3	q	56	FAM185A	FAM185A	3q2.3	C16	M5	8	153	7	102	Deakin2013_new
+3	q	57	TES	TES	3q2.3	C16	M5	8	171	7	115	NISC BAC (GenBank Accession AC145409.3)
+3	q	58	CAV1	CAV1	3q2.3	C16	M5	8	171	7	116	NISC BAC (GenBank Accession AC151045.3)
+3	q	58	CAV2	CAV2	3q2.3	C16	M5	8	171	7	116	NISC BAC (GenBank Accession AC151045.3)
+3	q	59	MET	MET	3q2.3	C16	M5	8	172	7	116	NISC BAC (GenBank Accession AC147533.3)
+3	q	60	ST7	ST7	3q2.3	C16	M5	8	172	7	116	NISC BAC (GenBank Accession AC145041)
+3	q	60	WNT2	WNT2	3q2.3	C16	M5	8	172	7	116	NISC BAC (GenBank Accession AC145041)
+3	q	60	GAS2	GAS2	3q2.3	C16	M5	8	172	7	116	NISC BAC (GenBank Accession AC145041)
+3	q	61	CFTR	CFTR	3q2.3	C16	M5	8	173	7	117	NISC BAC (GenBank Accession AC145042.3 )
+3	q	62	CORTBP2	CTTNBP2	3q2.3	C16	M5	8	173	7	117	NISC BAC (GenBank Accession AC145183.3 )
+3	q	63	ARF5	ARF5	3q2.3	C16	M5	8	187	7	127	NISC BAC (GenBank Accession AC145041)
+3	q	63	PAX4	PAX4	3q2.3	C16	M5	8	187	7	127	NISC BAC (GenBank Accession AC145041)
+3	q	64	p100	SND1	3q2.3	C16	M5	8	187	7	127	NISC BAC (GenBank Accession AC147857.2)
+3	q	65	LEP	LEP	3q2.3	C16	M5	8	188	7	127	NISC BAC (GenBank Accession AC148061.2)
+3	q	65	IMPDH1	IMPDH1	3q2.3	C16	M5	8	188	7	127	NISC BAC (GenBank Accession AC148061.2)
+3	q	66	TRB	TRB	3q2.3	C16	M5	8	205	7	141	Sanderson et al, 2009
+3	q	67	VIPR2	VIPR2	3q2.3	C16	M5	8	226	7	158	Deakin2013_new
+3	q	68	ADARB2	ADARB2	3q2.3-3.1	C16	M5	8	229	10	1	Deakin2013_new
+3	q	69	ARHGAP21	ARHGAP21	3q2.3-3.1	C16	M5	8	248	10	24	NISC BAC(GenBank Accession AC163243.2)
+3	q	70	NMT2	NMT2	3q3.1	C16	M5	8	259	10	15	Deakin2013_new
+3	q	71	FZD1	FZD1	3q3.1-3.2	C16	M5	8	263	7	90	Deakin2013_new
+3	q	72	MTERF	MTERF1	3q3.1-3.2	C16	M5	unknown	unknown	7	91	NISC BAC (GenBank Accession AC147858.1)
+3	q	72	AKAP9	AKAP9	3q3.1-3.2	C16	M5	unknown	unknown	7	91	NISC BAC (GenBank Accession AC147858.1)
+3	q	73	CDK6	CDK6	3q3.1-3.2	C16	M5	8	265	7	92	NISC BAC (GenBank Accession AC147760.2)
+3	q	74	ENTPD3	ENTPD3	3q3.2	C16	M5	8	294	3	40	Deakin2013_new
+3	q	75	EVX1	EVX1	3q3.2-3q3.3	C16	M5	8	297	7	27	Deakin2013_new
+3	q	76	ARL4A	ARL4A	3q3.3	C16	M5	8	311	7	12	Deakin2013_new
+3	q	77	HNRPM	HNRNPM	3q3.3	C16	M5	3	460	19	8	Siddle et al, 2009
+4	p	1	UF	UF	unknown	C4	M1	unknown	unknown	unknown	unknown	Deakin et al, 2007
+4	p	2	UH	UH	unknown	C4	M1	unknown	unknown	unknown	unknown	Deakin et al, 2007
+4	p	3	MCTP1	MCTP1	4p3	C4	M1	3	207	5	94	Deakin2013_new
+4	p	4	MEF2C	MEF2C	4p3	C4	M1	3	215	5	88	Deakin2013_new
+4	p	5	CARD6	CARD6	4p3	C4	M1	3	233.9	5	40	Deakin2013_new
+4	p	6	CARD6	CARD6	4p3	C4	M1	3	68	5	40	Deakin2013_new
+4	p	7	OCLN	OCLN	4p3	C4	M1	3	11	18	60	Deakin2013_new
+4	p	8	FVT1	KDSR	4p2.3	C4	M1	3	143	12	14	Deakin2013_new
+4	p	9	DROSHA	DROSHA	4p	C4	M1	3	138	5	21	Deakin2013_new
+4	p	10	CDH12	CDH12	4p2.2	C4	M1	3	122	5	31	Deakin2013_new
+4	p	11	IRX2	IRX2	4p	C4	M1	3	95	5	2	Deakin2013_new
+4	p	12	POLS	TENT4A	4p2.1	C4	M1	3	101	5	6	Deakin2013_new
+4	p	13	MTRR	MTRR	4p	C4	M1	3	103	5	7	Deakin2013_new
+4	p	14	CTNND2	CTNND2	4p	C4	M1	3	106	5	10	Deakin2013_new
+4	p	15	GALNT1	GALNT1	4p2.1	C4	M1	3	87	18	33	Deakin2013_new
+4	p	16	SMAD7	SMAD7	4p1	C4	M1	3	68	18	46	Deakin2013_new
+4	q	17	NCOA2	NCOA2	4q1	C5	M1	3	166	8	71	Deakin2013_new
+4	q	18	ARMC1	ARMC1	4q1	C5	M1	3	172	8	66	Deakin2013_new
+4	q	19	TOX	TOX	4q1	C5	M1	3	180	8	59	Deakin2013_new
+4	q	20	NSMAF	NSMAF	4q2.1	C5	M1	3	181	8	59	Deakin2013_new
+4	q	21	EFCAB1	EFCAB1	4q2.1	C5	M1	3	193	8	49	Deakin2013_new
+4	q	22	KIAA1012	TRAPPC8	4q2.1	C5	M1	3	200	18	29	Deakin2013_new
+4	q	23	KCTD1	KCTD1	4q2.1	C5	M1	3	257	18	24	Deakin2013_new
+4	q	24	TGIF1	TGIF1	4q2.1	C5	M1	3	269	18	3	Deakin2013_new
+4	q	25	SPIRE1	SPIRE1	4q2.1	C5	M1	3	280	18	12	Deakin2013_new
+4	q	26	TSHZ1	TSHZ1	4q2.1	C5	M1	3	303	18	72	Deakin2013_new
+4	q	27	DSEL	DSEL	4q2.1	C5	M1	3	289	18	65	Deakin2013_new
+4	q	28	ATXN1	ATXN1	4q2.2	C5	M1	3	323	6	16	Deakin2013_new
+4	q	29	NRN1	NRN1	4q2.3	C5	M1	3	338	6	5	Deakin2013_new
+4	q	30	SLA	SLA	4q2.3	C5	M1	3	411	8	134	Deakin2013_new
+4	q	31	NCLN	NCLN	4q2.3	C5	M1	3	476	19	3	Deakin2013_new
+4	q	32	TCRM	TCRM	4q2	C5	M1	3	432	unknown	unknown	Sanderson et al, 2009
+4	q	33	SHARPIN	SHARPIN	4q3	C5	M1	3	435	8	145	Deakin2013_new
+4	q	34	CHFR	CHFR	4q3	C6	M1	3	464	12	133	Deakin2013_new
+4	q	35	AMH	AMH	4q3	C6	M1	3	454	19	2	Deakin2013_new
+4	q	36	NWD1	NWD1	4q3	C6	M1	3	480	19	16	Deakin2013_new
+4	q	37	OAS2	OAS2	4q3	C6	M1	3	496	12	11	Deakin2013_new
+4	q	38	SUDS3	SUDS3	4q3	C6	M1	3	506	12	118	Deakin2013_new
+4	q	39	OSBP2	OSBP2	4q3	C6	M1	3	520	22	31	Deakin2013_new
+4	q	40	IGL	IGL	4q3	C6	M1	3	525	22	22	Sanderson et al, 2009
+6	p	1	UB	UB	6p3.3	C18	M6	unknown	unknown	unknown	unknown	Deakin et al, 2007
+6	p	2	OR1	OR1	6p3.3	C18	M6	unknown	unknown	unknown	unknown	Siddle et al, 2009
+6	p	3	OR2	OR2	6p3.3	C18	M6	unknown	unknown	unknown	unknown	Siddle et al, 2009
+6	p	4	SLC1A2	SLC1A2	6p3.2	C18	M6	5	271	11	35	Deakin2013_new
+6	p	5	PPFIBP2	PPFIBP2	6p3.2	C18	M6	5	240	11	7	Deakin2013_new
+6	p	6	EIF4G2	EIF4G2	6p3.2	C18	M6	5	250	11	10	Deakin2013_new
+6	p	7	TNIP2	TNIP2	6p3.1	C18	M6	5	231	4	2	Deakin2013_new
+6	p	8	REST	REST	6p2	C18	M6	5	168	4	57	Deakin2013_new
+6	p	9	TDO2	TDO2	6p2	C18	M6	5	120	11	156	Deakin2013_new
+6	p	10	RAPGEF2	RAPGEF2	6p1	C18	M6	5	115	11	160	Deakin2013_new
+6	q	11	MCF2L	MCF2L	6q1	C10	M3	7	77	13	113	Deakin et al, 2008
+6	q	12	TGFBRAP1	TGFBRAP1	6q1	C10	M3	7	69	2	105	Deakin et al, 2008
+6	q	13	CREG2	CREG2	6q1	C10	M3	7	63	2	101	Deakin et al, 2008
+6	q	14	C2orf29	CNOT11	6q1	C10	M3	7	63	2	101	Deakin et al, 2008
+6	q	15	EPHA3	EPHA3	6q2.1	C10	M3	7	12	3	89	Deakin et al, 2008
+6	q	16	HTR1F	HTR1F	6q2.1	C10	M3	7	11	3	87	Deakin et al, 2008
+6	q	17	ROBO2	ROBO2	6q2.1	C10	M3	7	10	3	75	Deakin et al, 2008
+6	q	18	ARHGEF7	ARHGEF7	6q2.1	C10	M3	7	80	13	111	Mohammadi et al, 2009
+6	q	19	MBNL2	MBNL2	6q2.2	C10	M3	7	100	13	97	Mohammadi et al, 2009
+6	q	20	SLITRK5	SLITRK5	6q2.3	C10	M3	7	114	13	88	Mohammadi et al, 2009
+6	q	21	SLAIN1	SLAIN1	6q2.3	C10	M3	7	138	14	103	Mohammadi et al, 2009
+6	q	22	KLHL1	KLHL1	6q2.3	C10	M3	7	127	13	70	Mohammadi et al, 2009
+6	q	23	PCDH20	PCDH20	6q2.3	C10	M3	7	153	13	61	Mohammadi et al, 2009
+6	q	24	PCDH8	PCDH8	6q2.3	C10	M3	7	163	13	53	Mohammadi et al, 2009
+6	q	25	SPERT	CBY2	6q2.3	C10	M3	7	170	13	46	Mohammadi et al, 2009
+6	q	26	MDH1B	MDH1B	6q2.3	C10	M3	7	188	2	207	Mohammadi et al, 2009
+6	q	27	ABCA12	ABCA12	6q2.3	C10	M3	7	178	2	215	Mohammadi et al, 2009
+6	q	28	DCUN1D1	DCUN1D1	6q2.3	C10	M3	7	206	3	182	Mohammadi et al, 2009
+6	q	29	HPS3	HPS3	6q2.3	C10	M3	7	209	3	148	Mohammadi et al, 2009
+6	q	30	WDR69	DAW1	6q2.3	C10	M3	7	221	2	228	Mohammadi et al, 2009
+6	q	31	PHC3	PHC3	6q3.1	C10	M3	7	232	3	169	Mohammadi et al, 2009
+6	q	32	NMD3	NMD3	6q3.1	C10	M3	7	242	3	160	Mohammadi et al, 2009
+6	q	33	SNED1	SNED1	6q3.2	C10	M3	7	251	2	241	Mohammadi et al, 2009
+6	q	34	SCHIP1	SCHIP1	6q3.2	C10	M3	7	258	3	158	Mohammadi et al, 2009
+6	q	35	MINA	RIOX2	6q3.2	C10	M3	7	187	3	97	Deakin et al, 2008
+7	p	1	PDE5A	PDE5A	7p	C17	M6	5	10	unknown	unknown	Deakin2013_new
+7	p	2	PCM1	PCM1	7p	C17	M6	5	15.2	unknown	unknown	Deakin2013_new
+7	p	3	RASSF6	RASSF6	7p	C17	M6	5	20	unknown	unknown	Deakin2013_new
+7	p	4	PDLIM3	PDLIM3	7p	C17	M6	5	79	unknown	unknown	Deakin2013_new
+7	p	5	RAPGDS1	RAP1GDS1	7p	C17	M6	5	292	unknown	unknown	Deakin2013_new
+7	p	6	CFI	CFI	7p	C17	M6	5	62	unknown	unknown	Deakin2013_new
+7	p	7	NEIL3	NEIL3	7p	C17	M6	5	90	unknown	unknown	Deakin2013_new
+7	q	8	NRXN3	NRXN3	7q2	C7	M2	1	241	unknown	unknown	Deakin2013_new
+7	q	9	TSHR	TSHR	7q2	C7	M2	1	240	unknown	unknown	Deakin2013_new
+7	q	10	CHGA	CHGA	7q2	C7	M2	1	220	unknown	unknown	Deakin2013_new
+7	q	11	GATM	GATM	7q2	C7	M2	1	203	unknown	unknown	Deakin2013_new
+7	q	12	PABPN1	PABPN1	7q2	C7	M2	1	171	unknown	unknown	Deakin2013_new
+7	q	13	DAD1	DAD1	7q2	C7	M2	1	170	unknown	unknown	Deakin2013_new
+7	q	14	TRA@	TRA@	7q	C7	M2	1	171	unknown	unknown	Sanderson et al, 2009
+7	q	15	TRD@	TRD@	7q	C7	M2	1	171	unknown	unknown	Sanderson et al, 2009
+7	q	16	UA	UA	7q	C7	M2	unknown	unknown	unknown	unknown	Deakin et al, 2007
+7	q	17	UI	UI	7q	C7	M2	unknown	unknown	unknown	unknown	Deakin et al, 2007
+X	q	1	STARD8	STARD8	Xq2	C19	MX	X	7	X	67	previously_mapped
+X	q	2	G6PD	G6PD	Xq2	C19	MX	X	3	X	153	previously_mapped
+X	q	2	IKBKG	IKBKG	Xq2	C19	MX	X	3	X	153	previously_mapped
+X	q	3	TMLHE	TMLHE	Xq2	C19	MX	X	4	X	154	previously_mapped
+X	q	4	TMEM187	TMEM187	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	4	IRAK1	IRAK1	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	4	MECP2	MECP2	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	5	OPN1MW	OPN1MW	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	5	TKTL1	TKTL1	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	5	TEX28	TEX28	Xq2	C19	MX	X	14	X	153	previously_mapped
+X	q	6	HEPH	HEPH	Xq2	C19	MX	X	9	X	65	previously_mapped
+X	q	7	AR	AR	Xq2	C19	MX	X	8	X	66	previously_mapped
+X	q	8	OPHN1	OPHN1	Xq2	C19	MX	Un	45	X	67	previously_mapped
+X	q	9	PSMD10	PSMD10	Xq2	C19	MX	X	7	X	107	previously_mapped
+X	q	10	IL1RAPL2	IL1RAPL2	Xq2	C19	MX	X	20	X	103	previously_mapped
+X	q	11	TBC1D8B	TBC1D8B	Xq2	C19	MX	X	12	X	106	previously_mapped
+X	q	12	FRMPD3	FRMPD3	Xp2	C19	MX	X	11	X	106	Deakin2013_new
+X	q	13	ACSL4	ACSL4	Xq2	C19	MX	X	5	X	108	previously_mapped
+X	q	14	TMEM164	TMEM164	Xq2	C19	MX	X	5	X	109	previously_mapped
+X	q	15	AMMECR1	AMMECR1	Xq2	C19	MX	X	5	X	109	previously_mapped
+X	q	16	CLIC2	CLIC2	Xq2	C19	MX	X	5	X	154	Deakin2013_new
+X	q	17	THOC2	THOC2	Xq2	C19	MX	X	17	X	122	previously_mapped
+X	q	18	STAG2	STAG2	Xq2	C19	MX	X	17	X	123	previously_mapped
+X	q	19	SASH3	SASH3	Xq2	C19	MX	X	31	X	128	previously_mapped
+X	q	20	ELF4	ELF4	Xq2	C19	MX	X	31	X	129	previously_mapped
+X	q	21	SLC25A14	SLC25A14	Xq2	C19	MX	X	35	X	129	previously_mapped
+X	q	22	ENOX2	ENOX2	Xq2	C19	MX	X	31	X	129	previously_mapped
+X	q	23	HS6ST2	HS6ST2	Xq2	C19	MX	X	33	X	131	previously_mapped
+X	q	24	PHF6	PHF6	Xq2	C19	MX	X	35	X	133	previously_mapped
+X	q	24	HPRT1	HPRT1	Xq2	C19	MX	X	35	X	133	previously_mapped
+X	q	25	UPF3B	UPF3B	Xq2	C19	MX	X	28	X	118	previously_mapped
+X	q	26	L1CAM	L1CAM	Xp2	C19	MX	X	11	X	153	Deakin2013_new
+X	q	27	F9	F9	Xq2	C19	MX	X	45	X	138	previously_mapped
+X	q	28	SLITRK4	SLITRK4	Xq2	C19	MX	X	48	X	142	Deakin2013_new
+X	q	29	ZDHHC15	ZDHHC15	Xq2	C19	MX	X	55	X	74	Deakin2013_new
+X	q	30	OGT	OGT	Xq2	C19	MX	X	69	X	70	previously_mapped
+X	q	31	SLC16A2	SLC16A2	Xq2	C19	MX	Un	6	X	73	previously_mapped
+X	q	31	RNF12	RLIM	Xq2	C19	MX	Un	6	X	73	previously_mapped
+X	q	32	TEX11	TEX11	Xq2	C19	MX	X	70	X	69	previously_mapped
+X	q	33	FAM155B	FAM155B	Xq2	C19	MX	X	70	X	68	Deakin2013_new
+X	q	34	ATRX	ATRX	Xq2	C19	MX	X	55	X	76	previously_mapped
+X	q	35	PGK1	PGK1	Xq2	C19	MX	X	56	X	77	previously_mapped
+X	q	36	AFF2	AFF2	Xq2	C19	MX	X	38	X	147	previously_mapped
+X	q	37	ARHGEF6	ARHGEF6	Xq2	C19	MX	X	43	X	135	previously_mapped
+X	q	38	RBMX	RBMX	Xq2	C19	MX	X	43	X	135	previously_mapped
+X	q	39	UBA1	UBA1	Xq2	C19	MX	X	71	X	47	previously_mapped
+X	q	39	RBM10	RBM10	Xq2	C19	MX	X	71	X	47	previously_mapped
+X	q	40	SYN1	SYN1	Xq2	C19	MX	X	71	X	47	previously_mapped
+X	q	41	TBC1D25	TBC1D25	Xq2	C19	MX	X	71	X	48	previously_mapped
+X	q	41	GATA1	GATA1	Xq2	C19	MX	X	71	X	48	previously_mapped
+X	q	41	WDR13	WDR13	Xq2	C19	MX	X	71	X	48	previously_mapped
+X	q	42	LMO6	SYAP1	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	SYP	SYP	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	CACNA1F	CACNA1F	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	CCDC22	CCDC22	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	FOXP3	FOXP3	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	PPR!R3F	PPP1R3F	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	GPR173	GPR173	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	JARID1C	KDM5C	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	IQSEC2	IQSEC2	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	RIBC1	RIBC1	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	HSD17B10	HSD17B10	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	42	HUWE1	HUWE1	Xq2	C19	MX	X	72	X	53	previously_mapped
+X	q	43	AKAP4	AKAP4	Xq2	C19	MX	X	73	X	49	previously_mapped
+X	q	44	DACH2	DACH2	Xq3	C19	MX	X	54	X	85	Deakin2013_new
+X	q	45	GLA	GLA	Xq2	C19	MX	X	78	X	100	previously_mapped
+X	q	45	GLRA4	GLRA4	Xq2	C19	MX	X	78	X	100	previously_mapped
+X	q	46	DRP2	DRP2	Xq2	C19	MX	X	78	X	100	previously_mapped
+X	q	47	PLP1	PLP1	Xq2	C19	MX	X	78	X	103	previously_mapped
+X	q	48	RPS6KA6	RPS6KA6	Xq2	C19	MX	X	52	X	83	previously_mapped
+X	q	49	FMR1	FMR1	Xq2	C19	MX	X	37	X	146	previously_mapped
+X	q	50	CAPN6	CAPN6	Xq2	C19	MX	X	69	X	110	previously_mapped
+X	q	51	TRPC5	TRPC5	Xq2	C19	MX	X	69	X	111	previously_mapped
+X	q	52	LHFPL1	LHFPL1	Xq2	C19	MX	X	68	X	111	previously_mapped
+X	q	53	AMOT	AMOT	Xq2	C19	MX	X	68	X	112	previously_mapped
+X	q	54	AGTR2	AGTR2	Xq2	C19	MX	X	66	X	115	previously_mapped
+X	q	55	LRCH2	LRCH2	Xq2	C19	MX	X	67	X	114	previously_mapped
+X	q	56	WDR44	WDR44	Xq2	C19	MX	X	78	X	117	previously_mapped
+X	q	57	DOCK11	DOCK11	Xq2	C19	MX	X	78	X	117	previously_mapped
+X	q	58	IL13RA1	IL13RA1	Xq2	C19	MX	X	78	X	117	previously_mapped
+X	q	59	SRPX2	SRPX2	Xq3	C19	MX	X	79	X	99	Deakin2013_new
+X	q	60	NHSL2	NHSL2	Xq3	C19	MX	X	72	X	71	Deakin2013_new

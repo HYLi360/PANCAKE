@@ -1,0 +1,2 @@
+alignment	chrom1	chrom2	direction	score	pvalue	dense1	dense2	length	loc1startorder	loc1endorder	loc2startorder	loc2endorder	loc1startbase	loc1endbase	loc2startbase	loc2endbase	homo1	homo2	homo3	homo4	homo5	tandem_ratio
+1	chrA1	chrA1	plus	1202.0	0.0000	1.00	1.00	25	1	25	31	55	0	24900	30000	54900	1.0000	1.0000	1.0000	1.0000	1.0000	1.0000

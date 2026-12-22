@@ -1,0 +1,100 @@
+{
+  "Dromiciops_gliroides": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 333,
+    "match_rate": 0.8182
+  },
+  "Gallus_gallus": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 301,
+    "match_rate": 0.7396
+  },
+  "Gracilinanus_agilis": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 310,
+    "match_rate": 0.7617
+  },
+  "Homo_sapiens": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 362,
+    "match_rate": 0.8894
+  },
+  "Monodelphis_domestica": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 340,
+    "match_rate": 0.8354,
+    "n_chr_checked": 333,
+    "n_chr_agree": 329,
+    "chr_concordance_rate": 0.988
+  },
+  "Notamacropus_eugenii": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 349,
+    "match_rate": 0.8575,
+    "n_chr_checked": 349,
+    "n_chr_agree": 344,
+    "chr_concordance_rate": 0.9857,
+    "wallaby_fish_vs_vgp_discrepancies": [
+      {
+        "gene": "ANXA11",
+        "fish_chr": "2",
+        "vgp_chr": [
+          "1"
+        ],
+        "segment": "C14"
+      },
+      {
+        "gene": "DMRT1",
+        "fish_chr": "3",
+        "vgp_chr": [
+          "1"
+        ],
+        "segment": "C2"
+      },
+      {
+        "gene": "GAS2",
+        "fish_chr": "3",
+        "vgp_chr": [
+          "6"
+        ],
+        "segment": "C16"
+      },
+      {
+        "gene": "HNRNPM",
+        "fish_chr": "3",
+        "vgp_chr": [
+          "4"
+        ],
+        "segment": "C16"
+      },
+      {
+        "gene": "SYAP1",
+        "fish_chr": "X",
+        "vgp_chr": [
+          "5"
+        ],
+        "segment": "C19"
+      }
+    ]
+  },
+  "Ornithorhynchus_anatinus": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 323,
+    "match_rate": 0.7936
+  },
+  "Sarcophilus_harrisii": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 347,
+    "match_rate": 0.8526
+  },
+  "Sminthopsis_crassicaudata": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 340,
+    "match_rate": 0.8354
+  },
+  "Trichosurus_vulpecula": {
+    "n_unique_fish_symbols": 407,
+    "n_matched": 311,
+    "match_rate": 0.7641
+  }
+}

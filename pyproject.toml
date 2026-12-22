@@ -1,0 +1,78 @@
+[project]
+name = "pancake"
+version = "1.0.0"
+description = "PAN-Chromosome Ancestor Karyotype Engine — automated ancestral karyotype reconstruction from genome assemblies"
+authors = [
+    { name = "hyli360", email = "lihuanyu2003@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = [
+    "bioinformatics",
+    "comparative-genomics",
+    "ancestral-karyotype",
+    "synteny",
+    "collinearity",
+    "polyploidy",
+    "wgd",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: BSD License",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+license = "BSD-2-Clause"
+license-files = ["LICENSE"]
+
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "polars>=1.0",
+    "rich>=13",
+    "matplotlib>=3.8",
+    "scipy>=1.15.3",
+]
+
+[project.urls]
+Homepage = "https://github.com/hyli360/PANCAKE"
+Repository = "https://github.com/hyli360/PANCAKE"
+Documentation = "https://github.com/hyli360/PANCAKE/tree/main/docs"
+Issues = "https://github.com/hyli360/PANCAKE/issues"
+
+[project.scripts]
+pancake = "pancake.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-timeout>=2",
+]
+
+[build-system]
+requires = ["setuptools>=68", "Cython>=3.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["pancake*"]
+
+[tool.setuptools.package-data]
+"pancake.report" = ["templates/*.html"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

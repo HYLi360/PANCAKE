@@ -1,0 +1,18 @@
+{
+  "reference_commit": "a2a041b",
+  "coordinate_system": "gene_order",
+  "reference_genome": "Mdo",
+  "description": "Frozen OR-to-ancestral-chromosome mapping for structural regression, not independent paper truth",
+  "runs": {
+    "k4": {
+      "run_id": "67792674b452e8bd",
+      "n_mapped_ors": 1099,
+      "sha256": "9c2fb7b896bb632d56720a7ff25e732770e2d4360e825fdca498e01928b692a6"
+    },
+    "k8": {
+      "run_id": "e218478f3f8114cc",
+      "n_mapped_ors": 873,
+      "sha256": "b7284556468018f2e6e14bdee22e9109cae1f4f4e6820facf4208e4b45fd564d"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+ppe_chr	order_start	order_end	ark9_curated	jung2012_fig4_raw	fve_major	mdo_homoeologs	status	provenance	citation
+Pp01	1	4199	ARK1	A2	LG4	13,16	verified	Jung 2012 A2 (1a+1b); Gillenia trifoliata Chr04	Jung et al. 2012 PMC3368713; Ireland et al. 2021 PMC8644841
+Pp01	4200	4219	unknown	unknown	unknown	unknown	ambiguous_boundary	Pp01 ancestral fusion junction transition zone	Hard Rule #4/#7
+Pp01	4220	7152	ARK2	A1	LG2,LG5	8,15	revised	Adopted from Jung 2012 A1[1c]; separated from Pp08 (A1[8,a,8b]) to resolve Jung Fig. 4 10-chr pre-WGD contradiction	Jung et al. 2012 PMC3368713; Ireland et al. 2021 PMC8644841
+Pp02	1	4137	ARK3	A4	LG7	1,7,2	verified	Jung 2012 A4 (2a-2d); whole-chromosome conserved across Ppe/Fve	Jung et al. 2012 PMC3368713
+Pp03	1	3931	ARK4	A5	LG6	9,17	verified	Jung 2012 A5 (3a-3c); whole-chromosome conserved across Ppe/Mdo	Jung et al. 2012 PMC3368713
+Pp04	1	3146	ARK8	A9	LG3,LG2	5,10,3,11	verified	Jung 2012 A9 (4a-4c); pre-WGD Malus reciprocal exchange partner with ARK9	Jung et al. 2012 PMC3368713; Illa et al. 2011
+Pp04	3147	3445	unknown	unknown	LG1	15	ambiguous_boundary	Minor distal Pp04 segment omitted from Jung top-24 CARs	Hard Rule #4/#7
+Pp05	1	2902	ARK5	A3	LG5	6,14	verified	Jung 2012 A3 (5a-5c); whole-chromosome conserved across Ppe/Fve/Mdo	Jung et al. 2012 PMC3368713
+Pp06	1	1504	ARK8	A9	LG3	3,11	verified	Jung 2012 A9 (6+a)	Jung et al. 2012 PMC3368713
+Pp06	1505	2252	unknown	unknown	unknown	unknown	ambiguous_boundary	Pp06 pericentromeric mixed transition zone	Hard Rule #4/#7
+Pp06	2253	2718	ARK7	A7	LG1	2,15	verified	Jung 2012 A7 (6b)	Jung et al. 2012 PMC3368713
+Pp06	2719	2784	unknown	unknown	unknown	unknown	ambiguous_boundary	Pp06 ARK7-to-ARK6 transition zone	Hard Rule #4/#7
+Pp06	2785	4405	ARK6	A6	LG6	4,12	revised	Adopted from Jung 2012 A6 (6c); merged with Pp07 upper (Jung A8) per Gillenia trifoliata Chr05 = Malus 4/12/14	Ireland et al. 2021 PMC8644841
+Pp07	1	1504	ARK6	A8	LG6	12,14	revised	Adopted from Jung 2012 A8 (7a+7b); merged with Pp06 lower (Jung A6) per Gillenia trifoliata Chr05 = Malus 4/12/14	Ireland et al. 2021 PMC8644841
+Pp07	1505	1572	unknown	unknown	unknown	unknown	ambiguous_boundary	Pp07 ARK6-to-ARK7 transition zone	Hard Rule #4/#7
+Pp07	1573	3257	ARK7	A7	LG1	2,15	verified	Jung 2012 A7 (7c)	Jung et al. 2012 PMC3368713
+Pp08	1	3175	ARK9	A1	LG2	5,10,3,11	revised	Adopted from Jung 2012 A1[8,a,8b]; separated from 1c (ARK2) to resolve Jung Fig. 4 10-chr pre-WGD contradiction	Jung et al. 2012 PMC3368713; Ireland et al. 2021 PMC8644841

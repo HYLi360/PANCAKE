@@ -1,0 +1,121 @@
+{
+  "paper": {
+    "citation": "Murat F, Xu J-H, Tannier E, Abrouk M, Guilhot N, Pont C, Messing J, Salse J (2010) Ancestral grass karyotype reconstruction unravels new mechanisms of genome shuffling as a source of plant evolution. Genome Research 20(11):1545-1557",
+    "doi": "10.1101/gr.109744.110",
+    "pmcid": "PMC2963818"
+  },
+  "revisions_and_refutations": [
+    {
+      "item": "Pre-rho AGK5/7 (n=5 protochromosomes in 7 blocks)",
+      "action": "demoted_to_diagnostic_zero_weight",
+      "reason": "Murat et al. (2010) proposed a pre-rho n=5 ancestral grass karyotype (P5, P4, P7, P8, P11 in 7 blocks), but later studies revised pre-rho monocot/Poaceae karyotypes to n=7 (Murat et al. 2014; Ming et al. 2015 using Ananas comosus) and x=8 (Ma et al. 2021 using Pharus latifolius and Joinvillea ascendens), while strongly confirming the post-rho n=12 AGK12, n=12 BOP, and n=10 Panicoideae karyotypes. Primary scoring is therefore anchored on consensus post-rho AGK12 (n=12) and Panicoideae (n=10).",
+      "references": [
+        "Murat F, Zhang R, Guizard S, Flores R, Armero A, Pont C, Steinbach D, Quesneville H, Cooke R, Salse J (2014). Shared subgenome dominance following polyploidization explains grass genome evolutionary plasticity from a seven protochromosome ancestor with 16K protogenes. Genome Biology and Evolution 6(1):12-23. doi:10.1093/gbe/evt200",
+        "Ming R, VanBuren R, Wai CM, et al. (2015). The pineapple genome and the evolution of CAM photosynthesis. Nature Genetics 47(12):1435-1442. doi:10.1038/ng.3435",
+        "Ma PF, Liu YL, Jin GH, et al. (2021). The Pharus latifolius genome bridges the gap of early grass evolution. The Plant Cell 33(4):846-864. doi:10.1093/plcell/koab015"
+      ]
+    },
+    {
+      "item": "Bd04 NCF#6 (A11/A12/A9 topology)",
+      "action": "adopted_and_revised",
+      "reason": "The original benchmark JSON transcribed NCF#6 as a terminal fusion (A11-A12-A9-A12). Direct synteny of Brachypodium_distachyon_v3.0 against Oryza_sativa IRGSP-1.0 and Sorghum_bicolor NCBIv3 shows Bd04 is a double-nested chromosome fusion: A12 (order 13-1056) - A9 short arm (order 1058-1156, Os09:15-244, 28 collinear genes) - A11 (order 1170-3320, Os11:2265-92) - A9 long arm (order 3350-4915, Os09:246-1983) - A12 (order 4917-5734, Os12:970-1), where A11 is inserted at the A9 centromere (Os09:244|246) and A9+A11 are nested inside A12. Because A9's short arm spans only ~28 collinear genes (~1 RBH marker), coarse macroblockers may observe A12-A11-A9-A12; both fine double-nested and coarse A12-flanked topologies confirm A11 is internal to A12, whereas the distal tip Bd04:5163-5735 overlaps the 3 Mb A11-A12 subtelomeric interlocus gene conversion (BGC) zone.",
+      "references": [
+        "The International Brachypodium Initiative (2010). Genome sequencing and analysis of the model grass Brachypodium distachyon. Nature 463:763-768. doi:10.1038/nature08747",
+        "Wang X, Tang H, Bowers JE, Feltus FA, Paterson AH (2007). Extensive concerted evolution of rice paralogs and the road to regaining independence. Genetics 177(3):1753-1763. doi:10.1534/genetics.107.073197"
+      ]
+    },
+    {
+      "item": "A5 (Os05/Sb09) maize homoeolog chromosome list missing Zm10",
+      "action": "adopted_and_revised",
+      "reason": "The original reference table listed only Zm06 and Zm08 for A5. Unfiltered synteny and NG86 Ks on Sorghum_bicolor_NCBIv3 x Zm-B73-REFERENCE-NAM-5.0 confirm a 68-gene orthologous translocation block at Sb09:301-452 <-> Zm10:1106-1209 (dense1=0.45, homo1=0.79, median Ks=0.2567, matching the maize WGD peak Sb09<->Zm08 Ks=0.2210 rather than ancient rho Ks~0.85; corroborated by 56 collinear genes on Os05<->Zm10). A5.Zm is therefore revised to [Zm06, Zm08, Zm10].",
+      "references": [
+        "Schnable JC, Springer NM, Freeling M (2011). Differentiation of the maize subgenomes by genome dominance and both ancient and ongoing gene loss. PNAS 108(10):4069-4074. doi:10.1073/pnas.1101368108"
+      ]
+    },
+    {
+      "item": "paper_blocks (125/245/137), reordered_genes (6045/7668/2433), CI counts (Bd=6, Sb=5, Zm=34), maize 17 NCF count, and bare n_car",
+      "action": "demoted_to_diagnostic_zero_weight",
+      "reason": "Block and reordered gene counts are CloseUp/Plant-Ancestor tool artifacts on 2009 assemblies; parsimony CI/NCF event counts on rearranged branches are non-unique across equivalent histories; bare n_car==12 can be achieved via error cancellation (e.g. fusing two protochromosome pairs while splitting two others).",
+      "references": [
+        "Murat F, et al. (2010). Genome Research 20(11):1545-1557 (PMC2963818)",
+        "PANCAKE ARCHITECTURE.md §4 and §6"
+      ]
+    }
+  ],
+  "ancestral_targets": {
+    "AGK5_7": {
+      "status": "revised_disputed_zero_weight",
+      "n_protochromosomes": 5,
+      "n_blocks": 7,
+      "protochromosomes": ["P5", "P4", "P7", "P8", "P11"],
+      "description": "Pre-rho paleotetraploid Ancestral Grass Karyotype proposed by Murat 2010 (n=5 in 7 blocks); later revised to n=7 (Murat 2014; Ming 2015) and x=8 (Ma 2021). Retained as 0-weight diagnostic only.",
+      "reordered_genes": 2882
+    },
+    "AGK12": {
+      "status": "consensus_primary",
+      "n_chromosomes": 12,
+      "protochromosomes": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12"],
+      "description": "Post-rho common ancestor of Poaceae (n=12; strongly confirmed across rice, Brachypodium, sorghum, maize, and Pharus).",
+      "reordered_genes": 6045,
+      "paper_blocks": 125
+    },
+    "BOP": {
+      "status": "consensus_secondary",
+      "n_chromosomes": 12,
+      "protochromosomes": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "A8", "A9", "A10", "A11", "A12"],
+      "description": "Ancestor of Ehrhartoideae (Rice) + Pooideae (Brachypodium) (n=12).",
+      "reordered_genes": 7668,
+      "paper_blocks": 245
+    },
+    "Panicoideae": {
+      "status": "consensus_primary",
+      "n_chromosomes": 10,
+      "protochromosomes": ["A1", "A2", "A3_A10", "A4", "A5", "A6", "A7_A9", "A8", "A11", "A12"],
+      "description": "Ancestor of Sorghum + Maize (n=10; derived from AGK12 via 2 shared NCFs: NCF#8 A3+A10 and NCF#9 A7+A9).",
+      "reordered_genes": 2433,
+      "paper_blocks": 137
+    }
+  },
+  "agk12_orthology": {
+    "A1":  {"Os": ["Os01"], "Sb": ["Sb03"], "Bd": ["Bd02"], "Zm": ["Zm03", "Zm08"], "paper_Zm": ["Zm03", "Zm08"], "pre_rho": "P5", "paper_agk12_genes": 998},
+    "A2":  {"Os": ["Os02"], "Sb": ["Sb04"], "Bd": ["Bd03"], "Zm": ["Zm04", "Zm05"], "paper_Zm": ["Zm04", "Zm05"], "pre_rho": "P4", "paper_agk12_genes": 819},
+    "A3":  {"Os": ["Os03"], "Sb": ["Sb01"], "Bd": ["Bd01"], "Zm": ["Zm01", "Zm05", "Zm09"], "paper_Zm": ["Zm01", "Zm05", "Zm09"], "pre_rho": "P7", "paper_agk12_genes": 1044},
+    "A4":  {"Os": ["Os04"], "Sb": ["Sb06"], "Bd": ["Bd05"], "Zm": ["Zm02", "Zm10"], "paper_Zm": ["Zm02", "Zm10"], "pre_rho": "P4", "paper_agk12_genes": 582},
+    "A5":  {"Os": ["Os05"], "Sb": ["Sb09"], "Bd": ["Bd02"], "Zm": ["Zm06", "Zm08", "Zm10"], "paper_Zm": ["Zm06", "Zm08"], "pre_rho": "P5", "paper_agk12_genes": 443, "note": "Zm10 added per Schnable 2011 & NAM-5.0 Sb09:301-452<->Zm10:1106-1209 (Ks=0.2567)"},
+    "A6":  {"Os": ["Os06"], "Sb": ["Sb10"], "Bd": ["Bd01"], "Zm": ["Zm05", "Zm06", "Zm09"], "paper_Zm": ["Zm05", "Zm06", "Zm09"], "pre_rho": "P4", "paper_agk12_genes": 451},
+    "A7":  {"Os": ["Os07"], "Sb": ["Sb02"], "Bd": ["Bd01"], "Zm": ["Zm02", "Zm07"], "paper_Zm": ["Zm02", "Zm07"], "pre_rho": "P7", "paper_agk12_genes": 443},
+    "A8":  {"Os": ["Os08"], "Sb": ["Sb07"], "Bd": ["Bd03"], "Zm": ["Zm01", "Zm04", "Zm06", "Zm10"], "paper_Zm": ["Zm01", "Zm04", "Zm06", "Zm10"], "pre_rho": "P8", "paper_agk12_genes": 358},
+    "A9":  {"Os": ["Os09"], "Sb": ["Sb02"], "Bd": ["Bd04"], "Zm": ["Zm02", "Zm07"], "paper_Zm": ["Zm02", "Zm07"], "pre_rho": "P8", "paper_agk12_genes": 333},
+    "A10": {"Os": ["Os10"], "Sb": ["Sb01"], "Bd": ["Bd03"], "Zm": ["Zm01", "Zm05", "Zm09"], "paper_Zm": ["Zm01", "Zm05", "Zm09"], "pre_rho": "P7", "paper_agk12_genes": 257},
+    "A11": {"Os": ["Os11"], "Sb": ["Sb05"], "Bd": ["Bd04"], "Zm": ["Zm02", "Zm04"], "paper_Zm": ["Zm02", "Zm04"], "pre_rho": "P11", "paper_agk12_genes": 141},
+    "A12": {"Os": ["Os12"], "Sb": ["Sb08"], "Bd": ["Bd04"], "Zm": ["Zm01", "Zm03", "Zm10"], "paper_Zm": ["Zm01", "Zm03", "Zm10"], "pre_rho": "P11", "paper_agk12_genes": 176}
+  },
+  "rho_shared_duplications": [
+    {"id": "D1", "agk12_pair": ["A11", "A12"], "pre_rho": "P11", "Os": ["Os11", "Os12"], "Sb": ["Sb05", "Sb08"], "Bd": ["Bd04", "Bd04"], "note": "Includes 3 Mb subtelomeric BGC low-Ks region (Fig 3B)"},
+    {"id": "D2", "agk12_pair": ["A5",  "A1"],  "pre_rho": "P5",  "Os": ["Os05", "Os01"], "Sb": ["Sb09", "Sb03"], "Bd": ["Bd02", "Bd02"], "note": "Single block P5"},
+    {"id": "D3", "agk12_pair": ["A10", "A3"],  "pre_rho": "P7",  "Os": ["Os10", "Os03"], "Sb": ["Sb01", "Sb01"], "Bd": ["Bd03", "Bd01"], "note": "A3 = A7 + A10 fusion part 1"},
+    {"id": "D4", "agk12_pair": ["A7",  "A3"],  "pre_rho": "P7",  "Os": ["Os07", "Os03"], "Sb": ["Sb02", "Sb01"], "Bd": ["Bd01", "Bd01"], "note": "A3 = A7 + A10 fusion part 2"},
+    {"id": "D5", "agk12_pair": ["A4",  "A2"],  "pre_rho": "P4",  "Os": ["Os04", "Os02"], "Sb": ["Sb06", "Sb04"], "Bd": ["Bd05", "Bd03"], "note": "A2 = A4 + A6 fusion part 1"},
+    {"id": "D6", "agk12_pair": ["A6",  "A2"],  "pre_rho": "P4",  "Os": ["Os06", "Os02"], "Sb": ["Sb10", "Sb04"], "Bd": ["Bd01", "Bd03"], "note": "A2 = A4 + A6 fusion part 2"},
+    {"id": "D7", "agk12_pair": ["A9",  "A8"],  "pre_rho": "P8",  "Os": ["Os09", "Os08"], "Sb": ["Sb02", "Sb07"], "Bd": ["Bd04", "Bd03"], "note": "Single block P8"}
+  ],
+  "diploid_ncfs": [
+    {"id": "NCF#1", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd01", "outer": "A7", "inner": "A6", "type": "nested", "paleo_homologous": false, "chrom_pattern": ["A3", "A7", "A6", "A7", "A3"]},
+    {"id": "NCF#2", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd01", "outer": "A3", "inner": "A7", "type": "nested", "paleo_homologous": true,  "chrom_pattern": ["A3", "A7", "A6", "A7", "A3"]},
+    {"id": "NCF#3", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd02", "outer": "A1", "inner": "A5", "type": "nested", "paleo_homologous": true,  "chrom_pattern": ["A1", "A5", "A1"]},
+    {"id": "NCF#4", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd03", "outer": "A8", "inner": "A10", "type": "nested", "paleo_homologous": false, "chrom_pattern": ["A2", "A8", "A10", "A8", "A2"], "note": "Bd03 also carries an internal A8/A10 inversion producing A8-A10-A8-A10-A8 at fine resolution."},
+    {"id": "NCF#5", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd03", "outer": "A2", "inner": "A8", "type": "nested", "paleo_homologous": false, "chrom_pattern": ["A2", "A8", "A10", "A8", "A2"]},
+    {"id": "NCF#6", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd04", "outer": "A12", "inner": "A11", "fine_outer": "A9", "type": "nested_in_a12_via_a9", "paper_type": "terminal", "paleo_homologous": true,  "chrom_pattern": ["A12", "A9", "A11", "A9", "A12"], "coarse_chrom_pattern": ["A12", "A11", "A9", "A12"], "paper_chrom_pattern": ["A11", "A12", "A9", "A12"], "note": "Revised per IBI 2010 & Bd v3.0 synteny: A11 is nested inside A9 (at Os09:244|246) and flanked by A12 on both arms; A9 short arm is ~28 genes so coarse macroblockers may show A12-A11-A9-A12."},
+    {"id": "NCF#7", "branch": "BOP->Brachypodium_distachyon", "genome": "Brachypodium_distachyon", "chrom": "Bd04", "outer": "A12", "inner": "A9", "type": "nested", "paleo_homologous": false, "chrom_pattern": ["A12", "A9", "A11", "A9", "A12"], "coarse_chrom_pattern": ["A12", "A11", "A9", "A12"], "paper_chrom_pattern": ["A11", "A12", "A9", "A12"]},
+    {"id": "NCF#8", "branch": "AGK12->Panicoideae",           "genome": "Sorghum_bicolor",         "chrom": "Sb01", "outer": "A3", "inner": "A10", "type": "nested", "paleo_homologous": true,  "chrom_pattern": ["A3", "A10", "A3"]},
+    {"id": "NCF#9", "branch": "AGK12->Panicoideae",           "genome": "Sorghum_bicolor",         "chrom": "Sb02", "outer": "A7", "inner": "A9", "type": "nested", "paleo_homologous": false, "chrom_pattern": ["A7", "A9", "A7"]}
+  ],
+  "lineage_event_counts": {
+    "status": "tool_or_assembly_dependent_zero_weight",
+    "Oryza_sativa": {"n_chr": 12, "ncf_from_agk12": 0, "ci_from_agk12": 0},
+    "Brachypodium_distachyon": {"n_chr": 5, "ncf_from_agk12": 7, "ci_from_agk12": 6},
+    "Panicoideae_shared": {"n_chr": 10, "ncf_from_agk12": 2},
+    "Sorghum_bicolor": {"n_chr": 10, "ncf_from_panicoideae": 0, "ci_from_panicoideae": 5},
+    "Zea_mays": {"n_chr": 10, "wgd_from_panicoideae": 1, "ncf_from_panicoideae_post_wgd": 17, "ci_from_panicoideae": 34}
+  }
+}

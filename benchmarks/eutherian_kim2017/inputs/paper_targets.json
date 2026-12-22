@@ -1,0 +1,92 @@
+{
+  "paper": {
+    "citation": "Kim J, Farre M, Auvil L, Capitanu B, Larkin DM, Ma J, Lewin HA (2017). Reconstruction and evolutionary history of eutherian chromosomes. PNAS 114(27):E5379-E5388.",
+    "doi": "10.1073/pnas.1702012114",
+    "pmcid": "PMC5502614",
+    "resolution_bp": 300000,
+    "n_species_total": 21,
+    "n_eutherians": 19,
+    "n_outgroups": 2,
+    "data_source": "http://bioinfo.konkuk.ac.kr/DESCHRAMBLER/ (EUT, BOR, EUA, SIM, CAT, GAP, HUC 300Kbp archives)"
+  },
+  "raw_racf_targets_table1": {
+    "EUT": {"n_racf": 32, "n_autosome_racf": 30, "n_x_racf": 2, "total_kbp": 2467725, "hg19_coverage_pct": 81, "n_sfs": 2404},
+    "BOR": {"n_racf": 34, "n_autosome_racf": 33, "n_x_racf": 1, "total_kbp": 2536880, "hg19_coverage_pct": 84, "n_sfs": 2213},
+    "EUA": {"n_racf": 33, "n_autosome_racf": 32, "n_x_racf": 1, "total_kbp": 2671496, "hg19_coverage_pct": 88, "n_sfs": 1646},
+    "SIM": {"n_racf": 33, "n_autosome_racf": 32, "n_x_racf": 1, "total_kbp": 2752920, "hg19_coverage_pct": 91, "n_sfs": 618},
+    "CAT": {"n_racf": 33, "n_autosome_racf": 32, "n_x_racf": 1, "total_kbp": 2767322, "hg19_coverage_pct": 91, "n_sfs": 508},
+    "GAP": {"n_racf": 30, "n_autosome_racf": 29, "n_x_racf": 1, "total_kbp": 2784232, "hg19_coverage_pct": 92, "n_sfs": 301},
+    "HUC": {"n_racf": 35, "n_autosome_racf": 34, "n_x_racf": 1, "total_kbp": 2809400, "hg19_coverage_pct": 93, "n_sfs": 174}
+  },
+  "curated_complete_chromosome_targets": {
+    "note": "Evaluated STRICTLY SEPARATELY from raw RACFs/CARs. Curated complete chromosomes merge fragmented RACFs using Zoo-FISH/BAC-FISH cytogenetic priors; never equate raw fragment count to haploid chromosome count.",
+    "EUT": {
+      "n_curated_non_y": 21,
+      "n_curated_autosomes": 20,
+      "paper_reported_2n": 44,
+      "classic_fish_2n": 46,
+      "unassigned_racfs": ["29", "30"],
+      "curated_to_raw_apcf": {
+        "EUT1":  {"apcfs": ["1"],             "hsa_homologs": ["4", "8p", "2p", "13"], "size_mb": 386.4},
+        "EUT2":  {"apcfs": ["2"],             "hsa_homologs": ["3", "21"],             "size_mb": 206.0},
+        "EUT3":  {"apcfs": ["3"],             "hsa_homologs": ["1"],                   "size_mb": 200.5},
+        "EUT4":  {"apcfs": ["4"],             "hsa_homologs": ["5"],                   "size_mb": 161.7, "unrearranged_to_huc": true},
+        "EUT5":  {"apcfs": ["6", "21"],       "hsa_homologs": ["6"],                   "size_mb": 150.8, "unrearranged_to_huc": true},
+        "EUT6":  {"apcfs": ["5"],             "hsa_homologs": ["7q", "10p"],           "size_mb": 147.6},
+        "EUT7":  {"apcfs": ["13", "14"],      "hsa_homologs": ["14", "15"],            "size_mb": 145.2, "fish_curated_merge": true},
+        "EUT8":  {"apcfs": ["7"],             "hsa_homologs": ["2q"],                  "size_mb": 118.9},
+        "EUT9":  {"apcfs": ["8"],             "hsa_homologs": ["11"],                  "size_mb": 116.5},
+        "EUT10": {"apcfs": ["9"],             "hsa_homologs": ["12pq", "22q"],         "size_mb": 110.1},
+        "EUT11": {"apcfs": ["10", "24", "26"],"hsa_homologs": ["9"],                   "size_mb": 99.1},
+        "EUT12": {"apcfs": ["11"],            "hsa_homologs": ["8q"],                  "size_mb": 93.2,  "unrearranged_to_huc": true},
+        "EUT13": {"apcfs": ["12"],            "hsa_homologs": ["10q"],                 "size_mb": 81.7},
+        "EUT14": {"apcfs": ["15"],            "hsa_homologs": ["18"],                  "size_mb": 64.8,  "unrearranged_to_huc": true, "human_12mb_inv": true},
+        "EUT15": {"apcfs": ["16", "27"],      "hsa_homologs": ["17"],                  "size_mb": 62.4},
+        "EUT16": {"apcfs": ["17"],            "hsa_homologs": ["16q", "19q"],          "size_mb": 59.7},
+        "EUT17": {"apcfs": ["18"],            "hsa_homologs": ["20"],                  "size_mb": 54.6},
+        "EUT18": {"apcfs": ["19"],            "hsa_homologs": ["16p", "7a"],           "size_mb": 42.6},
+        "EUT19": {"apcfs": ["20", "25"],      "hsa_homologs": ["12q", "22q"],          "size_mb": 32.6},
+        "EUT20": {"apcfs": ["22", "23", "28"],"hsa_homologs": ["19p"],                 "size_mb": 14.0,  "unrearranged_to_huc": true},
+        "EUTX":  {"apcfs": ["X1", "X2"],      "hsa_homologs": ["X"],                   "size_mb": 117.8, "unrearranged_to_huc": true}
+      }
+    },
+    "BOR": {"n_curated_non_y": 23, "paper_reported_2n": 46, "key_events_from_parent": ["fission EUT1 -> (4+8p, 2p, 13)", "fission EUT6 -> (7q, 10p)", "10Mb inversion on EUT13"]},
+    "EUA": {"n_curated_non_y": 23, "paper_reported_2n": 46, "key_events_from_parent": ["large inversions on EUT18"]},
+    "SIM": {"n_curated_non_y": 23, "paper_reported_2n": 46, "key_events_from_parent": ["fissions of 16q-19q, 16p-7a, 12pq-22q, 12q-22q; fusions forming HSA7, HSA10, HSA12, HSA16, HSA19, HSA22; 3-21 and 14-15 still fused"]},
+    "CAT": {"n_curated_non_y": 24, "paper_reported_2n": 48, "key_events_from_parent": ["fission of 3-21 (EUT2)", "fission of 14-15 (EUT7)"]},
+    "GAP": {"n_curated_non_y": 24, "paper_reported_2n": 48, "key_events_from_parent": ["22 breakpoints along CAT->GAP"]},
+    "HUC": {"n_curated_non_y": 24, "paper_reported_2n": 48, "key_events_from_parent": ["HSA2 still unfused (2p, 2q); complex rearr on EUT8, EUT9, EUT17"]},
+    "Homo_sapiens": {"n_curated_non_y": 23, "paper_reported_2n": 46, "key_events_from_parent": ["HSA2 fusion (2p+2q)", "12Mb pericentric inversion on HSA18 (EUT14)"]}
+  },
+  "fish_interchromosomal_benchmark_table2": [
+    {"ancestor": "EUT", "event": "3-21",        "hsa_pair": ["3", "21"],  "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false},
+    {"ancestor": "EUT", "event": "14-15",       "hsa_pair": ["14", "15"], "fish": true,  "deschrambler": false, "anges": true,  "infercars": false, "mgra": false},
+    {"ancestor": "EUT", "event": "16q-19q",     "hsa_pair": ["16", "19"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false},
+    {"ancestor": "EUT", "event": "16p-7a",      "hsa_pair": ["16", "7"],  "fish": true,  "deschrambler": true,  "anges": false, "infercars": true,  "mgra": false},
+    {"ancestor": "EUT", "event": "12q-22q",     "hsa_pair": ["12", "22"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": true},
+    {"ancestor": "EUT", "event": "4-8p",        "hsa_pair": ["4", "8"],   "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false, "note": "DESCHRAMBLER fused 4-8p inside EUT1 (4-8p-2p-13) but missed 4q-8p-4pq"},
+    {"ancestor": "EUT", "event": "10p-12pq-22q","hsa_pair": ["10", "12"], "fish": true,  "deschrambler": false, "anges": false, "infercars": false, "mgra": false, "note": "weakly supported in FISH"},
+    {"ancestor": "BOR", "event": "4-8p",        "hsa_pair": ["4", "8"],   "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": true},
+    {"ancestor": "BOR", "event": "3-21",        "hsa_pair": ["3", "21"],  "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false},
+    {"ancestor": "BOR", "event": "14-15",       "hsa_pair": ["14", "15"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false},
+    {"ancestor": "BOR", "event": "10p-12pq-22q","hsa_pair": ["10", "12"], "fish": true,  "deschrambler": false, "anges": false, "infercars": false, "mgra": false},
+    {"ancestor": "BOR", "event": "16q-19q",     "hsa_pair": ["16", "19"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": false, "mgra": false},
+    {"ancestor": "BOR", "event": "16p-7a",      "hsa_pair": ["16", "7"],  "fish": true,  "deschrambler": true,  "anges": false, "infercars": true,  "mgra": false},
+    {"ancestor": "BOR", "event": "12q-22q",     "hsa_pair": ["12", "22"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": true},
+    {"ancestor": "SIM", "event": "3-21",        "hsa_pair": ["3", "21"],  "fish": true,  "deschrambler": true,  "anges": true,  "infercars": true,  "mgra": false},
+    {"ancestor": "SIM", "event": "14-15",       "hsa_pair": ["14", "15"], "fish": true,  "deschrambler": true,  "anges": true,  "infercars": false, "mgra": true}
+  ],
+  "branch_breakpoints_fig1_300kbp": {
+    "EUT->BOR": {"ebrs": 6,   "rate_per_my": 0.80, "rearrangements": "3 fissions, 1 inversion, 1 complex"},
+    "BOR->EUA": {"ebrs": 9,   "rate_per_my": 1.36, "rearrangements": "1 fusion, 2 fissions, 3 inversions, 2 complex"},
+    "EUA->SIM": {"ebrs": 47,  "rate_per_my": 0.98, "rearrangements": "38 rearrangements"},
+    "SIM->CAT": {"ebrs": 32,  "rate_per_my": 2.29},
+    "CAT->GAP": {"ebrs": 22,  "rate_per_my": 1.65},
+    "GAP->HUC": {"ebrs": 33,  "rate_per_my": 3.59},
+    "HUC->Homo_sapiens": {"ebrs": 13, "rate_per_my": 1.97, "rearrangements": "HSA2 fusion + HSA18 12Mb inv"},
+    "HUC->Pan_troglodytes": {"ebrs": 41, "rate_per_my": 6.21},
+    "GAP->Pongo_abelii": {"ebrs": 17, "rate_per_my": 1.08},
+    "CAT->Macaca_mulatta": {"ebrs": 122, "rate_per_my": 4.19},
+    "SIM->Callithrix_jacchus": {"ebrs": 110, "rate_per_my": 2.55}
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "rubric_version": "eutherian_kim2017_v1.0",
+  "benchmark": "eutherian_kim2017",
+  "primary_reference": {
+    "citation": "Kim J, Farre M, Auvil L, Capitanu B, Larkin DM, Ma J, Lewin HA (2017). Reconstruction and evolutionary history of eutherian chromosomes. PNAS 114(27):E5379-E5388.",
+    "doi": "10.1073/pnas.1702012114",
+    "pmcid": "PMC5502614",
+    "revisions_with_citations": [
+      {
+        "claim": "Table 2 FISH 16 events include two weakly supported 10p-12pq-22q entries at EUT and BOR",
+        "decision": "revised_to_14_consensus_associations",
+        "rationale": "Both EUT 10p-12pq-22q and BOR 10p-12pq-22q were flagged as weakly supported in FISH and rejected by all four sequence-based pipelines in Kim et al. (2017) Table 2 (DESCHRAMBLER, ANGES, InferCARs, MGRA); Damas et al. (2022) PNAS 119:e2209139119 only recovered 10-12-22 after adding monotreme, four marsupials, and chromosome-level Afrotheria/Xenarthra assemblies not present in the Kim 2017 panel. D4.1 evaluates the 14 consensus Zoo-FISH/BAC-FISH associations across EUT, BOR, and SIM (retaining the 2 uncorroborated entries as 0-weight diagnostics), while explicitly including EUT 14-15 which is supported by FISH, ANGES, and Damas 2022 despite being missed by Kim's DESCHRAMBLER.",
+        "citations": [
+          "Kim et al. (2017) PNAS 114:E5379-E5388 Table 2",
+          "Damas et al. (2022) PNAS 119:e2209139119"
+        ]
+      },
+      {
+        "claim": "EUT 2n=44 (EUT1 = 4-8p-2p-13 giant chromosome) vs classic Zoo-FISH / Damas 2022 2n=46",
+        "decision": "dual_lens_with_no_forced_closure",
+        "rationale": "Kim et al. (2017) merged 4-8p, 2p, and 13 into a single 386 Mb EUT1 (2n=44) whereas classic Zoo-FISH (Ferguson-Smith & Trifonov 2007 Nat. Rev. Genet. 8:950-962) and Damas et al. (2022) PNAS 119:e2209139119 with chromosome-level Afrotheria/Xenarthra assemblies keep 4-8p separate from 2p/13 (2n=46). Accordingly, D2 evaluates BOTH raw DESCHRAMBLER RACFs (32 at EUT) and curated chromosomes, D2.4 penalizes only chimeric cross-chromosome merges (zero penalty for keeping 4-8p/2p/13 open per Rule #7), and D5.1 CAR band gives full credit across [19, 52].",
+        "citations": [
+          "Ferguson-Smith & Trifonov (2007) Nat. Rev. Genet. 8:950-962",
+          "Damas et al. (2022) PNAS 119:e2209139119"
+        ]
+      },
+      {
+        "claim": "Human chromosome 2 (2A + 2B) fusion point at 2q13 (~114.36 Mb hg19), not the centromere (~92.3 Mb)",
+        "decision": "corrected_breakpoint_coordinate",
+        "rationale": "The human-specific head-to-head telomeric fusion occurred at 2q13 (~114.36 Mb hg19; IJdo et al. 1991 PNAS 88:9051-9055), placing proximal 2q11-2q12 with ancestral 2A (chimpanzee chr2A) and distal 2q13-2q37 with ancestral 2B (chimpanzee chr2B). D4.2 tests ancestral 2A (<114.0 Mb) vs 2B (>114.7 Mb) separation across EUT..HUC.",
+        "citations": [
+          "IJdo et al. (1991) PNAS 88:9051-9055"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_nodes": ["EUT", "BOR", "EUA", "SIM", "CAT", "GAP", "HUC"],
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "expected_min_chrom_eutherians": {
+        "Homo_sapiens": 21,
+        "Pan_troglodytes": 22,
+        "Pongo_abelii": 22,
+        "Macaca_mulatta": 19,
+        "Callithrix_jacchus": 21,
+        "Mus_musculus": 18,
+        "Rattus_norvegicus": 19,
+        "Ochotona_princeps": 30,
+        "Bos_taurus": 28,
+        "Capra_hircus": 27,
+        "Sus_scrofa": 18,
+        "Equus_caballus": 29,
+        "Ceratotherium_simum": 37,
+        "Canis_lupus_familiaris": 35,
+        "Sorex_araneus": 11,
+        "Loxodonta_africana": 25
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_eut_sf_human_gene_coverage": 0.50
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max_points": 20.0,
+      "D1_1_chrom16_eutherian_block_purity": {
+        "points": 12.0,
+        "excluded_in_RI_100": true,
+        "scale_range": [0.80, 0.99]
+      },
+      "D1_2_three_superorder_coassignment": {
+        "points": 8.0,
+        "clades": ["Afrotheria", "Laurasiatheria", "Euarchontoglires"]
+      }
+    },
+    "D2_ancestral_partition": {
+      "max_points": 25.0,
+      "D2_1_eut_dual_lens_racf_and_curated": 8.0,
+      "D2_2_early_and_simian_BOR_EUA_SIM": 7.0,
+      "D2_3_crown_primate_CAT_GAP_HUC": 6.0,
+      "D2_4_inter_chromosome_false_merge_safety": 4.0
+    },
+    "D3_adjacency_and_orientation": {
+      "max_points": 25.0,
+      "resolution_independent_sf_order": true,
+      "D3_1_certified_sf_adjacency_f1": 12.0,
+      "D3_2_orientation_fidelity": 5.0,
+      "D3_3_edge_safety": 8.0
+    },
+    "D4_fish_cytogenetics_and_eutherian_landmarks": {
+      "max_points": 20.0,
+      "D4_1_consensus_table2_fish_14_associations": 10.0,
+      "D4_2_hsa2_2A_2B_ancestral_separation": 4.0,
+      "D4_3_sim_to_cat_fissions_and_conserved_eut_chrs": 6.0
+    },
+    "D5_cohesion_and_robustness": {
+      "max_points": 10.0,
+      "D5_1_substantial_car_cohesion_and_band": {
+        "points": 4.0,
+        "car_band_full_credit": [19, 52]
+      },
+      "D5_2_outgroup_drop_stability_no_gallus": 4.0,
+      "D5_3_determinism": 2.0
+    }
+  },
+  "common_comparison_v1": {
+    "metric": "RI_100",
+    "excluded_submetrics": ["D1_1_chrom16_eutherian_block_purity"],
+    "max_evaluable_21g": 88.0,
+    "max_evaluable_20g_no_gallus": 84.0
+  }
+}

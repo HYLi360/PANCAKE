@@ -1,0 +1,92 @@
+{
+  "zero_leakage_unfiltered": true,
+  "n_3way_rbh_all": 16282,
+  "n_markers_total": 316,
+  "n_marker_genes": 15871,
+  "n_markers_canonical_anc_M": 316,
+  "n_markers_canonical_seg": 311,
+  "n_markers_unknown_seg": 5,
+  "markers_per_anc_M": {
+    "M1": 66,
+    "M2": 65,
+    "M3": 69,
+    "M4": 47,
+    "M5": 34,
+    "M6": 24,
+    "MX": 11
+  },
+  "markers_per_conserved_seg": {
+    "C1": 19,
+    "C10": 13,
+    "C11_C12": 53,
+    "C12": 3,
+    "C13_C14": 47,
+    "C15_C16": 34,
+    "C17": 9,
+    "C17_Meu2p": 6,
+    "C18": 9,
+    "C19": 11,
+    "C2_C3": 12,
+    "C4_C5_C6": 30,
+    "C7": 15,
+    "C8_C9": 50,
+    "unknown": 5
+  },
+  "extra_species_marker_counts": {
+    "Gag": 301,
+    "Dgl": 305,
+    "Scr": 303,
+    "Tvu": 298,
+    "Hsa": 290,
+    "Oan": 284,
+    "Gga": 255
+  },
+  "sha_chr_to_anc_M_genes": {
+    "1": {
+      "M1": 3254,
+      "M4": 12
+    },
+    "2": {
+      "M2": 3640
+    },
+    "3": {
+      "M3": 2870
+    },
+    "4": {
+      "M4": 2939
+    },
+    "5": {
+      "M5": 1515
+    },
+    "6": {
+      "M6": 1261
+    },
+    "X": {
+      "MX": 380
+    }
+  },
+  "dgl_chr_to_anc_M_genes": {
+    "1": {
+      "M1": 3148
+    },
+    "2": {
+      "M2": 3498
+    },
+    "3": {
+      "M3": 2657,
+      "M1": 13
+    },
+    "4": {
+      "M4": 2805
+    },
+    "5": {
+      "M5": 1515
+    },
+    "6": {
+      "M6": 1261
+    },
+    "X": {
+      "MX": 380
+    }
+  }
+}

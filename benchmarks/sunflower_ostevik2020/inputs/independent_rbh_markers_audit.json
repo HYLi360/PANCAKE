@@ -1,0 +1,174 @@
+{
+  "method": "Zero-leakage unfiltered 4-Helianthus collinear RBH chaining from raw BLAST TSVs",
+  "reads_pancake_outputs": false,
+  "reads_ostevik_mgr_outputs": false,
+  "whitelist_filtering": false,
+  "n_triangle_3way_rbh_genes": 22515,
+  "n_4way_rbh_genes": 19950,
+  "n_markers": 1267,
+  "n_chained_genes": 15795,
+  "n_cert15_markers": 1098,
+  "n_open_tie_A04_A07_markers": 151,
+  "n_unclassified_markers": 18,
+  "n_markers_with_mikania_slot": 1009,
+  "n_markers_with_lactuca_slot": 1037,
+  "by_ostevik_class": {
+    "collinear_9": 676,
+    "hotspot_8": 591
+  },
+  "by_a_hel_chr": {
+    "Anc01": 73,
+    "Anc02": 50,
+    "Anc03": 83,
+    "Anc04_Mmi07": 48,
+    "Anc05": 77,
+    "Anc06": 81,
+    "Anc07_Mmi14": 54,
+    "Anc08": 55,
+    "Anc09": 94,
+    "Anc10": 79,
+    "Anc11": 70,
+    "Anc12": 98,
+    "Anc13": 42,
+    "Anc14": 89,
+    "Anc15": 60,
+    "Anc16": 84,
+    "Anc17": 63,
+    "Arm04_07_Mmi02": 25,
+    "Arm04_13_Mmi12": 24,
+    "unknown_unclassified": 18
+  },
+  "by_segment": {
+    "S_Anc01": 73,
+    "S_Anc02": 50,
+    "S_Anc03": 83,
+    "S_Anc04_Mmi07a": 32,
+    "S_Anc04_Mmi07b": 16,
+    "S_Anc05": 77,
+    "S_Anc06_Han06": 45,
+    "S_Anc06_Han15": 36,
+    "S_Anc07_Mmi14": 54,
+    "S_Anc08": 55,
+    "S_Anc09": 94,
+    "S_Anc10": 79,
+    "S_Anc11": 70,
+    "S_Anc12_Han12": 50,
+    "S_Anc12_Han16": 48,
+    "S_Anc13_Han07": 9,
+    "S_Anc13_Han13": 33,
+    "S_Anc14": 89,
+    "S_Anc15_Han06": 8,
+    "S_Anc15_Han15": 52,
+    "S_Anc16_Han12": 6,
+    "S_Anc16_Han16": 38,
+    "S_Anc16_Han17": 40,
+    "S_Anc17_Han12": 19,
+    "S_Anc17_Han16": 5,
+    "S_Anc17_Han17": 39,
+    "S_Arm04_07_Mmi02": 25,
+    "S_Arm04_13_Mmi12": 24,
+    "unknown_unclassified": 18
+  },
+  "unclassified_examples": [
+    {
+      "marker_id": "SM0232",
+      "n_genes": 7,
+      "tuple": [
+        "Han04",
+        "Harg04",
+        "Hano13",
+        "Hdeb09"
+      ]
+    },
+    {
+      "marker_id": "SM0233",
+      "n_genes": 7,
+      "tuple": [
+        "Han04",
+        "Harg04",
+        "Hano13",
+        "Hdeb09"
+      ]
+    },
+    {
+      "marker_id": "SM0262",
+      "n_genes": 5,
+      "tuple": [
+        "Han04",
+        "Harg04",
+        "Hano15",
+        "Hdeb01"
+      ]
+    },
+    {
+      "marker_id": "SM0270",
+      "n_genes": 6,
+      "tuple": [
+        "Han04",
+        "Harg04",
+        "Hano16",
+        "Hdeb01"
+      ]
+    },
+    {
+      "marker_id": "SM0372",
+      "n_genes": 8,
+      "tuple": [
+        "Han06",
+        "Harg06",
+        "Hano11",
+        "Hdeb20"
+      ]
+    },
+    {
+      "marker_id": "SM0478",
+      "n_genes": 9,
+      "tuple": [
+        "Han07",
+        "Harg07",
+        "Hano02",
+        "Hdeb02"
+      ]
+    },
+    {
+      "marker_id": "SM0479",
+      "n_genes": 6,
+      "tuple": [
+        "Han07",
+        "Harg07",
+        "Hano02",
+        "Hdeb02"
+      ]
+    },
+    {
+      "marker_id": "SM0571",
+      "n_genes": 6,
+      "tuple": [
+        "Han09",
+        "Harg09",
+        "Hano08",
+        "Hdeb16"
+      ]
+    },
+    {
+      "marker_id": "SM0623",
+      "n_genes": 7,
+      "tuple": [
+        "Han09",
+        "Harg09",
+        "Hano01",
+        "Hdeb16"
+      ]
+    },
+    {
+      "marker_id": "SM0624",
+      "n_genes": 7,
+      "tuple": [
+        "Han09",
+        "Harg09",
+        "Hano01",
+        "Hdeb16"
+      ]
+    }
+  ]
+}

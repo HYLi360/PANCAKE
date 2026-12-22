@@ -1,0 +1,131 @@
+{
+  "rubric_version": "brassicaceae_jiang2025_v1.0",
+  "benchmark": "brassicaceae_jiang2025",
+  "primary_reference": {
+    "citation": "Jiang WK, Sun PC, ..., Liu JQ (2025). Reconstruction of ancestral Brassicaceae karyotypes and chromosome evolution across the mustard family. Nature Communications 16:4631.",
+    "doi": "10.1038/s41467-025-59640-2",
+    "revisions_with_citations": [
+      {
+        "claim": "preAKII reference GFF chromosome 6 uses outgroup Cardamine hirsuta (chi2s, 2,817 genes) as template",
+        "decision": "evaluate_preAKII_on_6_descendant_backed_chromosomes_1_2_3_4_5_7",
+        "rationale": "In the nuclear species tree (expanded26_nuclear / expanded34_nuclear), preAKII (N08) is the MRCA of Heliophilodae (Megadenia + Heliophila) and Brassicodae (Thlaspi, Eutrema, Isatis, Schrenkiella), which excludes Cardamine hirsuta (Camelinodae). While preAKII chromosomes 1-5 (Thlaspi arvense, 17,534 genes) and 7 (Megadenia pygmaea, 4,602 genes) are directly descendant-backed (22,136/24,953 = 88.7%), chromosome 6 borrowed conserved ACBK6 (chi2s) as an outgroup proxy. Because clade-scoped methods such as AGORA do not include outgroup genes in N08 orthology groups, evaluating preAKII strictly on its 6 descendant-backed chromosomes guarantees resolution- and tool-fair comparison while documenting preAKII chr6 as a proxy.",
+        "citations": [
+          "Jiang et al. (2025) Nature Communications 16:4631 (ancestors/preAKII/preAKII.gff)"
+        ]
+      },
+      {
+        "claim": "Nuclear gene tree (expanded26/34_nuclear) vs older 19-species plastid/incomplete topology",
+        "decision": "exact_mrca_equivalence_on_nuclear_panels",
+        "rationale": "On expanded26_nuclear and expanded34_nuclear (anonymous neutral Newick trees without literature labels), all 5 Jiang 2025 reference ancestors (ACBK, AKI, tAKI, AKII, preAKII) resolve with exact extant-leaf clade MRCA equivalence, avoiding the shared_scope/approximate compromises of the legacy 19-species panel.",
+        "citations": [
+          "Huang et al. (2016) Mol. Biol. Evol. 33:394-408 (Brassicaceae nuclear phylogeny)",
+          "Jiang et al. (2025) Nature Communications 16:4631"
+        ]
+      },
+      {
+        "claim": "ACBK closed to n=8 vs open pericentromeric split (ACBK1 block B29 unpolarized inversion)",
+        "decision": "no_forced_closure_car_band",
+        "rationale": "Per Hard Rule #7, weak or unpolarized pericentromeric inversions across Camelinodae vs Brassicodae should remain open rather than forcibly closed. D2.4 penalizes only chimeric cross-chromosome merges, and D5.1 awards full CAR-count credit across [7, 16] while penalizing severe fragmentation (hundreds/thousands of CARs).",
+        "citations": [
+          "Jiang et al. (2025) Nature Communications 16:4631"
+        ]
+      },
+      {
+        "claim": "Raw Brassicaceae proteomes contain ~70,000 alternative isoforms absent from deduplicated primary-locus BEDs",
+        "decision": "filter_proteomes_to_beds_dedup_primary_loci",
+        "rationale": "Across expanded34, 15 species carry alternative splice isoforms in raw .pep.fa files (e.g., A. thaliana 48,265 isoforms vs 27,408 primary loci in beds_dedup; zero genes in beds_dedup are missing from .pep.fa). Filtering OrthoFinder proteomes strictly to beds_dedup primary loci enforces exact 1:1 locus equivalence between PANCAKE and AGORA.",
+        "citations": [
+          "PANCAKE benchmark data audit (expanded26/expanded34 beds_dedup vs pep)"
+        ]
+      },
+      {
+        "claim": "Exact-boundary crosswalk mapped only 3.4% of chi2s (AKI) and 0.4% of cru1s (tAKI) due to mRNA-vs-CDS UTR coordinate differences",
+        "decision": "augment_crosswalk_with_strict_same_chr_same_strand_unique_overlap",
+        "rationale": "Jiang et al. (2025) chi2s.gff (Cardamine hirsuta) and cru1s.gff (Capsella rubella) record full mRNA spans including UTRs whereas expanded34/beds_dedup records CDS spans on the exact same loci. Adding strict 1-to-1 chromosome bijection plus unique same-strand physical interval overlap increases mappable coverage from 947 to ~23,500 on AKI and from 117 to ~14,700 on tAKI across all 8 chromosomes with zero cross-chromosome ambiguity.",
+        "citations": [
+          "Jiang et al. (2025) Nature Communications 16:4631 (chi2s.gff, cru1s.gff vs NCBI/Ensembl CDS BEDs)"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_ancestors": ["ACBK", "AKI", "tAKI", "AKII", "preAKII"],
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "min_chromosomes_core_diploids": {
+        "Arabidopsis_thaliana": 5,
+        "Arabidopsis_lyrata": 7,
+        "Arabidopsis_halleri": 7,
+        "Arabidopsis_arenosa": 7,
+        "Capsella_rubella": 7,
+        "Cardamine_hirsuta": 7,
+        "Boechera_stricta": 6,
+        "Erysimum_cheiranthoides": 7,
+        "Thlaspi_arvense": 6,
+        "Eutrema_salsugineum": 6,
+        "Isatis_indigotica": 6,
+        "Schrenkiella_parvula": 6,
+        "Megadenia_pygmaea": 5,
+        "Arabis_alpina": 7,
+        "Draba_nivalis": 7,
+        "Aethionema_arabicum": 9
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_acbk_mappable_coverage": 0.50
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max_points": 20.0,
+      "D1_1_core24_diploid_block_purity": {
+        "points": 12.0,
+        "excluded_in_RI_100": true,
+        "scale_range": [0.85, 0.99]
+      },
+      "D1_2_three_lineage_coassignment": {
+        "points": 8.0,
+        "lineages": ["Camelinodae", "Brassicodae", "Heliophilodae"]
+      }
+    },
+    "D2_ancestral_partition": {
+      "max_points": 25.0,
+      "D2_1_acbk_root_partition": 7.0,
+      "D2_2_lineage1_aki_taki_partition": 7.0,
+      "D2_3_lineage2_akii_preakii_partition": 7.0,
+      "D2_4_inter_chromosome_false_merge_safety": 4.0
+    },
+    "D3_adjacency_and_orientation": {
+      "max_points": 25.0,
+      "resolution_independent_100gene_windows": true,
+      "D3_1_window_signed_f1": 12.0,
+      "D3_2_orientation_fidelity": 5.0,
+      "D3_3_edge_safety": 8.0
+    },
+    "D4_brassicaceae_landmarks_and_resilience": {
+      "max_points": 20.0,
+      "D4_1_acbk_8chr_distinct_and_outgroup_isolation": 8.0,
+      "D4_2_akii_7chr_and_taki_to_ath5_separation": 6.0,
+      "D4_3_polyploid_mapping_and_purity_resilience": 6.0
+    },
+    "D5_cohesion_and_robustness": {
+      "max_points": 10.0,
+      "D5_1_substantial_car_cohesion_and_band": {
+        "points": 4.0,
+        "car_band_full_credit": [7, 16]
+      },
+      "D5_2_polyploid_scaffold_drop_stability_34_vs_26": 4.0,
+      "D5_3_determinism": 2.0
+    }
+  },
+  "common_comparison_v1": {
+    "metric": "RI_100",
+    "excluded_submetrics": ["D1_1_core24_diploid_block_purity"],
+    "max_evaluable_expanded34": 88.0,
+    "max_evaluable_expanded26": 84.0
+  }
+}

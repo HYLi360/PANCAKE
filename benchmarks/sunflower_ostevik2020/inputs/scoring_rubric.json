@@ -1,0 +1,107 @@
+{
+  "rubric_version": "sunflower_ostevik2020_v1.0",
+  "benchmark": "sunflower_ostevik2020",
+  "primary_reference": {
+    "citation": "Ostevik, K. L., Samuk, K., & Rieseberg, L. H. (2020). Genetics 214(4):1031-1045.",
+    "doi": "10.1534/genetics.120.303026",
+    "supporting_outgroup_literature": [
+      "Badouin et al. (2017) Nature 546:148-152 (Helianthus annuus genome & ~29 Mya Heliantheae-WGD)",
+      "Reyes-Chin-Wo et al. (2017) Nature Communications 8:14953 (Lactuca sativa pre-WGD Asteraceae outgroup)",
+      "Liu et al. (2020) Nature Communications 11:341 (Mikania micrantha 1:1 Heliantheae outgroup)"
+    ]
+  },
+  "literature_revisions": [
+    {
+      "item": "A_Hel_ancestral_partition_outgroup_polarized",
+      "action": "revised_from_extant_H_annuus_proxy",
+      "reason": "Ostevik et al. (2020) MGR had no outgroup and extant H_annuus carries derived reciprocal translocations (Han06<->Han15, Han12<->Han16) plus A_ann_arg-derived exchanges (Harg12<->Harg17, A07<->A13). Continuous Mikania_micrantha & Lactuca_sativa synteny unambiguously polarizes 15/17 A_Hel ancestral chromosomes (9 collinear + Anc06/Anc15/Anc12/Anc16[Mmi18]/Anc17[Mmi05+Lsa03]/Anc13[Mmi03+Lsa06]), while leaving the 2-step parsimony tie in {Anc04, Anc07} open per PANCAKE Rule #7."
+    },
+    {
+      "item": "A_ann_arg_and_A_pet_clade_full_17_chromosomes",
+      "action": "added_clade_ancestors",
+      "reason": "All 17 chromosomes of A_ann_arg and all 17 chromosomes of A_pet_clade are uniquely determined by 3-way clade consensus (H_annuus/H_argophyllus/A_pet_clade) without any parsimony tie."
+    },
+    {
+      "item": "zero_leakage_rbh_markers",
+      "action": "unfiltered_4helianthus_rbh",
+      "reason": "1,267 collinear 4-Helianthus RBH markers (15,795 genes) built purely from raw BLAST TSVs without whitelist filtering or reading PANCAKE/MGR outputs; 98.58% fall into the 15 outgroup-certified A_Hel chromosomes + 4 open-tie {A04, A07} arm units, and 18 tiny exceptions are explicitly retained as unknown_unclassified."
+    },
+    {
+      "item": "diagnostic_zero_weight_items",
+      "action": "demoted_to_diagnostic",
+      "reason": "A_Heliantheae, Root (single pre-WGD outgroup Lactuca_sativa), {A04, A07} open tie resolution, extant H_annuus proxy ARI, bare n_car, and Track 2 genetic-map track (ostevik5) are recorded as 0-weight diagnostics."
+    }
+  ],
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_nodes": ["A_Hel", "A_ann_arg", "A_pet_clade"],
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "min_chromosomes_in_leaf_blocks": {
+        "H_annuus": 17,
+        "H_argophyllus": 17,
+        "H_anomalus": 17,
+        "H_debilis": 25
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_four_helianthus_marker_coverage": 0.50,
+      "strict_atoms_membership": true
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max": 20.0,
+      "subitems": {
+        "D1_1_ingroup_block_purity_excluded_in_RI": 12.0,
+        "D1_2_four_helianthus_coassignment": 8.0
+      }
+    },
+    "D2_ancestral_partition": {
+      "max": 25.0,
+      "subitems": {
+        "D2_1_a_hel_cert15_partition": 10.0,
+        "D2_2_clade_ancestors_17chr": 8.0,
+        "D2_3_false_merge_safety": 4.0,
+        "D2_4_certified_segment_cohesion": 3.0
+      }
+    },
+    "D3_adjacency_and_orientation": {
+      "max": 25.0,
+      "node_weights": {
+        "A_Hel": 0.40,
+        "A_ann_arg": 0.35,
+        "A_pet_clade": 0.25
+      },
+      "subitems": {
+        "D3_1_certified_adjacency_f1": 12.0,
+        "D3_2_orientation_fidelity": 5.0,
+        "D3_3_edge_safety": 8.0
+      }
+    },
+    "D4_hotspots_polarity_and_wgd": {
+      "max": 20.0,
+      "subitems": {
+        "D4_1_heliantheae_wgd_specificity": 4.0,
+        "D4_2_ostevik_8vs9_hotspots": 8.0,
+        "D4_3_outgroup_polarized_joins_and_polarity": 8.0
+      }
+    },
+    "D5_cohesion_and_robustness": {
+      "max": 10.0,
+      "subitems": {
+        "D5_1_cohesion_and_car_band": 4.0,
+        "D5_2_outgroup_drop_stability": 4.0,
+        "D5_3_determinism": 2.0
+      }
+    }
+  },
+  "common_comparison_v1": {
+    "excluded_subitems": ["D1_1_ingroup_block_purity_excluded_in_RI"],
+    "max_common_points": 88.0,
+    "renormalize_to": 100.0
+  }
+}

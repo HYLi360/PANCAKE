@@ -1,0 +1,235 @@
+{
+  "rubric_version": "grass_murat2010_v1.0",
+  "benchmark": "grass_murat2010",
+  "scope": "Pipeline-agnostic five-dimension scoring rubric for Poaceae ancestral karyotype reconstruction on ((Oryza_sativa,Brachypodium_distachyon)BOP,(Sorghum_bicolor,Zea_mays)Panicoideae)AGK12 (with optional Poales outgroup Ananas_comosus).",
+  "provenance": {
+    "primary_paper": {
+      "citation": "Murat F, Xu J-H, Tannier E, Abrouk M, Guilhot N, Pont C, Messing J, Salse J (2010). Ancestral grass karyotype reconstruction unravels new mechanisms of genome shuffling as a source of plant evolution. Genome Research 20(11):1545-1557.",
+      "doi": "10.1101/gr.109744.110",
+      "pmcid": "PMC2963818"
+    },
+    "revisions_and_refutations": [
+      {
+        "item": "Pre-rho AGK5/7 (n=5 in 7 blocks)",
+        "action": "demoted_to_diagnostic_zero_weight",
+        "reason": "Subsequent grass and monocot paleogenomics studies revised pre-rho karyotypes to n=7 (Murat et al. 2014; Ming et al. 2015) and x=8 (Ma et al. 2021), while unanimously confirming post-rho AGK12 (n=12), BOP (n=12), and Panicoideae (n=10). Primary scoring evaluates consensus post-rho AGK12 and Panicoideae.",
+        "references": [
+          "Murat F, et al. (2014). Genome Biology and Evolution 6(1):12-23. doi:10.1093/gbe/evt200",
+          "Ming R, et al. (2015). Nature Genetics 47(12):1435-1442. doi:10.1038/ng.3435",
+          "Ma PF, et al. (2021). The Plant Cell 33(4):846-864. doi:10.1093/plcell/koab015"
+        ]
+      },
+      {
+        "item": "Bd04 NCF#6 topology (terminal A11-A12-A9-A12 -> double-nested A12-A9(short)-A11-A9(long)-A12)",
+        "action": "adopted_and_revised",
+        "reason": "Direct Bd v3.0 x IRGSP-1.0 and Bd v3.0 x Sb NCBIv3 collinearity confirms A12 flanks both ends of Bd04, with A9 nested inside A12 and A11 nested inside the A9 centromere (Os09:244|246). Coarse macroblocks may omit the ~28-gene A9 short arm and yield A12-A11-A9-A12; both confirm internal A11 placement.",
+        "references": [
+          "The International Brachypodium Initiative (2010). Nature 463:763-768. doi:10.1038/nature08747",
+          "Wang X, et al. (2007). Genetics 177(3):1753-1763. doi:10.1534/genetics.107.073197"
+        ]
+      },
+      {
+        "item": "A5 (Os05/Sb09) maize homoeolog list missing Zm10",
+        "action": "adopted_and_revised",
+        "reason": "Unfiltered Sb NCBIv3 x Zm-B73-NAM-5.0 synteny and NG86 Ks confirm a 68-gene maize-WGD orthologous block at Sb09:301-452 <-> Zm10:1106-1209 (Ks=0.2567 vs Sb09<->Zm08 Ks=0.2210; also 56 collinear genes on Os05<->Zm10). A5.Zm is revised to [Zm06, Zm08, Zm10].",
+        "references": [
+          "Schnable JC, Springer NM, Freeling M (2011). PNAS 108(10):4069-4074. doi:10.1073/pnas.1101368108"
+        ]
+      },
+      {
+        "item": "Zero-leakage 3-way diploid RBH marker builder (removing paper tuple_to_agk and agk_to_zm_chrs pre-filtering)",
+        "action": "replaced_with_independent_rbh",
+        "reason": "Unfiltered 3-way diploid RBH collinearity chaining yields 510 markers without consulting paper tables: 508/510 (99.6%) fall natively into the 12 canonical AGK12 chromosome tuples, while the sole 2 non-canonical chains lie in the known 3 Mb A11-A12 subtelomeric BGC swap zone and are retained with explicit agk12_chr='unknown_bgc_a11_a12' (Hard Rule #4). Maize DCS slots are likewise inferred purely from unfiltered Sb->Zm collinearity.",
+        "references": [
+          "Wang X, et al. (2007). Genetics 177(3):1753-1763.",
+          "PANCAKE AGENTS.md Hard Rule #4"
+        ]
+      },
+      {
+        "item": "paper_blocks, reordered_genes, lineage CI/NCF counts, and bare n_car",
+        "action": "demoted_to_diagnostic_zero_weight",
+        "reason": "Tool- and assembly-era-dependent counts or non-unique parsimony histories; bare n_car==12 can mask canceling split/merge errors.",
+        "references": [
+          "Murat F, et al. (2010). Genome Research 20(11):1545-1557 (PMC2963818)",
+          "PANCAKE ARCHITECTURE.md §4 and §6"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "description": "Hard validity gates. Failing any gate marks status='INVALID' and disqualifies the run from ranked ordering.",
+    "checks": {
+      "G1_graph_invariants": {
+        "require_no_duplicates": true,
+        "require_zero_state_view_mismatch": true,
+        "require_directed_valid_when_directed": true,
+        "nodes": ["AGK12", "BOP", "Panicoideae"]
+      },
+      "G2_extant_chromosome_completeness": {
+        "expected_leaf_chromosomes": {
+          "Oryza_sativa": 12,
+          "Brachypodium_distachyon": 5,
+          "Sorghum_bicolor": 10,
+          "Zea_mays": 10
+        }
+      },
+      "G3_min_anchor_coverage": {
+        "min_three_subfamily_marker_coverage": 0.50,
+        "description": "At least 50% of independent 3-subfamily diploid RBH markers must be placed in AGK12 across all three diploid subfamilies (Os, Bd, Sb) via explicit block-gene membership (no gapped span interpolation)."
+      }
+    }
+  },
+  "coverage_coupling": {
+    "formula": "g(C, C_ref) = min(1.0, C / C_ref)",
+    "default_c_ref": 0.80
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "weight": 20.0,
+      "items": {
+        "D1_1_diploid_block_purity": {
+          "weight": 12.0,
+          "species": ["Oryza_sativa", "Brachypodium_distachyon", "Sorghum_bicolor"],
+          "c_ref": 0.80,
+          "formula": "12 * g(C_marker, 0.80) * (0.7 * weighted_block_purity_diploid_ingroup + 0.3 * clean_block_rate_ge80); outgroup Ananas_comosus is excluded because ~105 Mya pre-rho Bromeliaceae rearrangements span multiple chromosomes."
+        },
+        "D1_2_cross_subfamily_ortholog_coassignment": {
+          "weight": 8.0,
+          "c_ref": 0.80,
+          "formula": "8 * g(C_3subfamily_marker, 0.80) * same_car_rate_os_bd_sb_markers_at_AGK12"
+        }
+      }
+    },
+    "D2_ancestral_partition": {
+      "weight": 25.0,
+      "items": {
+        "D2_1_agk12_partition": {
+          "weight": 10.0,
+          "c_ref": 0.80,
+          "formula": "10 * g(C_agk12, 0.80) * (0.50 * max(0, ARI_AGK12) + 0.25 * homogeneity_AGK12 + 0.25 * completeness_AGK12)"
+        },
+        "D2_2_panicoideae_partition": {
+          "weight": 8.0,
+          "c_ref": 0.80,
+          "formula": "8 * g(C_pan, 0.80) * (0.50 * max(0, ARI_Pan) + 0.25 * homogeneity_Pan + 0.25 * completeness_Pan)"
+        },
+        "D2_3_false_fusion_safety": {
+          "weight": 4.0,
+          "formula": "4 * (0.5 * exp(-0.75 * n_false_fusions_AGK12) + 0.5 * exp(-0.75 * n_false_fusions_Pan)) where AGK12 false fusions are any cross-AGK12 CAR joins among A1..A12 and Panicoideae false fusions are any cross-Panicoideae CAR joins (allowing A3-A10 and A7-A9)."
+        },
+        "D2_4_certified_segment_cohesion": {
+          "weight": 3.0,
+          "c_ref": 0.75,
+          "formula": "3 * 0.5 * (g(C_cert_AGK12, 0.75) * (0.6 * v_measure_AGK12 + 0.4 * cohesion_AGK12) + g(C_cert_Pan, 0.75) * (0.6 * v_measure_Pan + 0.4 * cohesion_Pan))"
+        }
+      }
+    },
+    "D3_adjacency_and_orientation": {
+      "weight": 25.0,
+      "undirected_f1_cap": 0.60,
+      "nodes": ["AGK12", "Panicoideae", "BOP"],
+      "items": {
+        "D3_1_certified_adjacency_f1": {
+          "weight": 12.0,
+          "c_ref": 0.75,
+          "formula": "Mean over AGK12 and Panicoideae of 12 * g(C_cert, 0.75) * (0.6 * signed_f1 + 0.4 * end_to_end_signed_recall), capped at 0.60 * unsigned when undirected."
+        },
+        "D3_2_orientation_fidelity": {
+          "weight": 5.0,
+          "c_ref": 0.75,
+          "formula": "Mean over AGK12, Panicoideae, and BOP of 5 * g(C_ori, 0.75) * orientation_fidelity (0 if undirected)."
+        },
+        "D3_3_edge_safety": {
+          "weight": 8.0,
+          "formula": "Mean over AGK12 (cross-AGK12 chimeric edges) and Panicoideae (cross-Panicoideae chimeric edges, allowing A3-A10 and A7-A9) of 8 * safety_cov * (1 - n_chimeric / max(1, n_safety_evaluable))."
+        }
+      }
+    },
+    "D4_polyploidy_and_landmarks": {
+      "weight": 20.0,
+      "items": {
+        "D4_1_wgd_branch_detection": {
+          "weight": 5.0,
+          "target_branch": "Panicoideae->Zea_mays",
+          "non_wgd_branches": [
+            "AGK12->BOP",
+            "BOP->Oryza_sativa",
+            "BOP->Brachypodium_distachyon",
+            "AGK12->Panicoideae",
+            "Panicoideae->Sorghum_bicolor"
+          ],
+          "formula": "3.0 if target_branch has_wgd else 0.0 + max(0.0, 2.0 - 1.0 * n_false_positive_wgd)"
+        },
+        "D4_2_maize_wgd_dcs_fidelity": {
+          "weight": 7.0,
+          "c_ref": 0.75,
+          "formula": "4.0 * g(C_rbh_dcs, 0.75) * rbh_dcs_same_car_rate_at_Panicoideae + 3.0 * (0.5 * maize_2copy_agk_block_rate + 0.5 * maize_revised_homoeolog_chr_purity)"
+        },
+        "D4_3_diploid_ncf_landmarks": {
+          "weight": 8.0,
+          "formula": "4.0 * (0.6 * ncf_topology_recovery_rate_9 + 0.4 * ncf_transition_recall) + 4.0 * panicoideae_vs_agk12_ncf_timing_score (checks A3+A10 and A7+A9 separated in AGK12/BOP and fused in Panicoideae, and Bd NCFs not fused in AGK12/BOP/Panicoideae)"
+        }
+      }
+    },
+    "D5_cohesion_and_robustness": {
+      "weight": 10.0,
+      "items": {
+        "D5_1_cohesion_and_car_band": {
+          "weight": 3.0,
+          "major_car_min_share": 0.02,
+          "ideal_car_band_agk12": [10, 14],
+          "ideal_car_band_panicoideae": [8, 12],
+          "formula": "2.0 * mean_major_anchor_share(AGK12, Pan) + 1.0 * mean_car_band_score(AGK12, Pan)"
+        },
+        "D5_2_outgroup_perturbation_stability": {
+          "weight": 3.0,
+          "formula": "3.0 * max(0, ARI(AGK12_4grass, AGK12_5poales)) on shared independent markers (unknown if no paired 5poales run)"
+        },
+        "D5_3_leave_maize_out_stability": {
+          "weight": 3.0,
+          "formula": "3.0 * max(0, ARI(AGK12_4grass, AGK12_3grass)) on shared independent markers (unknown if no paired 3grass run)"
+        },
+        "D5_4_determinism": {
+          "weight": 1.0,
+          "formula": "1.0 if independent repeat matches canonical AGK12+Panicoideae digest else 0.0 (unknown if not checked)"
+        }
+      }
+    }
+  },
+  "common_comparison_v1": {
+    "primary_score": "RI_100",
+    "bundle_contract": {
+      "files": [
+        "leaf_blocks.tsv",
+        "ancestral_karyotype.json",
+        "branch_wgd.tsv",
+        "atoms.tsv"
+      ],
+      "gene_membership": "atoms.tsv explicitly maps atom_id -> block_id -> literal (genome, gene_id) rows; repeated atom_id rows are preserved; no gapped-span interpolation.",
+      "coordinates": "1-based gene_order inclusive intervals; ancestral JSON declares coordinate_system, gene_order_base, and interval_convention."
+    },
+    "D1_native_block_purity": {
+      "action": "exclude_D1_1_from_primary_score_keep_as_diagnostic",
+      "reason": "Singleton ancestral genes have trivially perfect within-block chromosome purity, so native block purity is resolution-dependent.",
+      "formula": "RI_100 = 100 * (total_raw - D1_1) / (max_evaluable - 12)"
+    },
+    "D3_marker_order": {
+      "action": "replace_native_block_D3_for_all_common_runs",
+      "formula": "Locate independent markers by (atom_rank, canonical_column_rank), applying atom local orientation and containing block/CAR orientation; derive marker orientation from Oryza_sativa gene ranks with multi-atom physical-block orientation fallback; exact-position ties form ambiguous groups and never generate marker_id-ordered edges; score consecutive signed marker-adjacency F1, end-to-end relative order, orientation fidelity (AGK12/Panicoideae/BOP), and cross-protochromosome edge safety.",
+      "undirected_cap": 0.60
+    },
+    "input_independence": {
+      "required_for_formal_comparison": "Orthology inference must be independent of the 510-marker RBH reference builder; ancestral labels and reference marker membership must never be supplied to the reconstructor.",
+      "wgd_provenance": "Record whether Panicoideae->Zea_mays WGD calls are inferred or copied from protocol ploidy input."
+    }
+  },
+  "diagnostics_zero_weight": [
+    "pre_rho_agk5_7_folding",
+    "poales_root_n_car",
+    "bare_agk12_bop_pan_n_car",
+    "paper_blocks_and_reordered_genes",
+    "lineage_ci_and_maize_17_ncf_counts",
+    "ks_wgd_and_bgc_a11_a12_audit",
+    "sequence_evidence_telomere_its_centromere_cross_validation"
+  ]
+}

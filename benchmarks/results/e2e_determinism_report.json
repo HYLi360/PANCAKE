@@ -1,0 +1,170 @@
+{
+  "workers": 2,
+  "threads_per_worker": 2,
+  "panels": {
+    "rosaceae_jung2012": {
+      "rep1": {
+        "root": "rosaceae_jung2012/rep1",
+        "timings": {
+          "diamond_sec": 87.86,
+          "coll_sec": 23.03,
+          "multigenome_sec": 10.49,
+          "kar_bridge_sec": 0.57
+        }
+      },
+      "rep2": {
+        "root": "rosaceae_jung2012/rep2",
+        "timings": {
+          "diamond_sec": 85.19,
+          "coll_sec": 24.04,
+          "multigenome_sec": 10.57,
+          "kar_bridge_sec": 0.6
+        }
+      },
+      "comparison": {
+        "blast_tsv": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": [],
+          "line_set_identical": true,
+          "content_mismatches": []
+        },
+        "coll": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": []
+        },
+        "blockinfo": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": []
+        },
+        "multigenome": {
+          "atoms.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "cf5b7e312de31eae",
+            "sha256_rep2": "cf5b7e312de31eae"
+          },
+          "adjacency_plain/extremity_transitions.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "2bed581bc7e6fd3a",
+            "sha256_rep2": "2bed581bc7e6fd3a"
+          }
+        },
+        "kar_bridge": {
+          "multigenome.ancestors_by_node.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "2f86efaeffbf6939",
+            "sha256_rep2": "2f86efaeffbf6939"
+          },
+          "multigenome.events_by_branch.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "3981971ec16c5b2d",
+            "sha256_rep2": "3981971ec16c5b2d"
+          },
+          "msu_map.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "5723d2acfd2172ab",
+            "sha256_rep2": "5723d2acfd2172ab"
+          },
+          "adjacency_conflicts.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "2c154f4e4efc8e3d",
+            "sha256_rep2": "2c154f4e4efc8e3d"
+          },
+          "karyotype_evolution.json": {
+            "byte_identical": true,
+            "structural_json_equal": true,
+            "sha256_rep1": "8772c1509d6cfc62",
+            "sha256_rep2": "8772c1509d6cfc62"
+          }
+        }
+      }
+    },
+    "grass_murat2010": {
+      "rep1": {
+        "root": "grass_murat2010/rep1",
+        "timings": {
+          "diamond_sec": 40.07,
+          "coll_sec": 18.02,
+          "multigenome_sec": 12.51,
+          "kar_bridge_sec": 0.49
+        }
+      },
+      "rep2": {
+        "root": "grass_murat2010/rep2",
+        "timings": {
+          "diamond_sec": 41.96,
+          "coll_sec": 18.14,
+          "multigenome_sec": 14.02,
+          "kar_bridge_sec": 0.5
+        }
+      },
+      "comparison": {
+        "blast_tsv": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": [],
+          "line_set_identical": true,
+          "content_mismatches": []
+        },
+        "coll": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": []
+        },
+        "blockinfo": {
+          "n_files": 10,
+          "names_equal": true,
+          "byte_identical": true,
+          "exact_mismatches": []
+        },
+        "multigenome": {
+          "atoms.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "42b83ca6061b8d9e",
+            "sha256_rep2": "42b83ca6061b8d9e"
+          },
+          "adjacency_plain/extremity_transitions.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "f8cb1d7108c20e3a",
+            "sha256_rep2": "f8cb1d7108c20e3a"
+          }
+        },
+        "kar_bridge": {
+          "multigenome.ancestors_by_node.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "09f0af959b0a7d97",
+            "sha256_rep2": "09f0af959b0a7d97"
+          },
+          "multigenome.events_by_branch.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "2a9d68530656d065",
+            "sha256_rep2": "2a9d68530656d065"
+          },
+          "msu_map.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "8f4fa2e74ff22d45",
+            "sha256_rep2": "8f4fa2e74ff22d45"
+          },
+          "adjacency_conflicts.tsv": {
+            "byte_identical": true,
+            "sha256_rep1": "03450eab944946f1",
+            "sha256_rep2": "03450eab944946f1"
+          },
+          "karyotype_evolution.json": {
+            "byte_identical": true,
+            "structural_json_equal": true,
+            "sha256_rep1": "29f10fbcb202b500",
+            "sha256_rep2": "29f10fbcb202b500"
+          }
+        }
+      }
+    }
+  }
+}

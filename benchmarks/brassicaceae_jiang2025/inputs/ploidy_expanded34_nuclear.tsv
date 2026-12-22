@@ -1,0 +1,9 @@
+parent_node	child_node	event	copies	epoch
+*	Gynandropsis_gynandra	WGD	2	Gg-alpha
+*	Heliophila_variabilis	WGD	2	Hv-mesopolyploidy
+*	Armoracia_rusticana	WGD	2	Ar-tetraploidy
+*	Cardamine_enshiensis	WGD	2	Ce-tetraploidy
+*	Lepidium_didymum	WGD	2	Ld-tetraploidy
+*	Arabidopsis_suecica	WGD	2	As-allotetraploidy
+*	Camelina_sativa	WGT	3	Cs-allohexaploidy
+*	Cardamine_occulta	WGD	4	Co-allooctoploidy

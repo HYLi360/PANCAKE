@@ -1,0 +1,63 @@
+{
+  "downstream_contract": {
+    "full_channel": "complete evidence graph with ambiguous, contested, fragment and repeat/copy overlays",
+    "plain_channel": "high-confidence skeleton only",
+    "unique_partition_required": "reject_delivery",
+    "unknown_semantics": "missing evidence remains unknown and is never treated as biological absence"
+  },
+  "parameters": {
+    "baseline": {
+      "cut_rule": "order",
+      "min_block_density": 0.5
+    },
+    "candidates": {
+      "cut_rule": [
+        "endpoints",
+        "order"
+      ],
+      "min_block_density": [
+        0.0,
+        0.5
+      ]
+    },
+    "frozen": {
+      "allow_copies": true,
+      "atom_gap": 6,
+      "backbone_max_rounds": 100,
+      "coherence_guard": false,
+      "coherent_runs": false,
+      "continuation_ratio": 1.0,
+      "continuation_veto": true,
+      "copy_epochs": {},
+      "development_require_self": true,
+      "endpoint_cluster": 0,
+      "family_min_overlap": 0.5,
+      "final_ack_require_self": false,
+      "locus_scoped_cuts": true,
+      "max_block_gap": 0,
+      "max_rounds": 0,
+      "min_block_anchors": 8,
+      "min_endpoint_blocks": 1,
+      "min_endpoint_pairs": 1,
+      "min_marker_genes": 1,
+      "min_match": 8,
+      "min_refuters": 1,
+      "min_segment_columns": 8,
+      "min_support": 2,
+      "profile_gap": 6,
+      "split_unknown": false
+    },
+    "maximum_configurations": 4,
+    "selection_rule": "K=8 equals min_block_anchors; single frozen default configuration across all 9 cross-kingdom benchmarks"
+  },
+  "protocol_sha256": "4dccd5a87910451d0a6feb2f748a1f8ea9546f9e45632195cb2e330122def508",
+  "protocol_version": 3,
+  "runtime_limits": {
+    "address_space_limit_kib_per_process": 20971520,
+    "enforcement": "ulimit -v 20971520 before each run",
+    "max_rss_kib_per_process": 20971520,
+    "measurement": "/usr/bin/time records MAX_RSS_KB",
+    "over_limit": "invalid_run_stop_and_report"
+  },
+  "status": "frozen"
+}

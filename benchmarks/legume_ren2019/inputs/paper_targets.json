@@ -1,0 +1,87 @@
+{
+  "paper": {
+    "citation": "Ren, Huang, Cannon (2019) New Phytologist 223(4):2090-2103",
+    "doi": "10.1111/nph.15770",
+    "ancestral_chromosome_counts": {
+      "A8": 9,
+      "A7": 9,
+      "A6": 9,
+      "A5": 9,
+      "A4": 10,
+      "A3": 9,
+      "A2": 9,
+      "A1": 10
+    },
+    "extant_chromosome_counts": {
+      "Prunus_persica": 8,
+      "Arachis_duranensis": 10,
+      "Arachis_ipaensis": 10,
+      "Cajanus_cajan": 11,
+      "Glycine_max": 20,
+      "Vigna_radiata": 11,
+      "Phaseolus_vulgaris": 11,
+      "Lotus_japonicus": 6,
+      "Medicago_truncatula": 8,
+      "Cicer_arietinum": 8
+    },
+    "wgd_events": [
+      {
+        "branch": "A5->Glycine_max",
+        "epoch": "Glycine-alpha",
+        "copies": 2
+      },
+      {
+        "branch": "Root->A8",
+        "epoch": "Papilionoid-58Mya (pre-A8)",
+        "copies": 2
+      }
+    ]
+  },
+  "table_s1": {
+    "n_markers": 630,
+    "n_gene_rows": 5219,
+    "slot_presence": {
+      "Pv": 630,
+      "Ad": 586,
+      "Ai": 584,
+      "Cc": 450,
+      "Ca": 607,
+      "Lj": 453,
+      "Mt": 620,
+      "Vr": 575,
+      "Gm1": 627,
+      "Gm2": 603,
+      "Pp": 341
+    },
+    "mlgo_50pct_presence": {
+      "Pv": 630,
+      "Ad": 584,
+      "Ai": 581,
+      "Cc": 448,
+      "Ca": 600,
+      "Lj": 419,
+      "Mt": 619,
+      "Vr": 574,
+      "Gm1": 624,
+      "Gm2": 601,
+      "Pp": 326
+    }
+  },
+  "table_s2": {
+    "n_markers": 192,
+    "n_gene_rows": 2067,
+    "slot_presence": {
+      "Pv": 192,
+      "Ad": 192,
+      "Ai": 192,
+      "Cc": 192,
+      "Ca": 192,
+      "Lj": 192,
+      "Mt": 192,
+      "Vr": 192,
+      "Gm1": 190,
+      "Gm2": 181,
+      "Pp": 107
+    }
+  }
+}

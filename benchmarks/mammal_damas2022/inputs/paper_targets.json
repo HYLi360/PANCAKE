@@ -1,0 +1,492 @@
+{
+  "paper": {
+    "citation": "Damas et al. (2022) PNAS 119(40):e2209139119",
+    "doi": "10.1073/pnas.2209139119",
+    "pmc": "PMC9550189",
+    "n_extant_mammals": 32,
+    "n_outgroups": 2,
+    "n_reconstructed_ancestors": 16,
+    "sf_resolution_bp": 300000
+  },
+  "nodes_table_s1": {
+    "aMAM": {
+      "name": "Mammalia",
+      "mya": 177,
+      "human_racfs": 74,
+      "human_chrs": 20,
+      "human_chr_label": "19+X",
+      "cattle_racfs": 41,
+      "cattle_chrs": 18,
+      "sloth_racfs": 64,
+      "sloth_chrs": 20
+    },
+    "aTHE": {
+      "name": "Theria",
+      "mya": 159,
+      "human_racfs": 63,
+      "human_chrs": 18,
+      "human_chr_label": "17+X",
+      "cattle_racfs": 39,
+      "cattle_chrs": 18,
+      "sloth_racfs": 60,
+      "sloth_chrs": 18
+    },
+    "aEUT": {
+      "name": "Eutheria",
+      "mya": 106,
+      "human_racfs": 26,
+      "human_chrs": 20,
+      "human_chr_label": "19+X",
+      "cattle_racfs": 32,
+      "cattle_chrs": 20,
+      "sloth_racfs": 25,
+      "sloth_chrs": 20
+    },
+    "aBOR": {
+      "name": "Boreoeutheria",
+      "mya": 97,
+      "human_racfs": 29,
+      "human_chrs": 23,
+      "human_chr_label": "22+X",
+      "cattle_racfs": 28,
+      "cattle_chrs": 23
+    },
+    "aEUA": {
+      "name": "Euarchontoglires",
+      "mya": 90,
+      "human_racfs": 31,
+      "human_chrs": 24,
+      "human_chr_label": "23+X"
+    },
+    "aEUC": {
+      "name": "Euarchonta",
+      "mya": 82,
+      "human_racfs": 35,
+      "human_chrs": 23,
+      "human_chr_label": "22+X"
+    },
+    "aPMT": {
+      "name": "Primatomorpha",
+      "mya": 76,
+      "human_racfs": 48,
+      "human_chrs": 24,
+      "human_chr_label": "23+X"
+    },
+    "aPRT": {
+      "name": "Primata (Hominidae)",
+      "mya": 7,
+      "human_racfs": 56,
+      "human_chrs": 24,
+      "human_chr_label": "23+X"
+    },
+    "aLAU": {
+      "name": "Laurasiatheria",
+      "mya": 90,
+      "cattle_racfs": 30,
+      "cattle_chrs": 24,
+      "cattle_chr_label": "23+X"
+    },
+    "aSCR": {
+      "name": "Scrotifera",
+      "mya": 79,
+      "cattle_racfs": 29,
+      "cattle_chrs": 25,
+      "cattle_chr_label": "24+X"
+    },
+    "aFER": {
+      "name": "Fereungulata",
+      "mya": 78,
+      "cattle_racfs": 29,
+      "cattle_chrs": 24,
+      "cattle_chr_label": "23+X"
+    },
+    "aCET": {
+      "name": "Cetartiodactyla",
+      "mya": 62,
+      "cattle_racfs": 37,
+      "cattle_chrs": 25,
+      "cattle_chr_label": "24+X"
+    },
+    "aCRU": {
+      "name": "Cetruminantia",
+      "mya": 56,
+      "cattle_racfs": 46,
+      "cattle_chrs": 25,
+      "cattle_chr_label": "24+X"
+    },
+    "aRUM": {
+      "name": "Ruminantia (bovids)",
+      "mya": 25,
+      "cattle_racfs": 35,
+      "cattle_chrs": 30,
+      "cattle_chr_label": "29+X"
+    },
+    "aATL": {
+      "name": "Atlantogenata",
+      "mya": 101,
+      "sloth_racfs": 27,
+      "sloth_chrs": 20,
+      "sloth_chr_label": "19+X"
+    },
+    "aXEN": {
+      "name": "Xenarthra",
+      "mya": 66,
+      "sloth_racfs": 54,
+      "sloth_chrs": 25,
+      "sloth_chr_label": "24+X"
+    }
+  },
+  "branches_table_s6": {
+    "human_lineage": [
+      {
+        "branch": "aMAM->aTHE",
+        "my": 18,
+        "ebrs": 72,
+        "rate": 3.93,
+        "sig": "high"
+      },
+      {
+        "branch": "aTHE->aEUT",
+        "my": 53,
+        "ebrs": 102,
+        "rate": 1.92,
+        "sig": "ns",
+        "note": "highest interchromosomal rearrangements (n=30)"
+      },
+      {
+        "branch": "aEUT->aBOR",
+        "my": 9,
+        "ebrs": 1,
+        "rate": 0.11,
+        "sig": "low"
+      },
+      {
+        "branch": "aBOR->aEUA",
+        "my": 7,
+        "ebrs": 7,
+        "rate": 1.05,
+        "sig": "ns"
+      },
+      {
+        "branch": "aEUA->aEUC",
+        "my": 8,
+        "ebrs": 6,
+        "rate": 0.78,
+        "sig": "ns"
+      },
+      {
+        "branch": "aEUC->aPMT",
+        "my": 6,
+        "ebrs": 16,
+        "rate": 2.5,
+        "sig": "ns"
+      },
+      {
+        "branch": "aPMT->aPRT",
+        "my": 69,
+        "ebrs": 97,
+        "rate": 1.4,
+        "sig": "ns"
+      },
+      {
+        "branch": "aPRT->Homo_sapiens",
+        "my": 7,
+        "ebrs": 22,
+        "rate": 3.31,
+        "sig": "high"
+      }
+    ],
+    "cattle_lineage": [
+      {
+        "branch": "aMAM->aTHE",
+        "my": 18,
+        "ebrs": 7,
+        "rate": 0.38
+      },
+      {
+        "branch": "aTHE->aEUT",
+        "my": 53,
+        "ebrs": 57,
+        "rate": 1.07
+      },
+      {
+        "branch": "aEUT->aBOR",
+        "my": 9,
+        "ebrs": 1,
+        "rate": 0.11,
+        "sig": "low"
+      },
+      {
+        "branch": "aBOR->aLAU",
+        "my": 7,
+        "ebrs": 5,
+        "rate": 0.7
+      },
+      {
+        "branch": "aLAU->aSCR",
+        "my": 11,
+        "ebrs": 7,
+        "rate": 0.65
+      },
+      {
+        "branch": "aSCR->aFER",
+        "my": 1,
+        "ebrs": 1,
+        "rate": 1.29
+      },
+      {
+        "branch": "aFER->aCET",
+        "my": 16,
+        "ebrs": 35,
+        "rate": 2.22
+      },
+      {
+        "branch": "aCET->aCRU",
+        "my": 6,
+        "ebrs": 23,
+        "rate": 3.83,
+        "sig": "high"
+      },
+      {
+        "branch": "aCRU->aRUM",
+        "my": 31,
+        "ebrs": 112,
+        "rate": 3.57,
+        "sig": "high"
+      },
+      {
+        "branch": "aRUM->Bos_taurus",
+        "my": 25,
+        "ebrs": 9,
+        "rate": 0.37
+      }
+    ],
+    "sloth_lineage": [
+      {
+        "branch": "aMAM->aTHE",
+        "my": 18,
+        "ebrs": 69,
+        "rate": 3.76
+      },
+      {
+        "branch": "aTHE->aEUT",
+        "my": 53,
+        "ebrs": 98,
+        "rate": 1.84
+      },
+      {
+        "branch": "aEUT->aATL",
+        "my": 5,
+        "ebrs": 1,
+        "rate": 0.2
+      },
+      {
+        "branch": "aATL->aXEN",
+        "my": 35,
+        "ebrs": 32,
+        "rate": 0.92
+      },
+      {
+        "branch": "aXEN->Choloepus_didactylus",
+        "my": 66,
+        "ebrs": 62,
+        "rate": 0.94
+      }
+    ]
+  },
+  "table1_mam_orthology": {
+    "1": {
+      "hsa": "2q-3pq-11qt-13-15a-21-Xp",
+      "gga": [
+        "1",
+        "7",
+        "9",
+        "24"
+      ]
+    },
+    "2": {
+      "hsa": "5pq-6pt-8q-9pq-18",
+      "gga": [
+        "2",
+        "Z"
+      ]
+    },
+    "3": {
+      "hsa": "2p-4-6p-8p-20",
+      "gga": [
+        "3",
+        "4",
+        "20",
+        "22",
+        "Z"
+      ]
+    },
+    "4": {
+      "hsa": "1pq-6pq",
+      "gga": [
+        "1",
+        "3",
+        "8",
+        "21",
+        "23",
+        "25",
+        "26"
+      ]
+    },
+    "5": {
+      "hsa": "1q-3p-7pq-10p-12pq-22b",
+      "gga": [
+        "1",
+        "2"
+      ]
+    },
+    "6": {
+      "hsa": "14-15b",
+      "gga": [
+        "5",
+        "10"
+      ]
+    },
+    "7": {
+      "hsa": "10q",
+      "gga": [
+        "6"
+      ],
+      "single_gga": true
+    },
+    "8": {
+      "hsa": "11pq",
+      "gga": [
+        "5"
+      ],
+      "single_gga": true
+    },
+    "9": {
+      "hsa": "16q-19q",
+      "gga": [
+        "11"
+      ],
+      "single_gga": true
+    },
+    "10": {
+      "hsa": "7q-17pq",
+      "gga": [
+        "18",
+        "27"
+      ]
+    },
+    "11": {
+      "hsa": "3p-9q",
+      "gga": [
+        "12"
+      ],
+      "single_gga": true
+    },
+    "12": {
+      "hsa": "5qt",
+      "gga": [
+        "13"
+      ],
+      "single_gga": true
+    },
+    "13": {
+      "hsa": "1pt",
+      "gga": [
+        "21",
+        "23"
+      ]
+    },
+    "14": {
+      "hsa": "12qt-22a",
+      "gga": [
+        "15"
+      ],
+      "single_gga": true
+    },
+    "15": {
+      "hsa": "7pt-16p-17p",
+      "gga": [
+        "14"
+      ],
+      "single_gga": true
+    },
+    "16": {
+      "hsa": "9qt",
+      "gga": [
+        "17"
+      ],
+      "single_gga": true
+    },
+    "17": {
+      "hsa": "7q-17pq",
+      "gga": [
+        "19"
+      ],
+      "single_gga": true
+    },
+    "18": {
+      "hsa": "19p",
+      "gga": [
+        "28",
+        "30"
+      ]
+    },
+    "19": {
+      "hsa": "19qt",
+      "gga": [
+        "32"
+      ],
+      "single_gga": true
+    },
+    "X": {
+      "hsa": "Xpq",
+      "gga": [
+        "4"
+      ],
+      "single_gga": true
+    }
+  },
+  "table_s7_key_syntenies": {
+    "aMAM": [
+      "12-22",
+      "3-21",
+      "4-8",
+      "16-19",
+      "14-15",
+      "7-16",
+      "1-6",
+      "5-18",
+      "10-12-22",
+      "7-17"
+    ],
+    "aTHE": [
+      "12-22",
+      "3-21",
+      "4-8",
+      "16-19",
+      "14-15",
+      "7-16",
+      "1-6",
+      "5-18",
+      "10-12-22"
+    ],
+    "aEUT": [
+      "12-22",
+      "3-21",
+      "4-8",
+      "16-19",
+      "14-15",
+      "7-16",
+      "10-12-22"
+    ],
+    "aBOR": [
+      "12-22",
+      "3-21",
+      "4-8",
+      "16-19",
+      "14-15",
+      "7-16",
+      "10-12-22"
+    ]
+  }
+}

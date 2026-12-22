@@ -1,0 +1,120 @@
+{
+  "rubric_version": "legume_ren2019_v1.0",
+  "benchmark": "legume_ren2019",
+  "primary_reference": {
+    "citation": "Ren, L., Huang, W., & Cannon, S. B. (2019). Reconstruction of ancestral genome reveals chromosome evolution history for selected legume species. New Phytologist 223(4):2090-2103.",
+    "doi": "10.1111/nph.15770"
+  },
+  "literature_revisions": [
+    {
+      "item": "solver_free_parsimony_certified_segments",
+      "action": "anchored_on_published_Table_S1_and_S2",
+      "reason": "Ren et al. (2019) did not publish per-marker ancestral CAR assignments from MLGO's forced n=9 closure. Multi-branch parsimony-certified directed adjacencies built strictly from published Table S1 (630 markers / 5,219 gene rows, never read by PANCAKE or AGORA) yield conflict-free certified segments across all 8 internal nodes A8-A1 (539-598 certified edges per node, 94.8%-98.6% marker coverage) without assuming MLGO's unpublished closures."
+    },
+    {
+      "item": "cajanus_cajan_v1_draft_exclusion_in_D1_1",
+      "action": "excluded_from_clean_diploid_purity",
+      "reason": "Cajanus cajan ICPL87119.gnm1 (Varshney et al. 2012) is an early short-read draft pseudomolecule assembly with extensive scaffold mis-joins (also visible in Ren et al. 2019 Fig. 6f); D1.1 scores the 7 chromosome-quality diploid legumes (Pv, Vr, Ad, Ai, Ca, Mt, Lj) while reporting 8-diploid purity with Cc as a diagnostic."
+    },
+    {
+      "item": "glycine_max_600_dcs_wgd_markers",
+      "action": "scored_in_D4_2_and_LGO_in_D5_2",
+      "reason": "600/630 Table S1 markers carry paired Gm1 and Gm2 homeologs on distinct Glycine max chromosomes (600/600 = 100%), providing an independent 2x DCS benchmark for the ~13 Mya Glycine-alpha WGD plus LGO (9g_no_glycine) taxon-drop stability."
+    },
+    {
+      "item": "diagnostic_zero_weight_items",
+      "action": "demoted_to_diagnostic",
+      "reason": "Bare MLGO n=9/10 CAR counts, pre-A8 ~58 Mya Papilionoid WGD (not resolvable into pre-WGD n=7 with single Rosaceae outgroup Prunus_persica), and 8-diploid purity including draft Cc are recorded as 0-weight diagnostics."
+    }
+  ],
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_nodes_10g": ["A8", "A7", "A6", "A5", "A4", "A3", "A2", "A1"],
+      "required_nodes_9g": ["A8", "A7", "A6", "A4", "A3", "A2", "A1"],
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "min_chromosomes_in_leaf_blocks": {
+        "Phaseolus_vulgaris": 10,
+        "Vigna_radiata": 10,
+        "Arachis_duranensis": 10,
+        "Arachis_ipaensis": 10,
+        "Cicer_arietinum": 8,
+        "Medicago_truncatula": 7,
+        "Lotus_japonicus": 6,
+        "Cajanus_cajan": 10,
+        "Glycine_max": 18
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_table_s1_marker_coverage": 0.50,
+      "strict_atoms_membership": true
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max": 20.0,
+      "subitems": {
+        "D1_1_clean7_diploid_block_purity_excluded_in_RI": 12.0,
+        "D1_2_three_clade_coassignment": 8.0
+      }
+    },
+    "D2_ancestral_partition": {
+      "max": 25.0,
+      "subitems": {
+        "D2_1_a8_certified_segments": 6.0,
+        "D2_2_millettioid_spine_A7_A6_A5": 6.0,
+        "D2_3_clade_ancestors_A4_A3_A2_A1": 6.0,
+        "D2_4_uncorroborated_false_merge_safety": 4.0,
+        "D2_5_table_s2_core192_cohesion": 3.0
+      }
+    },
+    "D3_adjacency_and_orientation": {
+      "max": 25.0,
+      "node_weights_10g": {
+        "A8": 0.25,
+        "A7": 0.15,
+        "A6": 0.15,
+        "A5": 0.15,
+        "A3": 0.15,
+        "A1": 0.15
+      },
+      "node_weights_9g": {
+        "A8": 0.25,
+        "A7": 0.15,
+        "A6": 0.15,
+        "A4": 0.15,
+        "A3": 0.15,
+        "A1": 0.15
+      },
+      "subitems": {
+        "D3_1_certified_adjacency_f1": 12.0,
+        "D3_2_orientation_fidelity": 5.0,
+        "D3_3_edge_safety": 8.0
+      }
+    },
+    "D4_wgd_dcs_and_panlegume_landmarks": {
+      "max": 20.0,
+      "subitems": {
+        "D4_1_glycine_wgd_specificity": 4.0,
+        "D4_2_glycine_600_dcs_homeologs": 8.0,
+        "D4_3_medicago_density_resilience_and_s2_landmarks": 8.0
+      }
+    },
+    "D5_cohesion_and_robustness": {
+      "max": 10.0,
+      "subitems": {
+        "D5_1_cohesion_and_car_band": 4.0,
+        "D5_2_lgo_glycine_drop_stability": 4.0,
+        "D5_3_determinism": 2.0
+      }
+    }
+  },
+  "common_comparison_v1": {
+    "excluded_subitems": ["D1_1_clean7_diploid_block_purity_excluded_in_RI"],
+    "max_common_points": 88.0,
+    "renormalize_to": 100.0
+  }
+}

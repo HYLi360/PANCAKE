@@ -1,0 +1,109 @@
+{
+  "rubric_version": "avian_damas2018_v1.0",
+  "benchmark": "avian_damas2018",
+  "primary_reference": {
+    "citation": "Damas J, Kim J, Farre M, Griffin DK, Larkin DM (2018). Reconstruction of avian ancestral karyotypes reveals differences in the evolutionary history of macro- and microchromosomes. Genome Biology 19:155.",
+    "doi": "10.1186/s13059-018-1544-8",
+    "pmcid": "PMC6173868",
+    "revisions_with_citations": [
+      {
+        "claim": "28 curated avian ancestral chromosomes (10 macro + 18 micro) vs modern ~39-40 avian karyotype including VGP microchromosomes",
+        "decision": "adopted_and_extended",
+        "rationale": "Damas et al. (2018) used the short-read zebra finch reference taeGut3.2.4, which lacked 11 GC-rich microchromosomes (chr16, 25, 29-37). Modern VGP long-read/T2T bird genomes (Rhie et al. 2021 Nature 592:737-746; Waters et al. 2021 PNAS 118:e2112494118; Huang et al. 2023 Nature 614:721-728) confirm these 11 microchromosomes are genuine ancestral avian/amniote chromosomes (2n~78-80). Therefore n=28 is NOT an upper CAR penalty; D4.1 evaluates the 28 Damas curated chromosomes, D4.2 rewards the 6 gene-rich VGP microchromosomes (25, 29, 30, 34, 35, 36), and D5.1 CAR band gives full credit across [26, 48].",
+        "citations": [
+          "Rhie et al. (2021) Nature 592:737-746",
+          "Waters et al. (2021) PNAS 118:e2112494118",
+          "Huang et al. (2023) Nature 614:721-728"
+        ]
+      },
+      {
+        "claim": "Zero-leakage RefSeq 1:1 standardized gene-symbol ortholog and syntenic marker reference",
+        "decision": "independent_ground_truth",
+        "rationale": "Instead of consuming DESCHRAMBLER output, we construct 12,639 strict 1:1 RefSeq gene-symbol orthologs and 740 conserved syntenic markers directly from RefSeq gene_maps (zero PANCAKE or AGORA leakage), yielding 607-646 multi-branch parsimony-certified directed adjacencies across AVI, NEO, NEA, EUF, PSI, and PAR."
+      },
+      {
+        "claim": "AVI1 -> chr1 + chr1A fission at TEL -> EUF (sole interchromosomal event along AVI->zebra finch backbone)",
+        "decision": "adopted",
+        "rationale": "Evaluated directly across pre-EUF nodes (AVI, NEO, NEA, TEL: chr1+chr1A unified) vs post-EUF nodes (EUF, PSI, PAR: chr1 and chr1A disjoint), together with Gallus chr4+4A separation, Meleagris AVI2 unity, Falco/Melopsittacus ancestral separation, and AVI17/19/22 92-MY microchromosome conservation."
+      }
+    ]
+  },
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_nodes_by_panel": {
+        "full": ["AVI", "NEO", "NEA", "EUF", "PSI", "PAR"],
+        "chrom_only": ["AVI", "NEO", "NEA", "EUF", "PSI", "PAR"],
+        "high_scaffold": ["AVI", "NEO", "NEA", "TAE", "TEL"],
+        "damas70": ["AVI", "NEO", "TAG", "TAE", "TEL"]
+      },
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "expected_min_chrom_birds": {
+        "Struthio_camelus": 26,
+        "Gallus_gallus": 26,
+        "Meleagris_gallopavo": 26,
+        "Anas_platyrhynchos": 26,
+        "Columba_livia": 26,
+        "Falco_peregrinus": 18,
+        "Melopsittacus_undulatus": 20,
+        "Ficedula_albicollis": 26,
+        "Taeniopygia_guttata": 28
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_refseq_ortholog_coverage_avi": 0.50
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max_points": 20.0,
+      "D1_1_chrom_bird_block_purity": {
+        "points": 12.0,
+        "excluded_in_RI_100": true,
+        "scale_range": [0.80, 0.99]
+      },
+      "D1_2_three_clade_coassignment": {
+        "points": 8.0,
+        "clades": ["Palaeognathae", "Galloanserae", "Neoaves"]
+      }
+    },
+    "D2_ancestral_partition": {
+      "max_points": 25.0,
+      "D2_1_avi_basal_partition": 8.0,
+      "D2_2_early_backbone_NEO_NEA": 6.0,
+      "D2_3_crown_post_fission_EUF_PSI_PAR": 6.0,
+      "D2_4_inter_chromosome_false_merge_safety": 5.0
+    },
+    "D3_adjacency_and_orientation": {
+      "max_points": 25.0,
+      "resolution_independent_marker_order": true,
+      "D3_1_certified_adjacency_f1": 12.0,
+      "D3_2_orientation_fidelity": 5.0,
+      "D3_3_edge_safety": 8.0
+    },
+    "D4_microchromosomes_and_avian_landmarks": {
+      "max_points": 20.0,
+      "D4_1_damas28_macro_and_micro_retention": 8.0,
+      "D4_2_vgp6_modern_microchromosomes": 3.0,
+      "D4_3_key_damas2018_landmarks": 9.0
+    },
+    "D5_cohesion_and_robustness": {
+      "max_points": 10.0,
+      "D5_1_substantial_car_cohesion_and_band": {
+        "points": 4.0,
+        "car_band_full_credit": [26, 48]
+      },
+      "D5_2_scaffold_drop_stability_full_vs_chrom": 4.0,
+      "D5_3_determinism": 2.0
+    }
+  },
+  "common_comparison_v1": {
+    "metric": "RI_100",
+    "excluded_submetrics": ["D1_1_chrom_bird_block_purity"],
+    "max_evaluable_full": 88.0,
+    "max_evaluable_chrom_only": 84.0
+  }
+}

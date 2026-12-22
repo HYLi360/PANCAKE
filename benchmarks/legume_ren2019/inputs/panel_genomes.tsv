@@ -1,0 +1,11 @@
+label	short	source	version	n_chr	n_genes	bed	protein
+Arachis_duranensis	Ad	LegumeInfo	V14167.gnm1.ann1.cxSM	10	35936	data/_cache/legume_ren2019/beds/Arachis_duranensis.bed	data/_cache/legume_ren2019/proteins/Arachis_duranensis.faa
+Arachis_ipaensis	Ai	LegumeInfo	K30076.gnm1.ann1.J37m	10	41679	data/_cache/legume_ren2019/beds/Arachis_ipaensis.bed	data/_cache/legume_ren2019/proteins/Arachis_ipaensis.faa
+Cajanus_cajan	Cc	LegumeInfo	ICPL87119.gnm1.ann1.Y27M	11	19745	data/_cache/legume_ren2019/beds/Cajanus_cajan.bed	data/_cache/legume_ren2019/proteins/Cajanus_cajan.faa
+Cicer_arietinum	Ca	LegumeInfo	CDCFrontier.gnm1.ann1.nRhs	8	23550	data/_cache/legume_ren2019/beds/Cicer_arietinum.bed	data/_cache/legume_ren2019/proteins/Cicer_arietinum.faa
+Glycine_max	Gm	LegumeInfo	Wm82.gnm2.ann1.RVB6	20	54913	data/_cache/legume_ren2019/beds/Glycine_max.bed	data/_cache/legume_ren2019/proteins/Glycine_max.faa
+Lotus_japonicus	Lj	LegumeInfo	MG20.gnm3.ann1.WF9B	6	23954	data/_cache/legume_ren2019/beds/Lotus_japonicus.bed	data/_cache/legume_ren2019/proteins/Lotus_japonicus.faa
+Medicago_truncatula	Mt	LegumeInfo	A17_HM341.gnm4.ann2.G3ZY	8	47899	data/_cache/legume_ren2019/beds/Medicago_truncatula.bed	data/_cache/legume_ren2019/proteins/Medicago_truncatula.faa
+Phaseolus_vulgaris	Pv	LegumeInfo	G19833.gnm2.ann1.PB8d	11	26813	data/_cache/legume_ren2019/beds/Phaseolus_vulgaris.bed	data/_cache/legume_ren2019/proteins/Phaseolus_vulgaris.faa
+Prunus_persica	Pp	Phytozome	Ppersica_298_v2.1	8	26600	data/_cache/legume_ren2019/beds/Prunus_persica.bed	data/_cache/legume_ren2019/proteins/Prunus_persica.faa
+Vigna_radiata	Vr	LegumeInfo	VC1973A.gnm6.ann1.M1Qs	11	18378	data/_cache/legume_ren2019/beds/Vigna_radiata.bed	data/_cache/legume_ren2019/proteins/Vigna_radiata.faa

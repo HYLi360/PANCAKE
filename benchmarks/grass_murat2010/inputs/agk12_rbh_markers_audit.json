@@ -1,0 +1,30 @@
+{
+  "zero_leakage_unfiltered": true,
+  "n_3way_rbh_all": 14557,
+  "n_3way_rbh_agk12_consistent": 12563,
+  "agk12_triplet_consistency_rate": 0.863,
+  "n_markers_total": 509,
+  "n_markers_canonical_agk12": 507,
+  "n_markers_bgc_a11_a12": 2,
+  "n_markers_other_unknown": 0,
+  "n_marker_genes": 11219,
+  "n_markers_with_zm1": 435,
+  "n_markers_with_zm2_dcs": 215,
+  "zm_slot_revised_agk12_orthology_rate": 0.9923,
+  "n_markers_with_ac": 371,
+  "markers_per_agk12": {
+    "A1": 69,
+    "A2": 64,
+    "A3": 55,
+    "A4": 45,
+    "A5": 42,
+    "A6": 44,
+    "A7": 51,
+    "A8": 45,
+    "A9": 22,
+    "A10": 22,
+    "A11": 24,
+    "A12": 24,
+    "unknown_bgc_a11_a12": 2
+  }
+}

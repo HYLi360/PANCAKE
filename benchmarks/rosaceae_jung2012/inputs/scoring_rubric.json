@@ -1,0 +1,216 @@
+{
+  "rubric_version": "rosaceae_jung2012_v1.0",
+  "benchmark": "rosaceae_jung2012",
+  "scope": "Pipeline-agnostic scoring rubric for Rosaceae ancestral karyotype reconstruction (Rosaceae crown node on ((Fve,(Ppe,Mdo)),Vvi)).",
+  "provenance": {
+    "primary_paper": {
+      "citation": "Jung S, Cestaro A, Troggio M, Main D, Zheng P, Cho I, et al. (2012). Whole genome comparisons of Fragaria, Prunus and Malus reveal different modes of evolution between Rosaceous subfamilies. BMC Genomics 13:129.",
+      "doi": "10.1186/1471-2164-13-129",
+      "pmcid": "PMC3368713"
+    },
+    "revisions_and_refutations": [
+      {
+        "item": "ARK6 (merger of Jung A6=[6c] and A8=[7a,7b]) and separation of ARK2 (Jung A1[1c]) from ARK9 (Jung A1[8,a,8b])",
+        "action": "adopted_and_revised",
+        "reason": "Jung et al. (2012) Fig. 4 splits 1c off A1 prior to the Malus WGD, leaving 10 pre-WGD chromosomes (M1, M9, 1c, A2-A8) in contradiction with their text claiming n=9 (M1, M9, A2-A8) and 4 fissions + 3 fusions on A1+A9. Chromosome-level sequencing of Gillenia trifoliata (x=9, unduplicated sister of Maleae) directly showed that G. trifoliata Chr05 corresponds end-to-end to Malus Chr12/04/14 (merging Jung A6+A8 into a single ancestral chromosome) and G. trifoliata Chr04 corresponds to Malus Chr13/16, restoring a self-consistent n=9 ancestral karyotype.",
+        "references": [
+          "Ireland HS, Wu C, Deng CH, et al. (2021). The Gillenia trifoliata genome reveals dynamics correlated with growth and reproduction in Rosaceae. Horticulture Research 8:233. doi:10.1038/s41438-021-00662-4 (PMC8644841)",
+          "Illa E, Sargent DJ, Lopez Girona E, et al. (2011). Comparative analysis of rosaceous genomes and the reconstruction of a putative ancestral genome for the family. BMC Evolutionary Biology 11:9. doi:10.1186/1471-2148-11-9"
+        ]
+      },
+      {
+        "item": "Table S1 Fve and Ppe physical coordinates",
+        "action": "replaced_with_independent_rbh",
+        "reason": "Jung et al. (2012) used beta FvH4 pseudochromosomes for F. vesca and v1.0 scaffolds for P. persica, whereas RefSeq GCF_000184155.1 (FraVesHawaii_1.0 / v1.1) and GCF_000346465.2 (NCBIv2) have different pseudomolecule lengths and scaffold orders (Table S1 max stops exceed RefSeq lengths on 5/7 Fve LGs and 2/8 Ppe chromosomes). Only Mdo (MalDomGD1.0) matches Table S1 coordinates exactly. Cross-species evaluation therefore uses independent zero-leakage RefSeq 1:1/1:1:2 RBH markers instead of raw Table S1 Fve coordinates.",
+        "references": [
+          "Darwish O, Shahan R, Liu Z, Slovin JP, Alkharouf NW (2015). Re-annotation of the woodland strawberry (Fragaria vesca) genome. BMC Genomics 16:29. doi:10.1186/s12864-015-1221-1",
+          "Verde I, Jenkins J, Dondini L, et al. (2017). The Peach v2.0 release: high-resolution linkage mapping and improvement for genome sequence assembly. BMC Genomics 18:225. doi:10.1186/s12864-017-3606-9"
+        ]
+      },
+      {
+        "item": "Table S1 1,399 ORs contain 170 non-canonical gamma-paralog/misassembled Malus pairs",
+        "action": "filtered_to_565_canonical_wgd_pairs",
+        "reason": "Among 735 Malus OR pairs sharing overlapping Ppe+Fve intervals in Table S1, 565 map to canonical Pyreae WGD homeologous chromosome pairs (1-7, 2-7, 2-15, 3-11, 4-12, 5-10, 6-14, 8-15, 9-17, 13-16, 12-14) while 170 map to non-homeologous chromosome pairs reflecting older core-eudicot gamma paralogs or MalDomGD1.0 scaffolding errors.",
+        "references": [
+          "Daccord N, Celton JM, Linsmith G, et al. (2017). High-quality de novo assembly of the apple genome and methylome dynamics of early fruit development. Nature Genetics 49:1099-1106. doi:10.1038/ng.3886"
+        ]
+      },
+      {
+        "item": "Table 4 absolute break counts (Fve=127, Ppe=91, Mdo=158) and elevated Fragaria rearrangement rate",
+        "action": "demoted_to_diagnostic_zero_weight",
+        "reason": "PacBio + Bionano v4.0 assembly of F. vesca and doubled-haploid GDDH13 assembly of M. domestica showed extensive scaffolding and orientation errors in the 2010-2011 short-read draft assemblies (especially Fve LG4/LG5), inflating Table 4 break counts.",
+        "references": [
+          "Edger PP, VanBuren R, Colle M, et al. (2018). Single-molecule sequencing and optical mapping yields an improved genome of woodland strawberry (Fragaria vesca) with chromosome-scale contiguity. GigaScience 7:gix124. doi:10.1093/gigascience/gix124",
+          "Daccord N, et al. (2017). Nature Genetics 49:1099-1106."
+        ]
+      },
+      {
+        "item": "Bare n_cars=49, bare root_n=9, and Figure 4 manual event counts",
+        "action": "demoted_to_diagnostic_or_soft_range",
+        "reason": "MGRA ran without Malus and its 49 CAR gene memberships were never published; n=9 was assembled manually from top-24 CARs; bare n=9 rewards degenerate low-coverage collapses (e.g. k120_d05_m120 gets n=8 at 7.8% coverage) and violates Hard Rule #7 (do not force closure). Manual fission/fusion counts are non-identifiable across equivalent parsimony histories and contain the Fig. 4 pre-WGD Malus arithmetic contradiction.",
+        "references": [
+          "Jung S, et al. (2012). BMC Genomics 13:129 (PMC3368713)",
+          "PANCAKE ARCHITECTURE.md §4 and §6"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "description": "Hard validity gates. Failing any gate marks status='INVALID' and caps ranking eligibility.",
+    "checks": {
+      "G1_graph_invariants": {
+        "require_no_duplicates": true,
+        "require_zero_state_view_mismatch": true,
+        "require_directed_valid_when_directed": true
+      },
+      "G2_extant_chromosome_completeness": {
+        "expected_leaf_chromosomes": {
+          "Fve": 7,
+          "Ppe": 8,
+          "Mdo": 17
+        }
+      },
+      "G3_min_anchor_coverage": {
+        "min_three_genus_marker_coverage": 0.50,
+        "description": "At least 50% of the 766 independent collinear markers must be placed in Rosaceae root across all three Rosaceae genera (Fve, Ppe, Mdo) via actual block-gene membership (no gapped span interpolation)."
+      }
+    }
+  },
+  "coverage_coupling": {
+    "formula": "g(C, C_ref) = min(1.0, C / C_ref)",
+    "default_c_ref": 0.80
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "weight": 20.0,
+      "items": {
+        "D1_1_diploid_block_purity": {
+          "weight": 12.0,
+          "species": ["Fve", "Ppe"],
+          "c_ref": 0.80,
+          "formula": "12 * g(C_marker, 0.80) * (0.7 * weighted_block_purity_ingroup + 0.3 * clean_block_rate_ge80); outgroup Vvi is excluded from ingroup Rosaceae block purity because ~100 Mya Vitales rearrangements legitimately span multiple Vvi chromosomes per Rosaceae macroblock."
+        },
+        "D1_2_cross_genus_ortholog_coassignment": {
+          "weight": 8.0,
+          "c_ref": 0.75,
+          "formula": "8 * g(C_3genus_marker, 0.75) * same_car_rate_fve_ppe_mdo_markers"
+        }
+      }
+    },
+    "D2_ancestral_partition": {
+      "weight": 25.0,
+      "items": {
+        "D2_1_ark9_curated_clustering": {
+          "weight": 15.0,
+          "c_ref": 0.80,
+          "formula": "15 * g(C_ark9, 0.80) * (0.50 * max(0, ARI) + 0.25 * homogeneity + 0.25 * completeness)"
+        },
+        "D2_2_certified_segments_clustering": {
+          "weight": 10.0,
+          "c_ref": 0.75,
+          "formula": "10 * g(C_cert, 0.75) * (0.60 * v_measure + 0.40 * reference_cohesion)"
+        }
+      }
+    },
+    "D3_adjacency_and_orientation": {
+      "weight": 25.0,
+      "undirected_f1_cap": 0.60,
+      "items": {
+        "D3_1_certified_adjacency_f1": {
+          "weight": 12.0,
+          "c_ref": 0.75,
+          "formula": "12 * g(C_cert_inter, 0.75) * signed_f1 (or 0.60 * unsigned_f1 if undirected)"
+        },
+        "D3_2_within_block_orientation_fidelity": {
+          "weight": 5.0,
+          "c_ref": 0.75,
+          "formula": "5 * g(C_ori, 0.75) * within_block_ori_fidelity (0 if undirected)"
+        },
+        "D3_3_model_edge_safety": {
+          "weight": 8.0,
+          "formula": "8 * (1 - n_chimeric_cross_ark9 / max(1, n_model_edges)) when n_model_edges > 0 else 0"
+        }
+      }
+    },
+    "D4_polyploidy_and_landmarks": {
+      "weight": 20.0,
+      "items": {
+        "D4_1_wgd_branch_detection": {
+          "weight": 5.0,
+          "target_branch": "Spiraeoideae->Mdo",
+          "non_wgd_branches": [
+            "Rosaceae->Fve",
+            "Rosaceae->Spiraeoideae",
+            "Spiraeoideae->Ppe"
+          ],
+          "formula": "3.0 if target_branch has_wgd else 0.0 + max(0.0, 2.0 - 1.0 * n_false_positive_wgd)"
+        },
+        "D4_2_malus_wgd_dcs_consistency": {
+          "weight": 8.0,
+          "c_ref_rbh_479": 0.75,
+          "c_ref_s1_565": 0.50,
+          "formula": "4 * g(C_rbh_479, 0.75) * acc_rbh_479 + 4 * g(C_s1_565, 0.50) * acc_s1_565"
+        },
+        "D4_3_evolutionary_landmarks": {
+          "weight": 7.0,
+          "subitems": {
+            "pp01_fusion_separation": 2.5,
+            "four_conserved_chromosomes_cohesion": 2.5,
+            "pre_wgd_mc5_10_mc3_11_pair_symmetry": 2.0
+          }
+        }
+      }
+    },
+    "D5_cohesion_and_robustness": {
+      "weight": 10.0,
+      "items": {
+        "D5_1_cohesion_and_car_band": {
+          "weight": 6.0,
+          "major_car_min_share": 0.02,
+          "ideal_car_band": [8, 12],
+          "formula": "4.0 * major_anchor_share + 2.0 * car_band_score(n_car)"
+        },
+        "D5_2_leave_malus_out_stability_and_determinism": {
+          "weight": 4.0,
+          "formula": "3.0 * max(0, leave_malus_out_ari) + 1.0 * determinism_pass (if 3-genome run unavailable, marks unknown and scales/reports explicitly)"
+        }
+      }
+    }
+  },
+  "common_comparison_v1": {
+    "primary_score": "RI_100",
+    "bundle_contract": {
+      "files": [
+        "leaf_blocks.tsv",
+        "ancestral_karyotype.json",
+        "branch_wgd.tsv",
+        "atoms.tsv"
+      ],
+      "gene_membership": "atoms.tsv explicitly maps atom_id -> block_id -> literal (genome, gene_id) rows; repeated atom_id rows are preserved because each may carry different species members; no gapped-span interpolation",
+      "coordinates": "1-based gene_order inclusive intervals; ancestral JSON declares coordinate_system, gene_order_base and interval_convention"
+    },
+    "D1_native_block_purity": {
+      "action": "exclude_D1_1_from_primary_score_keep_as_diagnostic",
+      "reason": "Singleton ancestral genes have trivially perfect within-block chromosome purity, so native block purity is resolution-dependent.",
+      "formula": "RI_100 = 100 * (total_raw - D1_1) / (max_evaluable - 12)"
+    },
+    "D3_marker_order": {
+      "action": "replace_native_block_D3_for_all_common_runs",
+      "formula": "Locate independent markers by (atom_rank, canonical_column_rank), applying each atom's local orientation and then the containing block/CAR orientation; derive marker orientation from Ppe gene ranks with multi-atom physical-block orientation fallback; exact-position ties form ambiguous groups and never generate marker_id-ordered edges; blend consecutive signed marker-adjacency F1 with end-to-end relative-order recall, then score orientation fidelity and ARK9 cross-chromosome edge safety.",
+      "undirected_cap": 0.60
+    },
+    "input_independence": {
+      "required_for_formal_comparison": "Orthology inference must be independent of the 766-marker RBH reference builder; ancestral labels and reference marker membership must never be supplied to the reconstructor.",
+      "diagnostic_class": "RBH_reference_matched runs measure input consistency and are excluded from the formal external-tool ranking.",
+      "wgd_provenance": "Record whether branch WGD calls are inferred or copied from protocol ploidy input; AGORA receives the same protocol annotation but does not call WGD itself."
+    }
+  },
+  "diagnostics_zero_weight": [
+    "root_n_vs_9",
+    "catalog_blocks_vs_49",
+    "jung2012_fig4_raw_clustering",
+    "table4_break_density_spearman",
+    "deprecated_fve_mdo_s1_coord_agreement",
+    "legacy_a2a041b_regression_ari"
+  ]
+}

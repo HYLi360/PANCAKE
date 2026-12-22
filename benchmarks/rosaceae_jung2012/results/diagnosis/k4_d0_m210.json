@@ -1,0 +1,252 @@
+{
+  "label": "k4_d0_m210",
+  "run_dir": "data/_cache/rosaceae_jung2012/multigenome_k4_d0",
+  "n_atoms": 3404,
+  "signature": {
+    "ref_genomes": [
+      "Fve",
+      "Ppe",
+      "Vvi"
+    ],
+    "atoms_with_ref_support": 786,
+    "signatures_total": 133,
+    "full_signatures_unthresholded": 77,
+    "partial_signatures": 56,
+    "partial_missing_patterns": {
+      "Fve": 26,
+      "Ppe": 11,
+      "Vvi": 19
+    },
+    "full_weight_distribution": {
+      "n": 77,
+      "min": 19,
+      "q25": 50,
+      "median": 119,
+      "q75": 721,
+      "max": 1193
+    },
+    "per_threshold": {
+      "0": {
+        "full_signatures": 77,
+        "full_atoms": 573,
+        "full_ref_columns": 25953,
+        "partial_signatures_merged": 18,
+        "partial_atoms_merged": 38,
+        "partial_signatures_dropped": 38,
+        "partial_atoms_dropped": 175,
+        "distinct_signatures_after_partial": 115
+      },
+      "10": {
+        "full_signatures": 77,
+        "full_atoms": 573,
+        "full_ref_columns": 25953,
+        "partial_signatures_merged": 18,
+        "partial_atoms_merged": 38,
+        "partial_signatures_dropped": 38,
+        "partial_atoms_dropped": 175,
+        "distinct_signatures_after_partial": 115
+      },
+      "20": {
+        "full_signatures": 76,
+        "full_atoms": 572,
+        "full_ref_columns": 25934,
+        "partial_signatures_merged": 19,
+        "partial_atoms_merged": 43,
+        "partial_signatures_dropped": 37,
+        "partial_atoms_dropped": 170,
+        "distinct_signatures_after_partial": 113
+      },
+      "30": {
+        "full_signatures": 74,
+        "full_atoms": 570,
+        "full_ref_columns": 25884,
+        "partial_signatures_merged": 19,
+        "partial_atoms_merged": 43,
+        "partial_signatures_dropped": 37,
+        "partial_atoms_dropped": 170,
+        "distinct_signatures_after_partial": 111
+      },
+      "45": {
+        "full_signatures": 61,
+        "full_atoms": 554,
+        "full_ref_columns": 25400,
+        "partial_signatures_merged": 22,
+        "partial_atoms_merged": 52,
+        "partial_signatures_dropped": 34,
+        "partial_atoms_dropped": 161,
+        "distinct_signatures_after_partial": 95
+      },
+      "60": {
+        "full_signatures": 53,
+        "full_atoms": 540,
+        "full_ref_columns": 24985,
+        "partial_signatures_merged": 24,
+        "partial_atoms_merged": 58,
+        "partial_signatures_dropped": 32,
+        "partial_atoms_dropped": 155,
+        "distinct_signatures_after_partial": 85
+      },
+      "90": {
+        "full_signatures": 45,
+        "full_atoms": 525,
+        "full_ref_columns": 24404,
+        "partial_signatures_merged": 26,
+        "partial_atoms_merged": 63,
+        "partial_signatures_dropped": 30,
+        "partial_atoms_dropped": 150,
+        "distinct_signatures_after_partial": 75
+      },
+      "120": {
+        "full_signatures": 38,
+        "full_atoms": 507,
+        "full_ref_columns": 23667,
+        "partial_signatures_merged": 28,
+        "partial_atoms_merged": 76,
+        "partial_signatures_dropped": 28,
+        "partial_atoms_dropped": 137,
+        "distinct_signatures_after_partial": 66
+      },
+      "150": {
+        "full_signatures": 35,
+        "full_atoms": 499,
+        "full_ref_columns": 23263,
+        "partial_signatures_merged": 26,
+        "partial_atoms_merged": 72,
+        "partial_signatures_dropped": 30,
+        "partial_atoms_dropped": 141,
+        "distinct_signatures_after_partial": 65
+      },
+      "180": {
+        "full_signatures": 31,
+        "full_atoms": 489,
+        "full_ref_columns": 22611,
+        "partial_signatures_merged": 25,
+        "partial_atoms_merged": 70,
+        "partial_signatures_dropped": 31,
+        "partial_atoms_dropped": 143,
+        "distinct_signatures_after_partial": 62
+      },
+      "210": {
+        "full_signatures": 27,
+        "full_atoms": 468,
+        "full_ref_columns": 21853,
+        "partial_signatures_merged": 28,
+        "partial_atoms_merged": 84,
+        "partial_signatures_dropped": 28,
+        "partial_atoms_dropped": 129,
+        "distinct_signatures_after_partial": 55
+      },
+      "240": {
+        "full_signatures": 25,
+        "full_atoms": 459,
+        "full_ref_columns": 21389,
+        "partial_signatures_merged": 27,
+        "partial_atoms_merged": 82,
+        "partial_signatures_dropped": 29,
+        "partial_atoms_dropped": 131,
+        "distinct_signatures_after_partial": 54
+      },
+      "300": {
+        "full_signatures": 24,
+        "full_atoms": 454,
+        "full_ref_columns": 21132,
+        "partial_signatures_merged": 26,
+        "partial_atoms_merged": 82,
+        "partial_signatures_dropped": 30,
+        "partial_atoms_dropped": 131,
+        "distinct_signatures_after_partial": 54
+      }
+    }
+  },
+  "msu_map": {
+    "n_msus": 27,
+    "atoms_per_msu_histogram": {
+      "3": 1,
+      "7": 1,
+      "8": 3,
+      "13": 2,
+      "14": 1,
+      "17": 1,
+      "18": 2,
+      "20": 2,
+      "21": 2,
+      "22": 2,
+      "24": 1,
+      "25": 1,
+      "26": 1,
+      "27": 3,
+      "31": 1,
+      "32": 1,
+      "37": 1,
+      "43": 1
+    },
+    "ref_columns": {
+      "min": 237,
+      "median": 955,
+      "max": 1457
+    }
+  },
+  "nodes": {
+    "Rosaceae": {
+      "n_chromosomes": 9,
+      "msu_occurrences": 27,
+      "msu_distinct": 27,
+      "msu_order_runs": 27,
+      "block_runs": 27
+    },
+    "Fve": {
+      "n_chromosomes": 7,
+      "msu_occurrences": 27,
+      "msu_distinct": 27,
+      "msu_order_runs": 27,
+      "block_runs": 183
+    },
+    "Ppe": {
+      "n_chromosomes": 8,
+      "msu_occurrences": 27,
+      "msu_distinct": 27,
+      "msu_order_runs": 27,
+      "block_runs": 182
+    },
+    "Mdo": {
+      "n_chromosomes": 17,
+      "msu_occurrences": 48,
+      "msu_distinct": 23,
+      "msu_order_runs": 48,
+      "block_runs": 205
+    }
+  },
+  "summary": {
+    "root_n": 9,
+    "root_car_distinct": 27,
+    "s1_same_ancestral": 0.8033
+  },
+  "spatial_contiguity": null,
+  "ref_genome_selection": {
+    "all_genomes": [
+      "Fve",
+      "Mdo",
+      "Ppe",
+      "Vvi"
+    ],
+    "polyploid_excluded": [
+      "Mdo"
+    ],
+    "basal_outgroup_candidates": [
+      "Vvi"
+    ],
+    "eligible_outgroup_candidates": [
+      "Vvi"
+    ],
+    "excluded_outgroups": [],
+    "outgroup_columns_per_genome": 9778.0,
+    "ingroup_median_columns": 11613.0,
+    "min_fraction": 0.5,
+    "reason": "candidate_kept_above_threshold",
+    "ref_genomes": [
+      "Fve",
+      "Ppe",
+      "Vvi"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+include pancake/coll/_powercoll.pyx
+include pancake/ks/_ng86.pyx
+recursive-include pancake/report/templates *.html

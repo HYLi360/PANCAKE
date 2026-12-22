@@ -1,0 +1,283 @@
+{
+  "description": "T11.2 species-tree NNI topology perturbation and short-branch ILS sensitivity study.",
+  "panels": [
+    {
+      "benchmark": "marsupial_deakin2013",
+      "target_node": "Marsupialia",
+      "runs": [
+        {
+          "perturbation": "baseline_0nni",
+          "nni_distance": 0,
+          "category": "reference_topology",
+          "marsupialia_n_car": 10,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.832,
+          "marsupialia_ref_v_measure": 0.9234,
+          "marsupialia_ref_cohesion": 0.8282,
+          "secondary_clade_node": "Australidelphia",
+          "secondary_clade_ref_ari": 1.0,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 1.0,
+          "leaf_branch_event_jaccard": 1.0,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 5,
+          "n_adjacency_conflicts": 49
+        },
+        {
+          "perturbation": "ils_polytomy_australidelphia",
+          "nni_distance": 0,
+          "category": "short_branch_ILS_polytomy",
+          "marsupialia_n_car": 10,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.832,
+          "marsupialia_ref_v_measure": 0.9234,
+          "marsupialia_ref_cohesion": 0.8282,
+          "secondary_clade_node": "Australidelphia",
+          "secondary_clade_ref_ari": 1.0,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 0.9672,
+          "leaf_branch_event_jaccard": 0.9895,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 6,
+          "n_adjacency_conflicts": 49
+        },
+        {
+          "perturbation": "nni1_dgl_dasyuridae",
+          "nni_distance": 1,
+          "category": "short_branch_ILS_NNI",
+          "marsupialia_n_car": 10,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.832,
+          "marsupialia_ref_v_measure": 0.9234,
+          "marsupialia_ref_cohesion": 0.8282,
+          "secondary_clade_node": "Australidelphia",
+          "secondary_clade_ref_ari": 0.87,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 0.8629,
+          "leaf_branch_event_jaccard": 0.8119,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 6,
+          "n_adjacency_conflicts": 45
+        },
+        {
+          "perturbation": "nni1_dgl_diprotodontia",
+          "nni_distance": 1,
+          "category": "short_branch_ILS_NNI",
+          "marsupialia_n_car": 10,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.832,
+          "marsupialia_ref_v_measure": 0.9234,
+          "marsupialia_ref_cohesion": 0.8282,
+          "secondary_clade_node": "Australidelphia",
+          "secondary_clade_ref_ari": 1.0,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 0.9672,
+          "leaf_branch_event_jaccard": 0.9895,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 6,
+          "n_adjacency_conflicts": 49
+        },
+        {
+          "perturbation": "nni1_basal_dgl_ameridelphia",
+          "nni_distance": 1,
+          "category": "deep_crown_NNI",
+          "marsupialia_n_car": 10,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.8416,
+          "marsupialia_ref_v_measure": 0.9202,
+          "marsupialia_ref_cohesion": 0.8385,
+          "secondary_clade_node": "AmeriDgl",
+          "secondary_clade_ref_ari": 0.8931,
+          "stability_ari_vs_baseline": 0.8201,
+          "all_branch_event_jaccard": 0.7014,
+          "leaf_branch_event_jaccard": 0.7182,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 12,
+          "n_adjacency_conflicts": 36
+        },
+        {
+          "perturbation": "nni2_deep_plus_cross_clade",
+          "nni_distance": 2,
+          "category": "compound_2NNI",
+          "marsupialia_n_car": 11,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 0.8321,
+          "marsupialia_ref_v_measure": 0.9078,
+          "marsupialia_ref_cohesion": 0.811,
+          "secondary_clade_node": "AmeriDgl",
+          "secondary_clade_ref_ari": 0.9294,
+          "stability_ari_vs_baseline": 0.8051,
+          "all_branch_event_jaccard": 0.6061,
+          "leaf_branch_event_jaccard": 0.5168,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 8,
+          "n_adjacency_conflicts": 35
+        },
+        {
+          "perturbation": "nni3_severe_scrambled",
+          "nni_distance": 3,
+          "category": "severe_scrambled_control",
+          "marsupialia_n_car": 7,
+          "marsupialia_marker_coverage": 0.9209,
+          "marsupialia_ref_ari": 1.0,
+          "marsupialia_ref_v_measure": 1.0,
+          "marsupialia_ref_cohesion": 1.0,
+          "secondary_clade_node": "Australidelphia",
+          "secondary_clade_ref_ari": 1.0,
+          "stability_ari_vs_baseline": 0.832,
+          "all_branch_event_jaccard": 0.5647,
+          "leaf_branch_event_jaccard": 0.3333,
+          "n_false_positive_wgd": 0,
+          "n_ambiguous_branches": 7,
+          "n_adjacency_conflicts": 52
+        }
+      ]
+    },
+    {
+      "benchmark": "legume_ren2019",
+      "target_node": "A8",
+      "runs": [
+        {
+          "perturbation": "baseline_0nni",
+          "nni_distance": 0,
+          "category": "reference_topology",
+          "a8_n_car": 38,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.6804,
+          "a8_ref_v_measure": 0.8846,
+          "a8_ref_cohesion": 0.9159,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 1.0,
+          "leaf_branch_event_jaccard": 1.0,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 9,
+          "n_adjacency_conflicts": 80
+        },
+        {
+          "perturbation": "ils_polytomy_papilionoideae_a8",
+          "nni_distance": 0,
+          "category": "short_branch_ILS_polytomy",
+          "a8_n_car": 27,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.5343,
+          "a8_ref_v_measure": 0.8353,
+          "a8_ref_cohesion": 0.9589,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 0.7547,
+          "all_branch_event_jaccard": 0.7344,
+          "leaf_branch_event_jaccard": 0.8283,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 10,
+          "n_adjacency_conflicts": 71
+        },
+        {
+          "perturbation": "nni1_radiation_a1_with_a3",
+          "nni_distance": 1,
+          "category": "short_branch_ILS_NNI",
+          "a8_n_car": 29,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.5521,
+          "a8_ref_v_measure": 0.844,
+          "a8_ref_cohesion": 0.9589,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 0.7415,
+          "all_branch_event_jaccard": 0.7214,
+          "leaf_branch_event_jaccard": 0.8329,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 11,
+          "n_adjacency_conflicts": 73
+        },
+        {
+          "perturbation": "nni1_millettioid_cc_gm_swap",
+          "nni_distance": 1,
+          "category": "within_clade_NNI",
+          "a8_n_car": 38,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.6804,
+          "a8_ref_v_measure": 0.8846,
+          "a8_ref_cohesion": 0.9159,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 0.9187,
+          "leaf_branch_event_jaccard": 0.9529,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 6,
+          "n_adjacency_conflicts": 89
+        },
+        {
+          "perturbation": "nni1_hologalegina_lj_ca_swap",
+          "nni_distance": 1,
+          "category": "within_clade_NNI",
+          "a8_n_car": 37,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.6804,
+          "a8_ref_v_measure": 0.8846,
+          "a8_ref_cohesion": 0.9159,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 1.0,
+          "all_branch_event_jaccard": 0.7887,
+          "leaf_branch_event_jaccard": 0.8269,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 10,
+          "n_adjacency_conflicts": 78
+        },
+        {
+          "perturbation": "nni2_radiation_plus_millettioid",
+          "nni_distance": 2,
+          "category": "compound_2NNI",
+          "a8_n_car": 28,
+          "a8_marker_coverage": 0.8961,
+          "a8_ref_ari": 0.5678,
+          "a8_ref_v_measure": 0.8476,
+          "a8_ref_cohesion": 0.9682,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 0.7346,
+          "all_branch_event_jaccard": 0.6654,
+          "leaf_branch_event_jaccard": 0.7929,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 7,
+          "n_adjacency_conflicts": 80
+        },
+        {
+          "perturbation": "nni3_severe_scrambled",
+          "nni_distance": 3,
+          "category": "severe_scrambled_control",
+          "a8_n_car": 27,
+          "a8_marker_coverage": 0.8945,
+          "a8_ref_ari": 0.5885,
+          "a8_ref_v_measure": 0.8533,
+          "a8_ref_cohesion": 0.9532,
+          "table_s2_coverage": 0.9427,
+          "stability_ari_vs_baseline": 0.7602,
+          "all_branch_event_jaccard": 0.0523,
+          "leaf_branch_event_jaccard": 0.0621,
+          "glycine_wgd_detected": true,
+          "wgd_children": [
+            "Glycine_max"
+          ],
+          "n_ambiguous_branches": 7,
+          "n_adjacency_conflicts": 141
+        }
+      ]
+    }
+  ]
+}

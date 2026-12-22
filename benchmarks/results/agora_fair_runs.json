@@ -1,0 +1,209 @@
+[
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "relaxed_plants",
+    "panel": "4g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 30.3,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_plants_relaxed_4g/standard_export"
+  },
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "relaxed_plants",
+    "panel": "4g",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 25.2,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_plants_relaxed_4g_rep2/standard_export"
+  },
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "relaxed_plants",
+    "panel": "3g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 20.2,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_plants_relaxed_3g/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "relaxed_plants",
+    "panel": "4grass",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 30.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_plants_relaxed_4grass/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "relaxed_plants",
+    "panel": "4grass",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 30.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_plants_relaxed_4grass_rep2/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "relaxed_plants",
+    "panel": "5poales",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 35.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_plants_relaxed_5poales/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "relaxed_plants",
+    "panel": "3grass",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 20.2,
+    "export_dir": "grass_murat2010/results/scored/agora_of_plants_relaxed_3grass/standard_export"
+  },
+  {
+    "benchmark": "sunflower_ostevik2020",
+    "mode": "relaxed_plants",
+    "panel": "6g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 70.7,
+    "export_dir": "sunflower_ostevik2020/results/scored/agora_of_plants_relaxed_6g/standard_export"
+  },
+  {
+    "benchmark": "sunflower_ostevik2020",
+    "mode": "relaxed_plants",
+    "panel": "6g",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 70.7,
+    "export_dir": "sunflower_ostevik2020/results/scored/agora_of_plants_relaxed_6g_rep2/standard_export"
+  },
+  {
+    "benchmark": "sunflower_ostevik2020",
+    "mode": "relaxed_plants",
+    "panel": "5g_no_lactuca",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 55.5,
+    "export_dir": "sunflower_ostevik2020/results/scored/agora_of_plants_relaxed_5g_no_lactuca/standard_export"
+  },
+  {
+    "benchmark": "legume_ren2019",
+    "mode": "relaxed_plants",
+    "panel": "10g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 96.1,
+    "export_dir": "legume_ren2019/results/scored/agora_of_plants_relaxed_10g/standard_export"
+  },
+  {
+    "benchmark": "legume_ren2019",
+    "mode": "relaxed_plants",
+    "panel": "10g",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 96.3,
+    "export_dir": "legume_ren2019/results/scored/agora_of_plants_relaxed_10g_rep2/standard_export"
+  },
+  {
+    "benchmark": "legume_ren2019",
+    "mode": "relaxed_plants",
+    "panel": "9g_no_glycine",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 75.8,
+    "export_dir": "legume_ren2019/results/scored/agora_of_plants_relaxed_9g_no_glycine/standard_export"
+  },
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "nhx_trees",
+    "panel": "4g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 30.3,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_nhx_plants_4g/standard_export"
+  },
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "nhx_trees",
+    "panel": "4g",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 30.3,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_nhx_plants_4g_rep2/standard_export"
+  },
+  {
+    "benchmark": "rosaceae_jung2012",
+    "mode": "nhx_trees",
+    "panel": "3g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 20.2,
+    "export_dir": "rosaceae_jung2012/results/scored/agora_of_nhx_plants_3g/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "nhx_trees",
+    "panel": "4grass",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 35.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_nhx_plants_4grass/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "nhx_trees",
+    "panel": "4grass",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 35.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_nhx_plants_4grass_rep2/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "nhx_trees",
+    "panel": "5poales",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 40.4,
+    "export_dir": "grass_murat2010/results/scored/agora_of_nhx_plants_5poales/standard_export"
+  },
+  {
+    "benchmark": "grass_murat2010",
+    "mode": "nhx_trees",
+    "panel": "3grass",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 25.3,
+    "export_dir": "grass_murat2010/results/scored/agora_of_nhx_plants_3grass/standard_export"
+  },
+  {
+    "benchmark": "marsupial_deakin2013",
+    "mode": "nhx_trees",
+    "panel": "10g",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 65.7,
+    "export_dir": "marsupial_deakin2013/results/scored/agora_of_nhx_vertebrates_10g/standard_export"
+  },
+  {
+    "benchmark": "marsupial_deakin2013",
+    "mode": "nhx_trees",
+    "panel": "10g",
+    "replicate": 2,
+    "status": "ok",
+    "seconds": 65.8,
+    "export_dir": "marsupial_deakin2013/results/scored/agora_of_nhx_vertebrates_10g_rep2/standard_export"
+  },
+  {
+    "benchmark": "marsupial_deakin2013",
+    "mode": "nhx_trees",
+    "panel": "paper3",
+    "replicate": 1,
+    "status": "ok",
+    "seconds": 20.2,
+    "export_dir": "marsupial_deakin2013/results/scored/agora_of_nhx_vertebrates_paper3/standard_export"
+  }
+]

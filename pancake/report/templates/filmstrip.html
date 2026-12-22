@@ -1,0 +1,2809 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PANCAKE · Karyotype Evolution Filmstrip — Branch Intermediates</title>
+<style>
+  :root {
+    --bg: #f6f8fa;
+    --card: #ffffff;
+    --surface: #f7f8fa;
+    --surface-hover: #eef2f6;
+    --border: #d8dee4;
+    --border-strong: #b6c0ca;
+    --ink: #161b22;
+    --ink-2: #424a53;
+    --ink-3: #656d76;
+    --accent: #1d4f7a;
+    --accent-soft: #eaf2f8;
+    --rct: #6d28d9;
+    --rct-soft: #f3e8ff;
+    --inv: #c2410c;
+    --inv-soft: #fff4eb;
+    --eej: #0f766e;
+    --eej-soft: #ebfbf8;
+    --fis: #b91c1c;
+    --fis-soft: #fef2f2;
+    --fus: #15803d;
+    --fus-soft: #ecfdf3;
+    --wgd: #a16207;
+    --wgd-soft: #fefce8;
+    --loss: #475569;
+    --loss-soft: #f1f5f9;
+    --unknown: #d9d9d9;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-width: 1080px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .mono { font-family: var(--mono); }
+  .muted { color: var(--ink-3); }
+
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 20px;
+    background: #ffffff;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  .brand { font-weight: 700; font-size: 14px; white-space: nowrap; letter-spacing: -0.01em; }
+  .brand span { color: var(--ink-2); font-weight: 400; margin-left: 8px; }
+  .topbar-meta {
+    margin-left: auto;
+    color: var(--ink-2);
+    font-size: 11px;
+    font-family: var(--mono);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .shell {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 348px;
+    gap: 14px;
+    align-items: start;
+    max-width: 1760px;
+    margin: 0 auto;
+    padding: 14px 16px 24px;
+  }
+  .main-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+
+  .stage-card { padding: 11px 16px 10px; }
+  .stage-toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding-bottom: 9px;
+    margin-bottom: 9px;
+    border-bottom: 1px solid var(--border);
+  }
+  .stage-toolbar .toolbar-spacer { margin-left: auto; }
+  .stage-head {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .eyebrow {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+  }
+  h1 { margin: 2px 0 0; font-size: 18px; font-weight: 700; line-height: 1.25; }
+  h1 .arr { color: var(--ink-3); font-weight: 400; margin: 0 4px; }
+  h1 .title-meta {
+    margin-left: 10px;
+    color: var(--ink-3);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+  .ctl {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .ctl select {
+    height: 28px;
+    max-width: 440px;
+    padding: 0 7px;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background: #ffffff;
+    font: inherit;
+    font-size: 11.5px;
+    color: var(--ink);
+  }
+  #branch-select { width: 390px; }
+  #frame-select { width: 220px; }
+
+  .state-line {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 8px;
+    min-height: 26px;
+    font-size: 11.5px;
+  }
+  .node-chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    padding: 2px 9px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+  }
+  .node-chip .n { font-family: var(--mono); font-size: 10px; color: var(--ink-3); }
+  .state-line .arr { color: var(--ink-3); }
+
+  .ev-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 9px;
+    border: 1px solid;
+    border-radius: 12px;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .ev-pill.rct { border-color: #c4b5fd; background: var(--rct-soft); color: var(--rct); }
+  .ev-pill.translocation { border-color: #a5b4fc; background: #eef2ff; color: #4338ca; }
+  .ev-pill.nci { border-color: #6ee7b7; background: #ecfdf5; color: #047857; }
+  .ev-pill.excision { border-color: #fda4af; background: #fff1f2; color: #be123c; }
+  .ev-pill.gain { border-color: #7dd3fc; background: #f0f9ff; color: #0369a1; }
+  .ev-pill.inversion { border-color: #fdba74; background: var(--inv-soft); color: var(--inv); }
+  .ev-pill.eej { border-color: #99f6e4; background: var(--eej-soft); color: var(--eej); }
+  .ev-pill.fission { border-color: #fca5a5; background: var(--fis-soft); color: var(--fis); }
+  .ev-pill.fusion { border-color: #86efac; background: var(--fus-soft); color: var(--fus); }
+  .ev-pill.wgd { border-color: #fde047; background: var(--wgd-soft); color: var(--wgd); }
+  .ev-pill.loss { border-color: #cbd5e1; background: var(--loss-soft); color: var(--loss); }
+  .ev-pill.reconcile { border-color: #c9d9e7; background: var(--accent-soft); color: var(--accent); }
+  .ev-pill.conserved { border-color: #bbf7d0; background: #f0fdf4; color: #166534; }
+
+  .phase-pill {
+    padding: 2px 8px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #ffffff;
+    color: var(--ink-2);
+    font-family: var(--mono);
+    font-size: 10px;
+  }
+
+  .stage {
+    margin: 8px 0 0;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    background: #ffffff;
+    overflow: hidden;
+  }
+  .stage svg { display: block; width: 100%; height: auto; }
+  .stage svg [data-tip] { cursor: crosshair; }
+
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+    margin-top: 8px;
+    padding: 7px 2px 2px;
+    border-top: 1px solid var(--border);
+    color: var(--ink-2);
+    font-size: 11px;
+  }
+  .legend .lbl {
+    color: var(--ink-3);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .leg { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
+  .sw {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border-radius: 2px;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+  }
+  .legend-polarity {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding-left: 8px;
+    border-left: 1px solid var(--border);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--ink-2);
+  }
+
+  .timeline-card { padding: 11px 16px 12px; }
+  .transport { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; }
+  .btn {
+    height: 28px;
+    padding: 0 11px;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background: #ffffff;
+    color: var(--ink);
+    font: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--surface-hover); }
+  .btn.icon { width: 30px; padding: 0; font-size: 15px; line-height: 1; }
+  .btn.primary {
+    min-width: 86px;
+    border-color: var(--accent);
+    background: var(--accent);
+    color: #ffffff;
+    font-weight: 600;
+  }
+  .btn.primary:hover { background: #163e60; }
+  .transport .sep { width: 1px; height: 18px; background: var(--border); margin: 0 2px; }
+  .check {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11px;
+    color: var(--ink-2);
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .check input { margin: 0; accent-color: var(--accent); }
+  .transport .hint { margin-left: auto; color: var(--ink-3); font-size: 10.5px; white-space: nowrap; }
+
+  .timeline-wrap {
+    margin: 12px 10px 0;
+  }
+  .timeline {
+    position: relative;
+    height: 76px;
+    margin: 0 26px;
+    cursor: pointer;
+    touch-action: none;
+    user-select: none;
+  }
+  .tl-segments {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 22px;
+    height: 10px;
+    display: flex;
+    gap: 2px;
+    pointer-events: none;
+  }
+  .tl-seg {
+    flex: 1 1 0;
+    height: 10px;
+    border-radius: 3px;
+    background: #e5e9f0;
+    position: relative;
+    overflow: hidden;
+  }
+  .tl-seg-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0%;
+    border-radius: 3px;
+  }
+  .tl-head {
+    position: absolute;
+    top: 12px;
+    left: 0;
+    width: 2px;
+    height: 30px;
+    background: var(--ink);
+    transform: translateX(-1px);
+    z-index: 6;
+    pointer-events: none;
+  }
+  .tl-head::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -5px;
+    width: 11px;
+    height: 11px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    background: var(--ink);
+    box-shadow: 0 0 0 1px var(--ink);
+    transform: translateX(-50%);
+  }
+  #tl-markers { position: absolute; inset: 0; pointer-events: none; z-index: 3; }
+  .tl-node-dot {
+    position: absolute;
+    top: 22px;
+    width: 10px;
+    height: 10px;
+    border: 2px solid var(--border-strong);
+    border-radius: 50%;
+    background: #ffffff;
+    transform: translateX(-50%);
+  }
+  .tl-node-dot.active { border-color: var(--ink); background: var(--ink); }
+  .tl-node-lbl {
+    position: absolute;
+    top: 40px;
+    transform: translateX(-50%);
+    font-size: 10.5px;
+    color: var(--ink-2);
+    white-space: nowrap;
+  }
+  .tl-node-lbl.first { left: 0 !important; transform: none; }
+  .tl-node-lbl.last { left: auto !important; right: 0; transform: none; }
+  .tl-step-tag {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 700;
+    white-space: nowrap;
+    border: 1px solid transparent;
+  }
+
+  .side {
+    position: sticky;
+    top: 58px;
+    display: flex;
+    flex-direction: column;
+    max-height: calc(100vh - 74px);
+    background: var(--card);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    overflow: hidden;
+  }
+  .side-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 9px 12px 8px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    color: var(--ink-2);
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+  .side-tabs {
+    display: flex;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+  }
+  .side-tab {
+    flex: 1 1 0;
+    padding: 7px 10px;
+    border: 0;
+    border-bottom: 2px solid transparent;
+    background: transparent;
+    color: var(--ink-2);
+    font: inherit;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .side-tab.active {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
+    background: #ffffff;
+  }
+  .event-summary {
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--border);
+    font-size: 11.5px;
+    line-height: 1.45;
+    background: #fafbfc;
+  }
+  .event-summary .mono { color: var(--accent); font-size: 11px; }
+  .event-list { flex: 1 1 auto; min-height: 240px; overflow-y: auto; }
+  .step-row, .event-row {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--border);
+    cursor: pointer;
+    outline: none;
+    transition: background 0.1s;
+  }
+  .step-row:hover, .step-row:focus-visible,
+  .event-row:hover, .event-row:focus-visible {
+    background: var(--surface-hover);
+  }
+  .step-row.playing {
+    background: var(--accent-soft);
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .ev-top { display: flex; align-items: center; gap: 6px; min-width: 0; }
+  .step-num {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--ink-3);
+    min-width: 18px;
+  }
+  .ev-title {
+    overflow: hidden;
+    color: var(--ink);
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .ev-fam {
+    overflow: hidden;
+    color: var(--ink);
+    font-family: var(--mono);
+    font-size: 10.5px;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .ev-detail {
+    margin-top: 3px;
+    color: var(--ink-2);
+    font-size: 10.5px;
+    line-height: 1.35;
+  }
+  .ev-sub-detail {
+    margin-top: 2px;
+    color: var(--ink-3);
+    font-family: var(--mono);
+    font-size: 9.5px;
+    word-break: break-word;
+  }
+  .ev-mech { color: var(--eej); font-weight: 600; }
+  .tag {
+    flex: 0 0 auto;
+    padding: 1px 5px;
+    border: 1px solid;
+    border-radius: 3px;
+    font-family: var(--mono);
+    font-size: 9.5px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .tag.rct { border-color: #c4b5fd; background: var(--rct-soft); color: var(--rct); }
+  .tag.translocation { border-color: #a5b4fc; background: #eef2ff; color: #4338ca; }
+  .tag.nci { border-color: #6ee7b7; background: #ecfdf5; color: #047857; }
+  .tag.excision { border-color: #fda4af; background: #fff1f2; color: #be123c; }
+  .tag.gain { border-color: #7dd3fc; background: #f0f9ff; color: #0369a1; }
+  .tag.inversion { border-color: #fdba74; background: var(--inv-soft); color: var(--inv); }
+  .tag.eej { border-color: #99f6e4; background: var(--eej-soft); color: var(--eej); }
+  .tag.fission { border-color: #fca5a5; background: var(--fis-soft); color: var(--fis); }
+  .tag.fusion { border-color: #86efac; background: var(--fus-soft); color: var(--fus); }
+  .tag.wgd { border-color: #fde047; background: var(--wgd-soft); color: var(--wgd); }
+  .tag.loss { border-color: #cbd5e1; background: var(--loss-soft); color: var(--loss); }
+  .tag.reconcile { border-color: #c9d9e7; background: var(--accent-soft); color: var(--accent); }
+  .tag.conserved { border-color: #bbf7d0; background: #f0fdf4; color: #166534; }
+  .tag.warn { border-color: #e6d2b5; background: #fbf6ee; color: #b4690e; }
+
+  .side-note {
+    padding: 8px 12px;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    color: var(--ink-3);
+    font-size: 10.5px;
+    line-height: 1.4;
+  }
+  .empty { padding: 20px; color: var(--ink-3); text-align: center; }
+
+  .tooltip {
+    position: fixed;
+    z-index: 90;
+    max-width: 340px;
+    padding: 7px 9px;
+    border: 1px solid #0f172a;
+    border-radius: 4px;
+    background: #161b22;
+    color: #ffffff;
+    font-size: 11.5px;
+    line-height: 1.45;
+    pointer-events: none;
+    opacity: 0;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  }
+  .tooltip.show { opacity: 1; }
+  .tooltip b { color: #ffffff; }
+  .tooltip .k { color: #94a3b8; font-family: var(--mono); }
+
+  @media (max-width: 1120px) {
+    body { min-width: 980px; }
+    .shell { grid-template-columns: minmax(0, 1fr); }
+    .side { position: static; max-height: none; }
+    .event-list { max-height: 340px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">PANCAKE <span>Karyotype Evolution Filmstrip · Branch Intermediates</span></div>
+  <div class="topbar-meta" id="top-meta"></div>
+</header>
+
+<div class="shell">
+  <main class="main-col">
+    <section class="card stage-card">
+      <div class="stage-toolbar">
+        <label class="ctl">Branch
+          <select id="branch-select"></select>
+        </label>
+        <label class="ctl">Colors
+          <select id="frame-select"></select>
+        </label>
+        <span class="toolbar-spacer"></span>
+        <button type="button" class="btn" id="btn-export-svg" title="Download current SVG frame">Export SVG</button>
+      </div>
+      <div class="stage-head">
+        <div class="eyebrow">Event-choreographed chromosome rearrangement cinema</div>
+        <h1 id="branch-title"></h1>
+        <div class="state-line" id="state-line"></div>
+      </div>
+      <div class="stage" id="stage"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section class="card timeline-card">
+      <div class="transport">
+        <button type="button" class="btn icon" id="btn-restart" title="Restart branch" aria-label="Restart">⟲</button>
+        <button type="button" class="btn icon" id="btn-prev" title="Previous event (←)" aria-label="Previous event">‹</button>
+        <button type="button" class="btn primary" id="btn-play" title="Play / pause (Space)">▶ Play</button>
+        <button type="button" class="btn icon" id="btn-next" title="Next event (→)" aria-label="Next event">›</button>
+        <span class="sep"></span>
+        <label class="ctl">Speed
+          <select id="speed-select">
+            <option value="0.25">0.25× slow</option>
+            <option value="0.5">0.5×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.5">1.5×</option>
+            <option value="2">2×</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="loop-check" checked> Loop</label>
+        <label class="check"><input type="checkbox" id="spotlight-check" checked> Spotlight</label>
+        <label class="check"><input type="checkbox" id="polarity-check" checked> Polarity ∨/∧</label>
+        <label class="check"><input type="checkbox" id="labels-check" checked> Block IDs</label>
+        <span class="hint">Space play/pause · ←/→ step · drag timeline · click sidebar event to replay</span>
+      </div>
+      <div class="timeline-wrap">
+        <div class="timeline" id="timeline">
+          <div class="tl-segments" id="tl-segments"></div>
+          <div class="tl-head" id="tl-head"></div>
+          <div id="tl-markers"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <aside class="side">
+    <div class="side-head"><span>Rearrangement Storyboard</span><span id="event-count" class="mono"></span></div>
+    <div class="side-tabs">
+      <button type="button" class="side-tab active" data-tab="steps">Choreography Steps</button>
+      <button type="button" class="side-tab" data-tab="raw">Raw Evidence &amp; Ties</button>
+    </div>
+    <div class="event-summary" id="event-summary"></div>
+    <div class="event-list" id="event-list"></div>
+    <div class="side-note">Click any rearrangement step to jump and replay it. Hover a block for orientation and coordinates.</div>
+  </aside>
+</div>
+
+<div class="tooltip" id="tooltip" role="tooltip"></div>
+
+<script>window.KARYO = __KARYO_DATA__;</script>
+<script>window.FILMSTRIP = __FILMSTRIP_DATA__;</script>
+<script>
+(() => {
+  "use strict";
+
+  const D = window.KARYO || {};
+  const FS = window.FILMSTRIP || {};
+  const NODES = D.nodes || {};
+  const BRANCHES = D.branches || [];
+  const SCENES = FS.scenes || [];
+  const KEY_COLORS = D.key_colors || {};
+  const COLOR_FRAMES = D.color_frames || {};
+  const COLOR_FRAME_PALETTES = D.color_frame_palettes || {};
+
+  const STAGE_W = 1160;
+  const STAGE_H = 520;
+  const TOP_HUD_H = 46;
+  const UNKNOWN = "#d4d8de";
+  const MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace";
+  const SANS = "-apple-system, BlinkMacSystemFont, Segoe UI, Arial, Helvetica, sans-serif";
+  const NF = new Intl.NumberFormat("en-US");
+  const params = new URLSearchParams(window.location.search);
+
+  const EVENT_THEME = {
+    rct:           { color: "#6d28d9", soft: "#f3e8ff", border: "#c4b5fd", tag: "RCT",  label: "Reciprocal Translocation" },
+    translocation: { color: "#4338ca", soft: "#eef2ff", border: "#a5b4fc", tag: "uRTA", label: "Terminal Translocation" },
+    nci:           { color: "#047857", soft: "#ecfdf5", border: "#6ee7b7", tag: "NCI",  label: "Nested Insertion" },
+    excision:      { color: "#be123c", soft: "#fff1f2", border: "#fda4af", tag: "EXC",  label: "Segment Excision" },
+    gain:          { color: "#0369a1", soft: "#f0f9ff", border: "#7dd3fc", tag: "GAIN", label: "Clade Recruitment" },
+    inversion:     { color: "#c2410c", soft: "#fff4eb", border: "#fdba74", tag: "INV",  label: "180° Inversion" },
+    eej:           { color: "#0f766e", soft: "#ebfbf8", border: "#5eead4", tag: "EEJ",  label: "End-to-End Joining" },
+    fission:       { color: "#b91c1c", soft: "#fef2f2", border: "#fca5a5", tag: "FIS",  label: "Fission" },
+    fusion:        { color: "#15803d", soft: "#ecfdf3", border: "#86efac", tag: "FUS",  label: "Fusion" },
+    wgd:           { color: "#a16207", soft: "#fefce8", border: "#fde047", tag: "WGD",  label: "WGD Duplication" },
+    loss:          { color: "#475569", soft: "#f1f5f9", border: "#cbd5e1", tag: "LOSS", label: "Segment Loss" },
+    reconcile:     { color: "#1d4f7a", soft: "#eaf2f8", border: "#93c5fd", tag: "CPLX", label: "Residual Alignment" },
+    conserved:     { color: "#166534", soft: "#f0fdf4", border: "#bbf7d0", tag: "CONS", label: "Conserved" },
+  };
+
+  const fmt = n => (n == null ? "–" : NF.format(n));
+  const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const ease = t => {
+    const x = clamp(t, 0, 1);
+    return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  };
+  const smooth = (a, b, x) => ease(clamp((x - a) / Math.max(1e-6, b - a), 0, 1));
+  const pretty = s => String(s ?? "").replace(/_/g, " ");
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[c]));
+
+  function nodeLabelHtml(nodeId, fallback) {
+    const node = NODES[nodeId];
+    const name = esc(pretty((node && node.label) || fallback || nodeId));
+    return (node && node.kind === "leaf") ? `<i>${name}</i>` : name;
+  }
+
+  // ---------- color utilities & SVG directional gradients ----------
+  const rgbCache = new Map();
+  function hexToRgb(hex) {
+    if (rgbCache.has(hex)) return rgbCache.get(hex);
+    const m = /^#([0-9a-fA-F]{6})$/.exec(hex || "");
+    const rgb = m
+      ? [(parseInt(m[1], 16) >> 16) & 255, (parseInt(m[1], 16) >> 8) & 255, parseInt(m[1], 16) & 255]
+      : [180, 184, 192];
+    rgbCache.set(hex, rgb);
+    return rgb;
+  }
+  function shadeHex(hex, factor) {
+    const [r, g, b] = hexToRgb(hex);
+    const adj = v => clamp(Math.round(factor >= 0 ? v + (255 - v) * factor : v * (1 + factor)), 0, 255);
+    return `rgb(${adj(r)},${adj(g)},${adj(b)})`;
+  }
+  function isLightColor(hex) {
+    const [r, g, b] = hexToRgb(hex);
+    return (0.299 * r + 0.587 * g + 0.114 * b) > 165;
+  }
+
+  function currentPalette() {
+    if (state.colorFrame === "msu" && COLOR_FRAME_PALETTES.msu) {
+      return { map: COLOR_FRAMES.msu || {}, pal: COLOR_FRAME_PALETTES.msu };
+    }
+    return { map: COLOR_FRAMES.primary || {}, pal: KEY_COLORS };
+  }
+  function colorForBlock(b) {
+    if (!b || b.status === "unknown" || b.msu_id === "unknown") return UNKNOWN;
+    const { map, pal } = currentPalette();
+    if (state.colorFrame === "msu") {
+      return pal[b.msu_id] || KEY_COLORS[b.color_key] || UNKNOWN;
+    }
+    const ck = map[b.msu_id] || b.color_key;
+    return pal[ck] || KEY_COLORS[b.color_key] || UNKNOWN;
+  }
+  function gradIdForColor(hex) {
+    return "g_" + String(hex).replace(/[^a-zA-Z0-9]/g, "");
+  }
+
+  // ---------- app state ----------
+  const state = {
+    branchIdx: Number.isInteger(FS.default_branch) ? FS.default_branch : 0,
+    pos: 0,
+    playing: false,
+    speed: 1,
+    loop: true,
+    spotlight: true,
+    showPolarity: true,
+    showLabels: true,
+    colorFrame: "primary",
+    sideTab: "steps",
+    hoverMsus: new Set()
+  };
+  if (!SCENES[state.branchIdx]) state.branchIdx = 0;
+  if (params.has("branch")) {
+    const bi = Number(params.get("branch"));
+    if (Number.isInteger(bi) && SCENES[bi]) state.branchIdx = bi;
+  }
+  const initialPos = params.has("pos") ? Number(params.get("pos")) : null;
+
+  function currentScene() { return SCENES[state.branchIdx] || SCENES[0]; }
+  function currentBranch() { return BRANCHES[state.branchIdx] || BRANCHES[0]; }
+
+  // ---------- geometry & layout ----------
+  const layoutCache = new Map();
+  function branchMaxSpan(scene) {
+    let mx = 1;
+    for (const st of (scene.states || [])) {
+      for (const ch of (st.chromosomes || [])) {
+        if ((ch.total_span || 1) > mx) mx = ch.total_span;
+      }
+    }
+    return mx;
+  }
+
+  function layoutOfState(scene, stateIdx) {
+    const key = `${scene.branch_idx}|${stateIdx}`;
+    if (layoutCache.has(key)) return layoutCache.get(key);
+    const st = scene.states[stateIdx];
+    const chroms = st.chromosomes || [];
+    const n = chroms.length;
+    const rows = n > 13 ? 2 : 1;
+    const perRow = Math.max(1, Math.ceil(n / rows));
+    const usableW = STAGE_W - 104;
+    const topPad = TOP_HUD_H + 28;
+    const usableH = STAGE_H - topPad - 24;
+    const pitch = usableW / perRow;
+    const barW = rows === 1
+      ? clamp(pitch * 0.34, 18, 34)
+      : clamp(pitch * 0.36, 13, 24);
+    const bandH = usableH / rows;
+    const maxSpan = branchMaxSpan(scene);
+    const maxBarH = Math.max(54, bandH - 52);
+
+    const chromLayout = chroms.map((ch, i) => {
+      const row = Math.floor(i / perRow);
+      const col = i % perRow;
+      const rowCount = Math.min(perRow, n - row * perRow);
+      const rowSpanX = (rowCount - 1) * pitch;
+      const cx = STAGE_W / 2 - rowSpanX / 2 + col * pitch;
+      const span = Math.max(1, ch.total_span || 1);
+      const barH = clamp((span / maxSpan) * maxBarH, 22, maxBarH);
+      const cy = topPad + row * bandH + bandH / 2;
+      const top = cy - barH / 2;
+
+      const blockMap = new Map();
+      const blocks = (ch.blocks || []).map((b, bi) => {
+        const y0 = top + ((Math.max(1, b.start || 1) - 1) / span) * barH;
+        const y1 = top + clamp((b.end || b.start || 1) / span, 0, 1) * barH;
+        const h = Math.max(2.2, Math.abs(y1 - y0));
+        const y = Math.min(y0, y1);
+        const info = { b, bi, ci: i, x: cx - barW / 2, y, w: barW, h, cx, cy: y + h / 2 };
+        blockMap.set(b.uid, info);
+        return info;
+      });
+      return { idx: i, ch, span, cx, cy, barW, barH, top, bot: top + barH, blocks, blockMap };
+    });
+
+    const uidMap = new Map();
+    for (const cl of chromLayout) {
+      for (const bi of cl.blocks) uidMap.set(bi.b.uid, bi);
+    }
+    const out = { st, n, rows, barW, chromLayout, uidMap };
+    layoutCache.set(key, out);
+    return out;
+  }
+
+  // ---------- SVG primitive builders ----------
+  function blockTooltip(b, chrId, stateLabel, reversed) {
+    const oriTxt = b.ori === "-" ? "− (inverted, 3'→5' ↑)" : "+ (forward, 5'→3' ↓)";
+    const oriNote = b.ori_known ? "" : " · relative";
+    const originRow =
+      b.origin === "split_segment"
+        ? `<span class="k">provenance</span> split segment of ${esc(b.msu_id)}<br>`
+        : b.origin === "clade_gain"
+        ? `<span class="k">provenance</span> clade-recruited block<br>`
+        : "";
+    return esc(
+      `<b>${esc(b.msu_id)}</b> · ${b.color_key === "unknown" ? "unassigned" : "ancestor " + esc(b.color_key)}<br>` +
+      originRow +
+      `<span class="k">orientation</span> ${oriTxt}${oriNote}<br>` +
+      `<span class="k">chromosome</span> ${esc(chrId)}${reversed ? " (strand-aligned)" : ""}<br>` +
+      `<span class="k">span</span> ${esc(fmt(b.start))}–${esc(fmt(b.end))} (${esc(fmt(b.span))})<br>` +
+      `<span class="k">state</span> ${esc(pretty(stateLabel))}`
+    );
+  }
+
+  function svgBlockLocal(b, w, h, color, {
+    opacity = 1,
+    highlight = false,
+    extraDeg = 0,
+    parentDeg = 0,
+    chrId = "",
+    stateLabel = "",
+    reversed = false,
+    showLabel = true,
+    keepLabelUpright = true,
+    dashBorder = false,
+  } = {}) {
+    if (opacity <= 0.015) return "";
+    const isUnknown = b.status === "unknown" || b.msu_id === "unknown";
+    const baseDeg = b.ori === "-" ? 180 : 0;
+    const totalDeg = baseDeg + extraDeg;
+    const effDeg = (((totalDeg + parentDeg) % 360) + 360) % 360;
+    const effInverted = effDeg > 90 && effDeg < 270;
+    const hw = w / 2;
+    const hh = h / 2;
+    const fillAttr = isUnknown ? UNKNOWN : `url(#${gradIdForColor(color)})`;
+    const stroke = "#0f172a";
+    const strokeOp = highlight ? "0.95" : "0.30";
+    const strokeW = highlight ? 1.75 : 0.65;
+    const dash = dashBorder ? ' stroke-dasharray="3 2"' : "";
+    const tip = blockTooltip(b, chrId, stateLabel, reversed);
+    const light = isLightColor(color);
+    const glyphHex = light ? "#0f172a" : "#ffffff";
+    const glyphOp = light ? "0.62" : "0.86";
+    const textCol = light ? "#111827" : "#ffffff";
+    const textHalo = light ? "#ffffff" : "#0f172a";
+
+    let inner = `<rect x="${(-hw).toFixed(2)}" y="${(-hh).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" ` +
+      `fill="${fillAttr}" stroke="${stroke}" stroke-opacity="${strokeOp}" stroke-width="${strokeW}"${dash} rx="1.4"/>`;
+
+    if (!isUnknown) {
+      // Directional chevrons (∨ pointing h -> t in local coords; flips to ∧ when rotated 180°!)
+      if (state.showPolarity && w >= 10) {
+        const cw = Math.min(hw * 0.54, 6.8);
+        const hasLbl = showLabel && state.showLabels && h >= 15 && w >= 17;
+        if (h >= 12) {
+          const ch = Math.min(4.6, h * 0.16);
+          if (hasLbl) {
+            if (h >= 58) {
+              for (const cy of [-hh + 11, hh - 10]) {
+                inner += `<path d="M ${(-cw).toFixed(2)} ${(cy - ch * 0.55).toFixed(2)} L 0 ${(cy + ch * 0.65).toFixed(2)} L ${cw.toFixed(2)} ${(cy - ch * 0.55).toFixed(2)}" ` +
+                  `fill="none" stroke="${glyphHex}" stroke-opacity="${glyphOp}" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>`;
+              }
+            } else if (h >= 24) {
+              const cy = hh - Math.max(5.8, ch + 2.2);
+              inner += `<path d="M ${(-cw).toFixed(2)} ${(cy - ch * 0.55).toFixed(2)} L 0 ${(cy + ch * 0.65).toFixed(2)} L ${cw.toFixed(2)} ${(cy - ch * 0.55).toFixed(2)}" ` +
+                `fill="none" stroke="${glyphHex}" stroke-opacity="${glyphOp}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>`;
+            } else {
+              // Compact block (15-24px): crisp micro-triangle at tail edge, clear of label
+              const tw = Math.min(hw * 0.36, 3.6);
+              const by = hh - 2.2;
+              inner += `<polygon points="${(-tw).toFixed(2)},${(by - 2.6).toFixed(2)} ${tw.toFixed(2)},${(by - 2.6).toFixed(2)} 0,${by.toFixed(2)}" fill="${glyphHex}" fill-opacity="${glyphOp}" pointer-events="none"/>`;
+            }
+          } else {
+            const count = h >= 44 ? 2 : 1;
+            for (let k = 0; k < count; k++) {
+              const cy = -hh + ((k + 1) / (count + 1)) * h;
+              inner += `<path d="M ${(-cw).toFixed(2)} ${(cy - ch * 0.55).toFixed(2)} L 0 ${(cy + ch * 0.65).toFixed(2)} L ${cw.toFixed(2)} ${(cy - ch * 0.55).toFixed(2)}" ` +
+                `fill="none" stroke="${glyphHex}" stroke-opacity="${glyphOp}" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>`;
+            }
+          }
+        } else if (h >= 4.2) {
+          const tw = Math.min(hw * 0.45, 4.0);
+          const th = Math.min(h * 0.36, 2.8);
+          inner += `<polygon points="${(-tw).toFixed(2)},${(-th * 0.5).toFixed(2)} ${tw.toFixed(2)},${(-th * 0.5).toFixed(2)} 0,${(th * 0.9).toFixed(2)}" fill="${glyphHex}" fill-opacity="${glyphOp}" pointer-events="none"/>`;
+        }
+      }
+      // Crisp block ID label (stays readable upright even when block rotates 180°)
+      if (showLabel && state.showLabels && h >= 15 && w >= 17) {
+        const fs = w >= 26 ? 9.2 : 7.8;
+        const counterRot = keepLabelUpright && effInverted ? 180 : 0;
+        const ty = (h >= 24 && h < 58 && state.showPolarity) ? -2.8 : 0.3;
+        inner += `<text x="0" y="${ty.toFixed(1)}" transform="rotate(${counterRot})" text-anchor="middle" dominant-baseline="central" ` +
+          `font-family="${MONO}" font-size="${fs}" font-weight="700" fill="${textCol}" ` +
+          `stroke="${textHalo}" stroke-opacity="0.45" stroke-width="2.4" paint-order="stroke" pointer-events="none">${esc(b.msu_id)}</text>`;
+      }
+    }
+
+    return `<g transform="rotate(${totalDeg.toFixed(2)})" opacity="${opacity.toFixed(3)}" data-tip="${tip}">${inner}</g>`;
+  }
+
+  function svgBlockAt(cx, cy, b, w, h, opts = {}) {
+    const color = colorForBlock(b);
+    const scale = opts.scale == null ? 1 : opts.scale;
+    const sc = Math.abs(scale - 1) > 0.002 ? ` scale(${scale.toFixed(3)})` : "";
+    const shadowRect = opts.elevated
+      ? `<rect x="${(-w / 2 + 2.5).toFixed(2)}" y="${(-h / 2 + 4).toFixed(2)}" width="${w.toFixed(2)}" height="${h.toFixed(2)}" rx="2" fill="#0f172a" fill-opacity="0.16" pointer-events="none"/>`
+      : "";
+    return `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)})${sc}">` +
+      shadowRect +
+      svgBlockLocal(b, w, h, color, opts) +
+      `</g>`;
+  }
+
+  function svgChromShell(cx, top, w, h, {
+    opacity = 1,
+    stroke = "#94a3b8",
+    strokeWidth = 1.15,
+    dashed = false,
+    glowColor = null,
+    teloTop = false,
+    teloBot = false,
+    label = "",
+    labelOpacity = 1,
+    subLabel = "",
+    teloGlowColor = "#0f766e",
+  } = {}) {
+    if (opacity <= 0.015) return "";
+    const x = cx - w / 2;
+    const rx = Math.min(w / 2, 7);
+    const dash = dashed ? ' stroke-dasharray="4 3"' : "";
+    let s = `<g opacity="${opacity.toFixed(3)}">`;
+    if (glowColor) {
+      s += `<rect x="${(x - 4).toFixed(1)}" y="${(top - 4).toFixed(1)}" width="${(w + 8).toFixed(1)}" height="${(h + 8).toFixed(1)}" ` +
+        `rx="${(rx + 3).toFixed(1)}" fill="${glowColor}" fill-opacity="0.11" stroke="${glowColor}" stroke-width="1.35" stroke-opacity="0.72"/>`;
+    }
+    s += `<rect x="${(x - 1.5).toFixed(1)}" y="${(top - 1.5).toFixed(1)}" width="${(w + 3).toFixed(1)}" height="${(h + 3).toFixed(1)}" ` +
+      `rx="${rx.toFixed(1)}" fill="#f1f5f9" stroke="${stroke}" stroke-width="${strokeWidth}"${dash}/>`;
+    if (teloTop) {
+      s += `<path d="M ${(x + 1).toFixed(1)} ${(top + 1).toFixed(1)} Q ${cx.toFixed(1)} ${(top - 6).toFixed(1)} ${(x + w - 1).toFixed(1)} ${(top + 1).toFixed(1)}" ` +
+        `fill="none" stroke="${teloGlowColor}" stroke-width="3" stroke-linecap="round"/>`;
+    }
+    if (teloBot) {
+      const bot = top + h;
+      s += `<path d="M ${(x + 1).toFixed(1)} ${(bot - 1).toFixed(1)} Q ${cx.toFixed(1)} ${(bot + 6).toFixed(1)} ${(x + w - 1).toFixed(1)} ${(bot - 1).toFixed(1)}" ` +
+        `fill="none" stroke="${teloGlowColor}" stroke-width="3" stroke-linecap="round"/>`;
+    }
+    if (label && labelOpacity > 0.02) {
+      const shortLbl = label.length > 14 ? label.slice(0, 12) + "…" : label;
+      s += `<text x="${cx.toFixed(1)}" y="${(top - 9).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="9.2" font-weight="600" ` +
+        `fill="#334155" opacity="${labelOpacity.toFixed(3)}">${esc(shortLbl)}</text>`;
+      if (subLabel) {
+        s += `<text x="${cx.toFixed(1)}" y="${(top + h + 13).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="8.5" ` +
+          `fill="#64748b" opacity="${labelOpacity.toFixed(3)}">${esc(subLabel)}</text>`;
+      }
+    }
+    s += `</g>`;
+    return s;
+  }
+
+  function svgCutMark(cx, y, w, opacity, color = "#dc2626", label = "") {
+    if (opacity <= 0.02) return "";
+    const half = w / 2 + 13;
+    let s = `<g opacity="${opacity.toFixed(3)}" pointer-events="none">`;
+    s += `<line x1="${(cx - half).toFixed(1)}" y1="${y.toFixed(1)}" x2="${(cx + half).toFixed(1)}" y2="${y.toFixed(1)}" ` +
+      `stroke="${color}" stroke-width="2" stroke-dasharray="4 2.5"/>`;
+    // Crisp cleavage triangles on both sides
+    s += `<polygon points="${(cx - half - 4).toFixed(1)},${(y - 3.5).toFixed(1)} ${(cx - half + 2).toFixed(1)},${y.toFixed(1)} ${(cx - half - 4).toFixed(1)},${(y + 3.5).toFixed(1)}" fill="${color}"/>`;
+    s += `<polygon points="${(cx + half + 4).toFixed(1)},${(y - 3.5).toFixed(1)} ${(cx + half - 2).toFixed(1)},${y.toFixed(1)} ${(cx + half + 4).toFixed(1)},${(y + 3.5).toFixed(1)}" fill="${color}"/>`;
+    if (label) {
+      s += `<text x="${(cx + half + 7).toFixed(1)}" y="${(y + 3).toFixed(1)}" font-family="${MONO}" font-size="9" font-weight="700" fill="${color}">${esc(label)}</text>`;
+    }
+    s += `</g>`;
+    return s;
+  }
+
+  function svgLigationRing(cx, y, u, color = "#0f766e") {
+    if (u <= 0.01 || u >= 0.99) return "";
+    const op = Math.sin(Math.PI * u);
+    const r = 6 + 18 * u;
+    return `<g opacity="${op.toFixed(3)}" pointer-events="none">` +
+      `<circle cx="${cx.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="none" stroke="${color}" stroke-width="2.2"/>` +
+      `<polygon points="${cx.toFixed(1)},${(y - 5).toFixed(1)} ${(cx + 5).toFixed(1)},${y.toFixed(1)} ${cx.toFixed(1)},${(y + 5).toFixed(1)} ${(cx - 5).toFixed(1)},${y.toFixed(1)}" fill="${color}"/>` +
+      `</g>`;
+  }
+
+  function svgDefs(scene) {
+    const colors = new Set([UNKNOWN]);
+    for (const k of Object.keys(KEY_COLORS)) colors.add(KEY_COLORS[k]);
+    for (const pal of Object.values(COLOR_FRAME_PALETTES)) {
+      for (const c of Object.values(pal || {})) colors.add(c);
+    }
+    let defs = `<defs>`;
+    defs += `<marker id="arr-rct" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">` +
+      `<path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#6d28d9"/></marker>`;
+    defs += `<marker id="arr-inv" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">` +
+      `<path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#c2410c"/></marker>`;
+    defs += `<marker id="arr-eej" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">` +
+      `<path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#0f766e"/></marker>`;
+    for (const hex of colors) {
+      const gid = gradIdForColor(hex);
+      defs += `<linearGradient id="${gid}" x1="0" y1="0" x2="0" y2="1">` +
+        `<stop offset="0%" stop-color="${shadeHex(hex, 0.24)}"/>` +
+        `<stop offset="52%" stop-color="${hex}"/>` +
+        `<stop offset="100%" stop-color="${shadeHex(hex, -0.18)}"/>` +
+        `</linearGradient>`;
+    }
+    defs += `</defs>`;
+    return defs;
+  }
+
+  function svgStageHud(step, phaseLabel, scene, stepIdx) {
+    const theme = EVENT_THEME[step.kind] || EVENT_THEME.reconcile;
+    const total = scene.steps.length;
+    const badgeText = `${theme.tag} ${stepIdx + 1}/${total}`;
+    const bw = Math.max(66, badgeText.length * 6.8 + 16);
+    let s = `<g class="hud">`;
+    s += `<rect x="0" y="0" width="${STAGE_W}" height="${TOP_HUD_H}" fill="#f8fafc"/>`;
+    s += `<line x1="0" y1="${TOP_HUD_H}" x2="${STAGE_W}" y2="${TOP_HUD_H}" stroke="#e2e8f0" stroke-width="1"/>`;
+    s += `<rect x="14" y="11" width="${bw.toFixed(1)}" height="24" rx="12" fill="${theme.soft}" stroke="${theme.border}" stroke-width="1"/>`;
+    s += `<text x="${(14 + bw / 2).toFixed(1)}" y="23.5" text-anchor="middle" dominant-baseline="central" font-family="${MONO}" font-size="10.5" font-weight="700" fill="${theme.color}">${esc(badgeText)}</text>`;
+    const subtitle = step.subtitle || step.title || "";
+    s += `<text x="${(24 + bw).toFixed(1)}" y="23.5" dominant-baseline="central" font-family="${SANS}" font-size="12.5" font-weight="600" fill="#1e293b">${esc(subtitle)}</text>`;
+    if (phaseLabel) {
+      const pw = Math.max(92, phaseLabel.length * 6.6 + 20);
+      const px = STAGE_W - 14 - pw;
+      s += `<rect x="${px.toFixed(1)}" y="12" width="${pw.toFixed(1)}" height="22" rx="11" fill="#ffffff" stroke="${theme.border}" stroke-width="1"/>`;
+      s += `<text x="${(px + pw / 2).toFixed(1)}" y="23.5" text-anchor="middle" dominant-baseline="central" font-family="${MONO}" font-size="10" font-weight="600" fill="${theme.color}">${esc(phaseLabel)}</text>`;
+    }
+    s += `</g>`;
+    return s;
+  }
+
+  // Helper: draw one chromosome (interpolated smoothly between fromLayout and toLayout)
+  function drawBackgroundChrom(clFrom, clTo, te, opacity, stateLabel, shiftX = 0) {
+    if (opacity <= 0.015) return "";
+    const cx = (clTo ? lerp(clFrom.cx, clTo.cx, te) : clFrom.cx) + shiftX;
+    const top = clTo ? lerp(clFrom.top, clTo.top, te) : clFrom.top;
+    const w = clTo ? lerp(clFrom.barW, clTo.barW, te) : clFrom.barW;
+    const h = clTo ? lerp(clFrom.barH, clTo.barH, te) : clFrom.barH;
+    const ch = (te > 0.5 && clTo) ? clTo.ch : clFrom.ch;
+    let s = svgChromShell(cx, top, w, h, {
+      opacity: opacity * 0.92,
+      label: ch.chr_id,
+      labelOpacity: opacity,
+      teloTop: ch.telomere_left === "present",
+      teloBot: ch.telomere_right === "present",
+    });
+    const cenSet = new Set(ch.centromere_msus || []);
+    const cenDots = [];
+    let prevInCen = false;
+    for (const bi of clFrom.blocks) {
+      const tb = clTo ? clTo.blockMap.get(bi.b.uid) : null;
+      const by = tb ? lerp(bi.cy, tb.cy, te) : (top + (bi.cy - clFrom.top));
+      const bh = tb ? lerp(bi.h, tb.h, te) : bi.h;
+      const isHover = state.hoverMsus.size && state.hoverMsus.has(bi.b.msu_id);
+      const bOp = state.hoverMsus.size ? (isHover ? 1 : opacity * 0.22) : opacity;
+      s += svgBlockAt(cx, by, bi.b, w, bh, {
+        opacity: bOp,
+        highlight: isHover,
+        chrId: ch.chr_id,
+        stateLabel,
+        reversed: ch.display_reversed,
+      });
+      if (cenSet.has(bi.b.msu_id)) {
+        if (!prevInCen) {
+          cenDots.push(by);
+          prevInCen = true;
+        }
+      } else {
+        prevInCen = false;
+      }
+    }
+    for (const cyDot of cenDots) {
+      s += `<circle cx="${cx.toFixed(2)}" cy="${cyDot.toFixed(2)}" r="2.6" fill="#ffffff" stroke="#1e293b" stroke-width="1.1" opacity="${opacity.toFixed(3)}" pointer-events="none"/>`;
+    }
+    return s;
+  }
+
+  // Helper: compute vertical segment layout (stacking uids tightly from a startY)
+  function stackSegment(uids, layout, barW, scaleH = 1) {
+    const items = [];
+    let totalH = 0;
+    for (const uid of uids) {
+      const bi = layout.uidMap.get(uid);
+      if (!bi) continue;
+      const h = bi.h * scaleH;
+      items.push({ bi, h, offsetY: totalH });
+      totalH += h;
+    }
+    return { items, totalH, barW };
+  }
+
+  // Helper: map slot_id -> chromLayout for smooth reflow of non-participating chromosomes
+  function findToChrom(clFrom, lTo) {
+    return lTo.chromLayout.find(c => c.ch.slot_id === clFrom.ch.slot_id) || null;
+  }
+
+  function bgOpacityFor(t, minOp = 0.22) {
+    if (!state.spotlight) return 0.88;
+    const dip = smooth(0.02, 0.16, t) * (1 - smooth(0.84, 0.98, t));
+    return lerp(1, minOp, dip);
+  }
+
+  // =========================================================================
+  // 1. INVERSION CHOREOGRAPHY — True Rigid-Body 180° Rotation
+  // =========================================================================
+  function renderInversion(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const ci = c.chrom_from_idx;
+    const clA = lFrom.chromLayout[ci];
+    const clB = lTo.chromLayout[c.chrom_to_idx];
+    const te = ease(t);
+    const bgOp = bgOpacityFor(t, 0.24);
+
+    // Phase timing
+    const uOpen = smooth(0.00, 0.24, t);
+    const uRot = smooth(0.24, 0.78, t);
+    const uClose = smooth(0.78, 1.00, t);
+    const gap = 14 * uOpen * (1 - uClose);
+    const angle = 180 * uRot;
+    const lift = 1 + 0.09 * Math.sin(Math.PI * uRot);
+    const partShift = 22 * uOpen * (1 - uClose);
+
+    const phaseLabel =
+      t < 0.24 ? "1. Breakpoints" :
+      t < 0.78 ? `2. Rotate ${Math.round(angle)}°` :
+      "3. Re-ligate";
+
+    let body = "";
+    // Background chromosomes (gently part immediate left/right neighbors for rotation room)
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === ci) continue;
+      const toCl = findToChrom(cl, lTo);
+      let sx = 0;
+      if (cl.idx === ci - 1) sx = -partShift;
+      else if (cl.idx === ci + 1) sx = partShift;
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label, sx);
+    }
+
+    const leftItems = c.left_uids.map(u => clA.blockMap.get(u)).filter(Boolean);
+    const midItems = c.mid_uids.map(u => clA.blockMap.get(u)).filter(Boolean);
+    const rightItems = c.right_uids.map(u => clA.blockMap.get(u)).filter(Boolean);
+
+    const segTop = midItems.length ? Math.min(...midItems.map(x => x.y)) : clA.top;
+    const segBot = midItems.length ? Math.max(...midItems.map(x => x.y + x.h)) : clA.bot;
+    const segH = Math.max(12, segBot - segTop);
+    const segCy = (segTop + segBot) / 2;
+    const R = clamp(segH * 0.52 + 16, 30, 92);
+    const clearR = Math.max(R, segH * 0.52 + 10);
+
+    // Ensure full horizontal clearance for rotation rod + arc when chromosome sits near stage edges
+    const baseCx = lerp(clA.cx, clB.cx, te);
+    const safeCx = clamp(baseCx, clearR + 18, STAGE_W - clearR - 74);
+    const shiftFrac = uOpen * (1 - uClose);
+    const cx = lerp(baseCx, safeCx, shiftFrac);
+    const w = lerp(clA.barW, clB.barW, te);
+
+    // Subtle focus halo on the participating chromosome
+    const focusOp = smooth(0.0, 0.12, t) * (1 - smooth(0.88, 1.0, t));
+    body += svgChromShell(cx, clA.top - gap, w, clA.barH + 2 * gap, {
+      opacity: 0.95,
+      stroke: focusOp > 0.1 ? EVENT_THEME.inversion.color : "#94a3b8",
+      strokeWidth: focusOp > 0.1 ? 1.4 : 1.15,
+      dashed: focusOp > 0.1,
+      glowColor: focusOp > 0.1 ? EVENT_THEME.inversion.color : null,
+      label: (t > 0.5 ? clB : clA).ch.chr_id,
+      subLabel: c.is_single_block ? "single-block INV" : `${midItems.length}-block INV`,
+    });
+
+    // Flanking upper arm (shifts up by -gap)
+    for (const bi of leftItems) {
+      body += svgBlockAt(cx, bi.cy - gap, bi.b, w, bi.h, {
+        chrId: clA.ch.chr_id, stateLabel: lFrom.st.label, reversed: clA.ch.display_reversed,
+      });
+    }
+    // Flanking lower arm (shifts down by +gap)
+    for (const bi of rightItems) {
+      body += svgBlockAt(cx, bi.cy + gap, bi.b, w, bi.h, {
+        chrId: clA.ch.chr_id, stateLabel: lFrom.st.label, reversed: clA.ch.display_reversed,
+      });
+    }
+
+    // Curved 180° rotation guide arcs around pivot (cx, segCy)
+    const arcOp = smooth(0.10, 0.26, t) * (1 - smooth(0.76, 0.90, t));
+    if (arcOp > 0.02) {
+      body += `<g opacity="${arcOp.toFixed(3)}" pointer-events="none">`;
+      body += `<path d="M ${(cx + 5).toFixed(1)} ${(segCy - R).toFixed(1)} A ${R.toFixed(1)} ${R.toFixed(1)} 0 0 1 ${(cx + 5).toFixed(1)} ${(segCy + R).toFixed(1)}" ` +
+        `fill="none" stroke="${EVENT_THEME.inversion.color}" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-inv)"/>`;
+      body += `<path d="M ${(cx - 5).toFixed(1)} ${(segCy + R).toFixed(1)} A ${R.toFixed(1)} ${R.toFixed(1)} 0 0 1 ${(cx - 5).toFixed(1)} ${(segCy - R).toFixed(1)}" ` +
+        `fill="none" stroke="${EVENT_THEME.inversion.color}" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-inv)"/>`;
+      body += `<circle cx="${cx.toFixed(1)}" cy="${segCy.toFixed(1)}" r="3.5" fill="${EVENT_THEME.inversion.color}"/>`;
+      const pillX = cx + clearR + 10;
+      body += `<rect x="${pillX.toFixed(1)}" y="${(segCy - 10).toFixed(1)}" width="54" height="20" rx="10" fill="${EVENT_THEME.inversion.soft}" stroke="${EVENT_THEME.inversion.border}"/>`;
+      body += `<text x="${(pillX + 27).toFixed(1)}" y="${(segCy + 0.5).toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-family="${MONO}" font-size="10" font-weight="700" fill="${EVENT_THEME.inversion.color}">↻ ${Math.round(angle)}°</text>`;
+      body += `</g>`;
+    }
+
+    // Breakpoint cut marks (Phase 1 -> Phase 2)
+    const cutOp = smooth(0.05, 0.22, t) * (1 - smooth(0.74, 0.86, t));
+    if (c.break_top) {
+      body += svgCutMark(cx, segTop - gap * 0.5, w, cutOp, "#dc2626", `${c.break_top[0]}|${c.break_top[1]}`);
+    }
+    if (c.break_bot) {
+      body += svgCutMark(cx, segBot + gap * 0.5, w, cutOp, "#dc2626", `${c.break_bot[0]}|${c.break_bot[1]}`);
+    }
+
+    // THE RIGID INVERTED SEGMENT — rotates as ONE solid 2D body around (cx, segCy)!
+    const elev = uRot > 0.01 && uRot < 0.99;
+    body += `<g transform="translate(${cx.toFixed(2)},${segCy.toFixed(2)}) rotate(${angle.toFixed(2)}) scale(${lift.toFixed(3)})">`;
+    if (elev) {
+      body += `<rect x="${(-w / 2 + 2).toFixed(2)}" y="${(-segH / 2 + 3.5).toFixed(2)}" width="${w.toFixed(2)}" height="${segH.toFixed(2)}" rx="3" fill="#0f172a" fill-opacity="0.18" pointer-events="none"/>`;
+    }
+    if (focusOp > 0.05) {
+      body += `<rect x="${(-w / 2 - 2.5).toFixed(2)}" y="${(-segH / 2 - 2).toFixed(2)}" width="${(w + 5).toFixed(2)}" height="${(segH + 4).toFixed(2)}" ` +
+        `rx="3" fill="none" stroke="${EVENT_THEME.inversion.color}" stroke-width="1.8" opacity="${focusOp.toFixed(3)}"/>`;
+    }
+    for (const bi of midItems) {
+      const localCy = bi.cy - segCy;
+      body += `<g transform="translate(0,${localCy.toFixed(2)})">` +
+        svgBlockLocal(bi.b, w, bi.h, colorForBlock(bi.b), {
+          highlight: true,
+          extraDeg: 0,
+          parentDeg: angle,
+          chrId: clA.ch.chr_id,
+          stateLabel: lFrom.st.label,
+          reversed: clA.ch.display_reversed,
+          keepLabelUpright: true,
+        }) + `</g>`;
+    }
+    body += `</g>`;
+
+    // Ligation flash rings in Phase 3
+    if (uClose > 0.15) {
+      const uFlash = clamp((uClose - 0.15) / 0.85, 0, 1);
+      if (c.break_top) body += svgLigationRing(cx, segTop, uFlash, EVENT_THEME.eej.color);
+      if (c.break_bot) body += svgLigationRing(cx, segBot, uFlash, EVENT_THEME.eej.color);
+    }
+
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 2. RECIPROCAL TRANSLOCATION (RCT / RTA) — True X-Crossover Arm Exchange!
+  // =========================================================================
+  function renderRct(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const clA0 = lFrom.chromLayout[c.chr_a_from];
+    const clB0 = lFrom.chromLayout[c.chr_b_from];
+    const clA1 = lTo.chromLayout[c.chr_a_to];
+    const clB1 = lTo.chromLayout[c.chr_b_to];
+    const te = ease(t);
+    const bgOp = bgOpacityFor(t, 0.18);
+
+    // 4 phases: 0..0.24 Synapsis | 0.24..0.36 Break | 0.36..0.78 Cross-over | 0.78..1.00 Ligate & return
+    const uSyn = smooth(0.00, 0.24, t);
+    const uBrk = smooth(0.24, 0.36, t);
+    const uCross = smooth(0.36, 0.78, t);
+    const uLig = smooth(0.78, 0.90, t);
+    const uRet = smooth(0.84, 1.00, t);
+
+    const phaseLabel =
+      t < 0.24 ? "1. Synapsis" :
+      t < 0.36 ? "2. Double-Strand Break" :
+      t < 0.78 ? "3. Reciprocal Cross-Over" :
+      "4. Ligate & Settle";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_a_from || cl.idx === c.chr_b_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    // Spotlight pairing geometry (center stage, breakpoints aligned at y = breakY)
+    const spotW = clamp(Math.max(clA0.barW, 26), 24, 34);
+    const spotAx = STAGE_W / 2 - 82;
+    const spotBx = STAGE_W / 2 + 82;
+
+    // Gather the 4 arms in recombination orientation (using to_state block order/ori for b_top/b_bot when flipped)
+    const getArm = (uids, layout) => uids.map(u => layout.uidMap.get(u)).filter(Boolean);
+    const aTop0 = getArm(c.a_top_uids, lFrom);
+    const aBot0 = getArm(c.a_bot_uids, lFrom);
+    const bTop1 = getArm(c.b_top_uids, lTo);
+    const bBot1 = getArm(c.b_bot_uids, lTo);
+    const aTop1 = getArm(c.a_top_uids, lTo);
+    const aBot1 = getArm(c.a_bot_uids, lTo);
+
+    const sumH = arr => arr.reduce((s, x) => s + x.h, 0);
+    const rawATopH = sumH(aTop0), rawABotH = sumH(aBot0);
+    const rawBTopH = sumH(bTop1), rawBBotH = sumH(bBot1);
+    const maxTop = Math.max(rawATopH, rawBTopH, 24);
+    const maxBot = Math.max(rawABotH, rawBBotH, 24);
+    const availH = STAGE_H - TOP_HUD_H - 118;
+    const spotScale = Math.min(1.04, availH / Math.max(1, maxTop + maxBot + 48));
+
+    const aTopH = rawATopH * spotScale, aBotH = rawABotH * spotScale;
+    const bTopH = rawBTopH * spotScale, bBotH = rawBBotH * spotScale;
+    const breakY = clamp(TOP_HUD_H + 66 + maxTop * spotScale, TOP_HUD_H + 104, STAGE_H - 126);
+    const gap = 16 * uBrk * (1 - uLig);
+
+    // Helper: position one arm smoothly through Phase 1 (from -> spot) -> Phase 2..3 (spot/cross) -> Phase 4 (spot -> to)
+    function armCenterAndScale(uidList, fromLayout, toLayout, spotStartX, spotStartY, spotEndX, spotEndY, {
+      arcDy = 0,
+      tiltDeg = 0,
+      synFlipB = false,
+      elevScale = 0,
+    } = {}) {
+      // Starting position in from_state
+      const fItems = getArm(uidList, fromLayout);
+      const tItems = getArm(uidList, toLayout);
+      const fTop = Math.min(...fItems.map(x => x.y));
+      const fBot = Math.max(...fItems.map(x => x.y + x.h));
+      const fCx = fItems[0].cx;
+      const fCy = (fTop + fBot) / 2;
+      const fW = fItems[0].w;
+
+      const tTop = Math.min(...tItems.map(x => x.y));
+      const tBot = Math.max(...tItems.map(x => x.y + x.h));
+      const tCx = tItems[0].cx;
+      const tCy = (tTop + tBot) / 2;
+      const tW = tItems[0].w;
+
+      // Cross-over Bézier midpoint between spotStart and spotEnd
+      const midX = lerp(spotStartX, spotEndX, uCross);
+      const midY = lerp(spotStartY, spotEndY, uCross) + arcDy * Math.sin(Math.PI * uCross);
+
+      let cx, cy, w, hScale, rot = 0, sc = 1;
+      if (t < 0.24) {
+        cx = lerp(fCx, spotStartX, uSyn);
+        cy = lerp(fCy, spotStartY, uSyn);
+        w = lerp(fW, spotW, uSyn);
+        hScale = lerp(1, spotScale, uSyn);
+        rot = synFlipB ? 180 * uSyn : 0;
+      } else if (t < 0.84) {
+        cx = midX;
+        cy = midY;
+        w = spotW;
+        hScale = spotScale;
+        rot = (synFlipB ? 180 : 0) + tiltDeg * Math.sin(Math.PI * uCross);
+        sc = 1 + elevScale * Math.sin(Math.PI * uCross);
+      } else {
+        cx = lerp(spotEndX, tCx, uRet);
+        cy = lerp(spotEndY, tCy, uRet);
+        w = lerp(spotW, tW, uRet);
+        hScale = lerp(spotScale, 1, uRet);
+        rot = synFlipB ? 180 : 0;
+      }
+      return { cx, cy, w, hScale, rot, sc, fItems, tItems };
+    }
+
+    // Spotlight synapsis frame & guides
+    const synGuideOp = smooth(0.14, 0.26, t) * (1 - smooth(0.80, 0.92, t));
+    if (synGuideOp > 0.02) {
+      const boxTop = Math.max(TOP_HUD_H + 12, breakY - maxTop * spotScale - 48);
+      const boxBot = Math.min(STAGE_H - 12, breakY + maxBot * spotScale + 44);
+      body += `<g opacity="${synGuideOp.toFixed(3)}" pointer-events="none">`;
+      body += `<rect x="${(spotAx - 62).toFixed(1)}" y="${boxTop.toFixed(1)}" width="${(spotBx - spotAx + 124).toFixed(1)}" height="${(boxBot - boxTop).toFixed(1)}" ` +
+        `rx="12" fill="#faf5ff" fill-opacity="0.78" stroke="#d8b4fe" stroke-width="1.2"/>`;
+      body += `<line x1="${(spotAx - 38).toFixed(1)}" y1="${breakY.toFixed(1)}" x2="${(spotBx + 38).toFixed(1)}" y2="${breakY.toFixed(1)}" ` +
+        `stroke="${EVENT_THEME.rct.color}" stroke-width="1.2" stroke-dasharray="5 4" stroke-opacity="0.65"/>`;
+      body += `<text x="${spotAx.toFixed(1)}" y="${(boxTop + 17).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="10.5" font-weight="700" fill="${EVENT_THEME.rct.color}">${esc(clA0.ch.chr_id)}</text>`;
+      body += `<text x="${spotBx.toFixed(1)}" y="${(boxTop + 17).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="10.5" font-weight="700" fill="${EVENT_THEME.rct.color}">${esc(clB0.ch.chr_id)}${c.flip_b_synapsis ? " (180°)" : ""}</text>`;
+      body += `</g>`;
+    }
+
+    // X-CROSSOVER TRAJECTORY GUIDE ARROWS (unmistakable crossing X between lower arms!)
+    const crossGuideOp = smooth(0.26, 0.38, t) * (1 - smooth(0.76, 0.88, t));
+    if (crossGuideOp > 0.02) {
+      const yA = breakY + 16 + aBotH / 2;
+      const yB = breakY + 16 + bBotH / 2;
+      const midX = (spotAx + spotBx) / 2;
+      const midY = (yA + yB) / 2;
+      body += `<g opacity="${crossGuideOp.toFixed(3)}" pointer-events="none">`;
+      // X-crossing dashed cubic Béziers
+      body += `<path d="M ${(spotAx + spotW / 2 + 4).toFixed(1)} ${yA.toFixed(1)} C ${midX.toFixed(1)} ${(yA - 36).toFixed(1)}, ${midX.toFixed(1)} ${(yB - 36).toFixed(1)}, ${(spotBx - spotW / 2 - 4).toFixed(1)} ${yB.toFixed(1)}" ` +
+        `fill="none" stroke="${EVENT_THEME.rct.color}" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-rct)"/>`;
+      body += `<path d="M ${(spotBx - spotW / 2 - 4).toFixed(1)} ${yB.toFixed(1)} C ${midX.toFixed(1)} ${(yB + 28).toFixed(1)}, ${midX.toFixed(1)} ${(yA + 28).toFixed(1)}, ${(spotAx + spotW / 2 + 4).toFixed(1)} ${yA.toFixed(1)}" ` +
+        `fill="none" stroke="#9333ea" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arr-rct)"/>`;
+      // Subtle glowing X badge at crossover center
+      body += `<circle cx="${midX.toFixed(1)}" cy="${midY.toFixed(1)}" r="12" fill="#ffffff" stroke="${EVENT_THEME.rct.border}" stroke-width="1.4"/>`;
+      body += `<text x="${midX.toFixed(1)}" y="${(midY + 0.5).toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-family="${MONO}" font-size="11" font-weight="800" fill="${EVENT_THEME.rct.color}">✕</text>`;
+      body += `</g>`;
+    }
+
+    // Draw an arm as a rigid stacked segment (using to_state block order/ori if synFlipB finished)
+    function drawArm(armSpec, uidList, chrId, useToOrder, elevated) {
+      const srcItems = useToOrder ? armSpec.tItems : armSpec.fItems;
+      const totH = srcItems.reduce((s, x) => s + x.h, 0) * armSpec.hScale;
+      const w = armSpec.w;
+      const effRot = useToOrder ? (armSpec.rot - (c.flip_b_synapsis ? 180 : 0)) : armSpec.rot;
+      let g = `<g transform="translate(${armSpec.cx.toFixed(2)},${armSpec.cy.toFixed(2)}) rotate(${effRot.toFixed(2)}) scale(${armSpec.sc.toFixed(3)})">`;
+      if (elevated) {
+        g += `<rect x="${(-w / 2 + 2.5).toFixed(2)}" y="${(-totH / 2 + 4).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(totH + 3).toFixed(2)}" rx="4" fill="#0f172a" fill-opacity="0.18" pointer-events="none"/>`;
+      }
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-totH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(totH + 3).toFixed(2)}" rx="4" fill="#f8fafc" stroke="${elevated ? EVENT_THEME.rct.color : "#64748b"}" stroke-width="${elevated ? 1.6 : 1.1}"/>`;
+      let cursor = -totH / 2;
+      for (const bi of srcItems) {
+        const bh = bi.h * armSpec.hScale;
+        const bCy = cursor + bh / 2;
+        g += `<g transform="translate(0,${bCy.toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: elevated,
+            parentDeg: effRot,
+            chrId,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+        cursor += bh;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    // Compute positions of all 4 arms
+    const aTopSpec = armCenterAndScale(
+      c.a_top_uids, lFrom, lTo,
+      spotAx, breakY - gap - aTopH / 2,
+      spotAx, breakY - gap - aTopH / 2
+    );
+    const bTopSpec = armCenterAndScale(
+      c.b_top_uids, lFrom, lTo,
+      spotBx, breakY - gap - bTopH / 2,
+      spotBx, breakY - gap - bTopH / 2,
+      { synFlipB: c.flip_b_synapsis }
+    );
+    // Back crossing arm (B_bot: Right -> Left, dipping slightly lower)
+    const bBotSpec = armCenterAndScale(
+      c.b_bot_uids, lFrom, lTo,
+      spotBx, breakY + gap + bBotH / 2,
+      spotAx, breakY + gap + bBotH / 2,
+      { arcDy: 26, tiltDeg: 6, synFlipB: c.flip_b_synapsis, elevScale: -0.02 }
+    );
+    // Front crossing arm (A_bot: Left -> Right, arcing slightly higher with drop shadow!)
+    const aBotSpec = armCenterAndScale(
+      c.a_bot_uids, lFrom, lTo,
+      spotAx, breakY + gap + aBotH / 2,
+      spotBx, breakY + gap + aBotH / 2,
+      { arcDy: -34, tiltDeg: -7, elevScale: 0.06 }
+    );
+
+    const crossing = uCross > 0.02 && uCross < 0.98;
+    // Draw order: stationary top arms -> back crossing arm -> front crossing arm (true 3D over/under!)
+    body += drawArm(aTopSpec, c.a_top_uids, clA0.ch.chr_id, false, false);
+    body += drawArm(bTopSpec, c.b_top_uids, clB0.ch.chr_id, c.flip_b_synapsis && t >= 0.24, false);
+    body += drawArm(bBotSpec, c.b_bot_uids, clB0.ch.chr_id, c.flip_b_synapsis && t >= 0.24, crossing);
+    body += drawArm(aBotSpec, c.a_bot_uids, clA0.ch.chr_id, false, crossing);
+
+    // Cleavage marks at breakpoints during Phase 2
+    const brkOp = smooth(0.22, 0.30, t) * (1 - smooth(0.38, 0.50, t));
+    body += svgCutMark(spotAx, breakY, spotW, brkOp, "#dc2626");
+    body += svgCutMark(spotBx, breakY, spotW, brkOp, "#dc2626");
+
+    // Ligation flash rings at both recombinant junctions in Phase 4
+    if (uLig > 0.1) {
+      const uF = clamp((uLig - 0.1) / 0.9, 0, 1);
+      body += svgLigationRing(spotAx, breakY, uF, EVENT_THEME.eej.color);
+      body += svgLigationRing(spotBx, breakY, uF, EVENT_THEME.eej.color);
+    }
+
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 3. END-TO-END JOINING (EEJ) & FUSION — True Telomere-to-Telomere Fusion!
+  // =========================================================================
+  function renderEejOrFusion(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const clA0 = lFrom.chromLayout[c.chr_a_from];
+    const clB0 = lFrom.chromLayout[c.chr_b_from];
+    const clTo = lTo.chromLayout[c.chr_to];
+    const te = ease(t);
+    const theme = EVENT_THEME[step.kind] || EVENT_THEME.eej;
+    const bgOp = bgOpacityFor(t, 0.22);
+
+    // 3 phases: 0..0.36 Approach & Orient | 0.36..0.72 End-to-End Fuse | 0.72..1.00 Reflow
+    const uApp = smooth(0.00, 0.36, t);
+    const uFuse = smooth(0.36, 0.72, t);
+    const uSet = smooth(0.72, 1.00, t);
+
+    const phaseLabel =
+      t < 0.36 ? (c.flip_a || c.flip_b ? "1. Approach & Orient 180°" : "1. Telomere Approach") :
+      t < 0.72 ? (c.is_eej ? "2. End-to-End Joining" : "2. Chromosome Fusion") :
+      "3. Karyotype Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_a_from || cl.idx === c.chr_b_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    const spotX = STAGE_W / 2;
+    const spotW = clamp(Math.max(clA0.barW, 26), 24, 34);
+    const availH = STAGE_H - TOP_HUD_H - 134;
+    const spotScale = Math.min(0.98, availH / Math.max(1, clA0.barH + clB0.barH + 62));
+    const hA = clA0.barH * spotScale;
+    const hB = clB0.barH * spotScale;
+    const totalSpotH = hA + hB;
+    const spotTop = Math.max(TOP_HUD_H + 66, TOP_HUD_H + (STAGE_H - TOP_HUD_H) / 2 - totalSpotH / 2 + 16);
+    const joinY = spotTop + hA;
+    const gap = 26 * (1 - uFuse);
+
+    // Spotlight backdrop
+    const spotOp = smooth(0.08, 0.24, t) * (1 - smooth(0.74, 0.88, t));
+    if (spotOp > 0.02) {
+      const boxTop = Math.max(TOP_HUD_H + 10, spotTop - 48);
+      const boxBot = Math.min(STAGE_H - 10, spotTop + totalSpotH + 38);
+      body += `<g opacity="${spotOp.toFixed(3)}" pointer-events="none">`;
+      body += `<rect x="${(spotX - 96).toFixed(1)}" y="${boxTop.toFixed(1)}" width="192" height="${(boxBot - boxTop).toFixed(1)}" ` +
+        `rx="12" fill="${theme.soft}" fill-opacity="0.82" stroke="${theme.border}" stroke-width="1.2"/>`;
+      if (gap > 4) {
+        body += `<path d="M ${(spotX + spotW / 2 + 16).toFixed(1)} ${(joinY - gap - 6).toFixed(1)} L ${(spotX + spotW / 2 + 16).toFixed(1)} ${(joinY - 4).toFixed(1)}" stroke="${theme.color}" stroke-width="2" marker-end="url(#arr-eej)"/>`;
+        body += `<path d="M ${(spotX + spotW / 2 + 16).toFixed(1)} ${(joinY + gap + 6).toFixed(1)} L ${(spotX + spotW / 2 + 16).toFixed(1)} ${(joinY + 4).toFixed(1)}" stroke="${theme.color}" stroke-width="2" marker-end="url(#arr-eej)"/>`;
+      }
+      const evHint = step.evidence && step.evidence.its_head_to_head
+        ? "Head-to-head ITS scar supported"
+        : (step.evidence && step.evidence.its_scar === "present"
+          ? "ITS scar supported"
+          : (c.is_eej ? "Telomere-to-telomere EEJ" : "End-to-end fusion"));
+      body += `<text x="${spotX.toFixed(1)}" y="${(boxTop + 17).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="10" font-weight="700" fill="${theme.color}">${esc(evHint)}</text>`;
+      body += `</g>`;
+    }
+
+    // Compute smooth position & orientation of Chr A (top) and Chr B (bottom)
+    // In to_state, locate where a_uids and b_uids land inside clTo
+    const aToBlocks = c.a_uids.map(u => clTo.blockMap.get(u)).filter(Boolean);
+    const bToBlocks = c.b_uids.map(u => clTo.blockMap.get(u)).filter(Boolean);
+    const aToCy = aToBlocks.length
+      ? (Math.min(...aToBlocks.map(x => x.y)) + Math.max(...aToBlocks.map(x => x.y + x.h))) / 2
+      : clTo.cy - clTo.barH * 0.25;
+    const bToCy = bToBlocks.length
+      ? (Math.min(...bToBlocks.map(x => x.y)) + Math.max(...bToBlocks.map(x => x.y + x.h))) / 2
+      : clTo.cy + clTo.barH * 0.25;
+    const aToH = aToBlocks.reduce((s, x) => s + x.h, 0) || clA0.barH;
+    const bToH = bToBlocks.reduce((s, x) => s + x.h, 0) || clB0.barH;
+
+    function drawFusingHalf(clOrig, hSpot, targetSpotCy, toCy, toH, flipFlag, isTop) {
+      let cx, cy, w, curH, rot;
+      if (t < 0.36) {
+        cx = lerp(clOrig.cx, spotX, uApp);
+        cy = lerp(clOrig.cy, targetSpotCy, uApp);
+        w = lerp(clOrig.barW, spotW, uApp);
+        curH = lerp(clOrig.barH, hSpot, uApp);
+        rot = flipFlag ? 180 * uApp : 0;
+      } else if (t < 0.72) {
+        cx = spotX;
+        cy = targetSpotCy;
+        w = spotW;
+        curH = hSpot;
+        rot = flipFlag ? 180 : 0;
+      } else {
+        cx = lerp(spotX, clTo.cx, uSet);
+        cy = lerp(targetSpotCy, toCy, uSet);
+        w = lerp(spotW, clTo.barW, uSet);
+        curH = lerp(hSpot, toH, uSet);
+        rot = flipFlag ? 180 : 0;
+      }
+      const hScale = curH / Math.max(1, clOrig.barH);
+      let g = `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)}) rotate(${rot.toFixed(2)})">`;
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-curH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(curH + 3).toFixed(2)}" ` +
+        `rx="${Math.min(w / 2, 7).toFixed(1)}" fill="#f8fafc" stroke="${theme.color}" stroke-width="1.4"/>`;
+      // Glowing facing telomere cap during approach/fusion
+      const capOp = smooth(0.10, 0.30, t) * (1 - smooth(0.68, 0.80, t));
+      if (capOp > 0.02) {
+        // Which local end faces the junction?
+        // If isTop & !flipFlag -> local bottom; if isTop & flipFlag -> local top
+        // If !isTop & !flipFlag -> local top; if !isTop & flipFlag -> local bottom
+        const localBottomFaces = isTop ? !flipFlag : flipFlag;
+        const capY = localBottomFaces ? curH / 2 : -curH / 2;
+        const capCurve = localBottomFaces ? curH / 2 + 7 : -curH / 2 - 7;
+        g += `<path d="M ${(-w / 2).toFixed(1)} ${capY.toFixed(1)} Q 0 ${capCurve.toFixed(1)} ${(w / 2).toFixed(1)} ${capY.toFixed(1)}" ` +
+          `fill="none" stroke="${theme.color}" stroke-width="3.6" stroke-linecap="round" opacity="${capOp.toFixed(3)}"/>`;
+      }
+      for (const bi of clOrig.blocks) {
+        const localCy = (bi.cy - clOrig.cy) * hScale;
+        const bh = bi.h * hScale;
+        g += `<g transform="translate(0,${localCy.toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: t > 0.1 && t < 0.85,
+            parentDeg: rot,
+            chrId: clOrig.ch.chr_id,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    body += drawFusingHalf(clA0, hA, joinY - gap - hA / 2, aToCy, aToH, c.flip_a, true);
+    body += drawFusingHalf(clB0, hB, joinY + gap + hB / 2, bToCy, bToH, c.flip_b, false);
+
+    // Contact fusion ring / ITS scar flash!
+    if (uFuse > 0.62 && uSet < 0.35) {
+      const uRing = clamp((t - 0.58) / 0.22, 0, 1);
+      body += svgLigationRing(spotX, joinY, uRing, theme.color);
+    }
+
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 4. CHROMOSOME FISSION — True Cleavage & Separation
+  // =========================================================================
+  function renderFission(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const cl0 = lFrom.chromLayout[c.chr_from];
+    const clTop1 = lTo.chromLayout[c.chr_top_to];
+    const clBot1 = lTo.chromLayout[c.chr_bot_to];
+    const te = ease(t);
+    const bgOp = bgOpacityFor(t, 0.25);
+
+    const uCut = smooth(0.00, 0.32, t);
+    const uSep = smooth(0.32, 0.70, t);
+    const uRef = smooth(0.70, 1.00, t);
+
+    const phaseLabel =
+      t < 0.32 ? "1. Breakpoint Cleavage" :
+      t < 0.70 ? "2. Fragment Separation" :
+      "3. Karyotype Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    const topItems = c.top_uids.map(u => cl0.blockMap.get(u)).filter(Boolean);
+    const botItems = c.bot_uids.map(u => cl0.blockMap.get(u)).filter(Boolean);
+    const topH0 = topItems.reduce((s, x) => s + x.h, 0);
+    const botH0 = botItems.reduce((s, x) => s + x.h, 0);
+    const cutY = cl0.top + topH0;
+
+    function drawHalf(items, h0, origCy, clTarget, sepDx, sepDy) {
+      const midCx = cl0.cx + sepDx * uSep;
+      const midCy = origCy + sepDy * uSep;
+      const cx = lerp(midCx, clTarget.cx, uRef);
+      const cy = lerp(midCy, clTarget.cy, uRef);
+      const w = lerp(cl0.barW, clTarget.barW, uRef);
+      const curH = lerp(h0, clTarget.barH, uRef);
+      const hScale = curH / Math.max(1, h0);
+      let g = `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)})">`;
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-curH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(curH + 3).toFixed(2)}" ` +
+        `rx="${Math.min(w / 2, 7).toFixed(1)}" fill="#f8fafc" stroke="${EVENT_THEME.fission.color}" stroke-width="1.35"/>`;
+      let cur = -curH / 2;
+      for (const bi of items) {
+        const bh = bi.h * hScale;
+        g += `<g transform="translate(0,${(cur + bh / 2).toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: t > 0.05 && t < 0.85,
+            chrId: t > 0.5 ? clTarget.ch.chr_id : cl0.ch.chr_id,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+        cur += bh;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    body += drawHalf(topItems, topH0, cl0.top + topH0 / 2, clTop1, -24, -15);
+    body += drawHalf(botItems, botH0, cutY + botH0 / 2, clBot1, 24, 15);
+
+    const cutOp = smooth(0.06, 0.24, t) * (1 - smooth(0.46, 0.62, t));
+    body += svgCutMark(cl0.cx, cutY, cl0.barW, cutOp, EVENT_THEME.fission.color, `${c.break_pair[0]}|${c.break_pair[1]}`);
+
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 5. WHOLE-GENOME DUPLICATION (WGD) — Sister Copy Peeling
+  // =========================================================================
+  function renderWgd(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const uPulse = smooth(0.00, 0.24, t);
+    const uPeel = smooth(0.24, 0.68, t);
+    const uGrid = smooth(0.68, 1.00, t);
+
+    const phaseLabel =
+      t < 0.24 ? `1. Replication (${c.factor}×)` :
+      t < 0.68 ? "2. Sister Copy Splitting" :
+      "3. Polyploid Karyotype";
+
+    let body = "";
+    const factor = c.factor || 2;
+
+    for (const pair of (c.pairs || [])) {
+      const cl0 = lFrom.chromLayout[pair.from_idx];
+      const toList = pair.to_indices.map(idx => lTo.chromLayout[idx]).filter(Boolean);
+      const peelSpread = Math.max(14, cl0.barW * 0.68);
+
+      // Golden replication bracket during peeling phase (sits cleanly below the chr label)
+      const brkOp = smooth(0.18, 0.34, t) * (1 - smooth(0.66, 0.80, t));
+      if (brkOp > 0.02 && toList.length >= 2) {
+        const halfW = peelSpread * (factor - 1) * uPeel + cl0.barW * 0.5 + 3;
+        body += `<path d="M ${(cl0.cx - halfW).toFixed(1)} ${(cl0.top - 5).toFixed(1)} L ${(cl0.cx - halfW).toFixed(1)} ${(cl0.top - 11).toFixed(1)} ` +
+          `L ${(cl0.cx + halfW).toFixed(1)} ${(cl0.top - 11).toFixed(1)} L ${(cl0.cx + halfW).toFixed(1)} ${(cl0.top - 5).toFixed(1)}" ` +
+          `fill="none" stroke="${EVENT_THEME.wgd.color}" stroke-width="1.4" opacity="${brkOp.toFixed(3)}"/>`;
+        body += `<text x="${cl0.cx.toFixed(1)}" y="${(cl0.top - 15).toFixed(1)}" text-anchor="middle" font-family="${MONO}" font-size="9" font-weight="600" fill="#334155" opacity="${brkOp.toFixed(3)}">${esc(cl0.ch.chr_id)}</text>`;
+      }
+
+      toList.forEach((cl1, copyIdx) => {
+        const offsetSign = copyIdx - (toList.length - 1) / 2;
+        const peelCx = cl0.cx + offsetSign * peelSpread * 2 * uPeel;
+        const cx = lerp(peelCx, cl1.cx, uGrid);
+        const cy = lerp(cl0.cy, cl1.cy, uGrid);
+        const w = lerp(cl0.barW, cl1.barW, uGrid);
+        const h = lerp(cl0.barH, cl1.barH, uGrid);
+        const top = cy - h / 2;
+        const glow = (copyIdx > 0 && uPulse > 0.1 && uGrid < 0.8) || (uPulse > 0.1 && uPeel < 0.2);
+
+        body += svgChromShell(cx, top, w, h, {
+          opacity: copyIdx === 0 ? 1 : smooth(0.14, 0.32, t),
+          stroke: glow ? EVENT_THEME.wgd.color : "#94a3b8",
+          glowColor: glow ? EVENT_THEME.wgd.color : null,
+          label: uGrid > 0.45 ? cl1.ch.chr_id : (brkOp > 0.2 ? "" : (copyIdx === 0 ? cl0.ch.chr_id : "")),
+        });
+
+        const hScale = h / Math.max(1, cl0.barH);
+        const copyOp = copyIdx === 0 ? 1 : smooth(0.14, 0.34, t);
+        for (const bi of cl0.blocks) {
+          const bCy = cy + (bi.cy - cl0.cy) * hScale;
+          const bh = bi.h * hScale;
+          body += svgBlockAt(cx, bCy, bi.b, w, bh, {
+            opacity: copyOp,
+            chrId: uGrid > 0.5 ? cl1.ch.chr_id : cl0.ch.chr_id,
+            stateLabel: uGrid > 0.5 ? lTo.st.label : lFrom.st.label,
+          });
+        }
+      });
+    }
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 6. SEGMENT LOSS — Excision & Fade
+  // =========================================================================
+  function renderLoss(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const lostSet = new Set(c.lost_uids || []);
+    const affSet = new Set(c.affected_from_chroms || []);
+    const te = ease(t);
+    const uExc = smooth(0.28, 0.74, t);
+    const uClose = smooth(0.50, 1.00, t);
+    const bgOp = bgOpacityFor(t, 0.28);
+
+    const phaseLabel =
+      t < 0.28 ? "1. Mark Lost Block(s)" :
+      t < 0.74 ? "2. Excision" :
+      "3. Close & Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      const toCl = findToChrom(cl, lTo);
+      if (!affSet.has(cl.idx)) {
+        body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+        continue;
+      }
+      const cx = toCl ? lerp(cl.cx, toCl.cx, uClose) : cl.cx;
+      const top = toCl ? lerp(cl.top, toCl.top, uClose) : cl.top;
+      const w = toCl ? lerp(cl.barW, toCl.barW, uClose) : cl.barW;
+      const h = toCl ? lerp(cl.barH, toCl.barH, uClose) : cl.barH;
+      const shellOp = toCl ? 1 : (1 - uExc);
+      body += svgChromShell(cx, top, w, h, {
+        opacity: shellOp,
+        stroke: EVENT_THEME.loss.color,
+        label: (toCl && uClose > 0.5 ? toCl : cl).ch.chr_id,
+        labelOpacity: shellOp,
+      });
+
+      for (const bi of cl.blocks) {
+        if (lostSet.has(bi.b.uid)) {
+          const lx = cl.cx + 26 * uExc;
+          const lOp = 1 - uExc;
+          const sc = 1 - 0.35 * uExc;
+          if (lOp > 0.02) {
+            body += svgBlockAt(lx, bi.cy, bi.b, cl.barW, bi.h, {
+              opacity: lOp, scale: sc, dashBorder: true, highlight: true,
+              chrId: cl.ch.chr_id, stateLabel: lFrom.st.label,
+            });
+            body += `<text x="${(lx + cl.barW / 2 + 8).toFixed(1)}" y="${(bi.cy + 1).toFixed(1)}" dominant-baseline="central" font-family="${MONO}" font-size="11" font-weight="800" fill="${EVENT_THEME.loss.color}" opacity="${lOp.toFixed(3)}">×</text>`;
+          }
+        } else if (toCl) {
+          const tb = toCl.blockMap.get(bi.b.uid);
+          const by = tb ? lerp(bi.cy, tb.cy, uClose) : bi.cy;
+          const bh = tb ? lerp(bi.h, tb.h, uClose) : bi.h;
+          body += svgBlockAt(cx, by, bi.b, w, bh, {
+            chrId: toCl.ch.chr_id, stateLabel: uClose > 0.5 ? lTo.st.label : lFrom.st.label,
+          });
+        }
+      }
+    }
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 6b. NESTED CHROMOSOME INSERTION (NCI / NCF) — Host Opens, Guest Inserts
+  // =========================================================================
+  function renderNci(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const clHost0 = lFrom.chromLayout[c.chr_host_from];
+    const clGuest0 = lFrom.chromLayout[c.chr_guest_from];
+    const clTo = lTo.chromLayout[c.chr_to];
+    const te = ease(t);
+    const theme = EVENT_THEME.nci;
+    const bgOp = bgOpacityFor(t, 0.22);
+
+    const uOpen = smooth(0.00, 0.34, t);
+    const uIns = smooth(0.34, 0.72, t);
+    const uRef = smooth(0.72, 1.00, t);
+
+    const phaseLabel =
+      t < 0.34 ? "1. Host Cleavage & Approach" :
+      t < 0.72 ? "2. Nested Insertion & Dual Ligation" :
+      "3. Karyotype Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_host_from || cl.idx === c.chr_guest_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    const topItems = c.host_top_uids.map(u => clHost0.blockMap.get(u)).filter(Boolean);
+    const botItems = c.host_bot_uids.map(u => clHost0.blockMap.get(u)).filter(Boolean);
+    const gItems = c.guest_uids.map(u => clGuest0.blockMap.get(u)).filter(Boolean);
+    const hTop0 = topItems.reduce((s, x) => s + x.h, 0);
+    const hBot0 = botItems.reduce((s, x) => s + x.h, 0);
+    const hGuest0 = gItems.reduce((s, x) => s + x.h, 0);
+
+    const spotX = STAGE_W / 2;
+    const spotW = clamp(Math.max(clHost0.barW, 26), 24, 34);
+    const availH = STAGE_H - TOP_HUD_H - 134;
+    const spotScale = Math.min(0.95, availH / Math.max(1, hTop0 + hGuest0 + hBot0 + 48));
+    const hTop = hTop0 * spotScale;
+    const hGuest = hGuest0 * spotScale;
+    const hBot = hBot0 * spotScale;
+    const totH = hTop + hGuest + hBot;
+    const spotTop = Math.max(TOP_HUD_H + 62, TOP_HUD_H + (STAGE_H - TOP_HUD_H) / 2 - totH / 2 + 12);
+    const gapExtra = 16 * (1 - uIns);
+
+    const topSpotCy = spotTop + hTop / 2 - gapExtra / 2;
+    const guestSpotCy = spotTop + hTop + hGuest / 2;
+    const botSpotCy = spotTop + hTop + hGuest + hBot / 2 + gapExtra / 2;
+
+    const toCenterOf = uids => {
+      const bs = uids.map(u => clTo.blockMap.get(u)).filter(Boolean);
+      if (!bs.length) return { cy: clTo.cy, h: 20 };
+      const y0 = Math.min(...bs.map(x => x.y));
+      const y1 = Math.max(...bs.map(x => x.y + x.h));
+      return { cy: (y0 + y1) / 2, h: Math.max(2, y1 - y0) };
+    };
+    const topTo = toCenterOf(c.host_top_uids);
+    const gTo = toCenterOf(c.guest_uids);
+    const botTo = toCenterOf(c.host_bot_uids);
+
+    function drawSeg(items, origCl, origCy, h0, spotStartX, spotEndX, spotCy, hSpot, toSpec, rotDeg) {
+      let cx, cy, w, curH;
+      if (t < 0.34) {
+        cx = lerp(origCl.cx, spotStartX, uOpen);
+        cy = lerp(origCy, spotCy, uOpen);
+        w = lerp(origCl.barW, spotW, uOpen);
+        curH = lerp(h0, hSpot, uOpen);
+      } else if (t < 0.72) {
+        cx = lerp(spotStartX, spotEndX, uIns);
+        cy = spotCy;
+        w = spotW;
+        curH = hSpot;
+      } else {
+        cx = lerp(spotEndX, clTo.cx, uRef);
+        cy = lerp(spotCy, toSpec.cy, uRef);
+        w = lerp(spotW, clTo.barW, uRef);
+        curH = lerp(hSpot, toSpec.h, uRef);
+      }
+      const hScale = curH / Math.max(1, h0);
+      let g = `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)}) rotate(${rotDeg.toFixed(2)})">`;
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-curH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(curH + 3).toFixed(2)}" ` +
+        `rx="${Math.min(w / 2, 6).toFixed(1)}" fill="#f8fafc" stroke="${theme.color}" stroke-width="1.35"/>`;
+      let cur = -curH / 2;
+      for (const bi of items) {
+        const bh = bi.h * hScale;
+        g += `<g transform="translate(0,${(cur + bh / 2).toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: t > 0.08 && t < 0.88,
+            parentDeg: rotDeg,
+            chrId: t > 0.5 ? clTo.ch.chr_id : origCl.ch.chr_id,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+        cur += bh;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    const guestRot = c.flip_guest ? (t < 0.34 ? 180 * uOpen : 180) : 0;
+    const guestSideX = spotX + (clGuest0.cx < clHost0.cx ? -88 : 88);
+    body += drawSeg(topItems, clHost0, clHost0.top + hTop0 / 2, hTop0, spotX, spotX, topSpotCy, hTop, topTo, 0);
+    body += drawSeg(botItems, clHost0, clHost0.top + hTop0 + hBot0 / 2, hBot0, spotX, spotX, botSpotCy, hBot, botTo, 0);
+    body += drawSeg(gItems, clGuest0, clGuest0.cy, hGuest0, guestSideX, spotX, guestSpotCy, hGuest, gTo, guestRot);
+
+    const cutOp = smooth(0.05, 0.20, t) * (1 - smooth(0.32, 0.44, t));
+    body += svgCutMark(spotX, spotTop + hTop, spotW, cutOp, "#dc2626", `${c.break_host[0]}|${c.break_host[1]}`);
+    if (uIns > 0.62 && uRef < 0.35) {
+      const uRing = clamp((t - 0.58) / 0.22, 0, 1);
+      body += svgLigationRing(spotX, spotTop + hTop, uRing, theme.color);
+      body += svgLigationRing(spotX, spotTop + hTop + hGuest, uRing, theme.color);
+    }
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 6c. TERMINAL TRANSLOCATION (uRTA) — 1-Break Arm Transfer onto Telomere
+  // =========================================================================
+  function renderTranslocation(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const clA0 = lFrom.chromLayout[c.chr_a_from];
+    const clB0 = lFrom.chromLayout[c.chr_b_from];
+    const clStay1 = lTo.chromLayout[c.chr_stay_to];
+    const clJoin1 = lTo.chromLayout[c.chr_joined_to];
+    const te = ease(t);
+    const theme = EVENT_THEME.translocation;
+    const bgOp = bgOpacityFor(t, 0.24);
+
+    const uCut = smooth(0.00, 0.30, t);
+    const uXfer = smooth(0.30, 0.72, t);
+    const uRef = smooth(0.72, 1.00, t);
+
+    const phaseLabel =
+      t < 0.30 ? "1. Arm Cleavage" :
+      t < 0.72 ? "2. Terminal Arm Transfer" :
+      "3. Karyotype Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_a_from || cl.idx === c.chr_b_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    const stayItems = c.stay_uids.map(u => clA0.blockMap.get(u)).filter(Boolean);
+    const moveItems = c.move_uids.map(u => clA0.blockMap.get(u)).filter(Boolean);
+    const bItems = c.b_uids.map(u => clB0.blockMap.get(u)).filter(Boolean);
+
+    const boundsOf = (items, clFallback) => {
+      if (!items.length) return { cy: clFallback.cy, h: Math.max(10, clFallback.barH) };
+      const y0 = Math.min(...items.map(x => x.y));
+      const y1 = Math.max(...items.map(x => x.y + x.h));
+      return { cy: (y0 + y1) / 2, h: Math.max(2, y1 - y0) };
+    };
+    const stay0 = boundsOf(stayItems, clA0);
+    const move0 = boundsOf(moveItems, clA0);
+    const b0 = boundsOf(bItems, clB0);
+    const stay1 = boundsOf(c.stay_uids.map(u => clStay1.blockMap.get(u)).filter(Boolean), clStay1);
+    const move1 = boundsOf(c.move_uids.map(u => clJoin1.blockMap.get(u)).filter(Boolean), clJoin1);
+    const b1 = boundsOf(c.b_uids.map(u => clJoin1.blockMap.get(u)).filter(Boolean), clJoin1);
+
+    function drawPiece(items, origCl, p0, targetCl, p1, rotFlag, arcLift, strokeCol) {
+      const uMove = smooth(0.24, 0.88, t);
+      const cx = lerp(origCl.cx, targetCl.cx, uMove);
+      const cy = lerp(p0.cy, p1.cy, uMove) + arcLift * Math.sin(Math.PI * uMove);
+      const w = lerp(origCl.barW, targetCl.barW, uMove);
+      const curH = lerp(p0.h, p1.h, uMove);
+      const rot = rotFlag ? 180 * smooth(0.22, 0.72, t) : 0;
+      const hScale = curH / Math.max(1, p0.h);
+      let g = `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)}) rotate(${rot.toFixed(2)})">`;
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-curH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(curH + 3).toFixed(2)}" ` +
+        `rx="${Math.min(w / 2, 6).toFixed(1)}" fill="#f8fafc" stroke="${strokeCol}" stroke-width="1.35"/>`;
+      let cur = -curH / 2;
+      for (const bi of items) {
+        const bh = bi.h * hScale;
+        g += `<g transform="translate(0,${(cur + bh / 2).toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: t > 0.08 && t < 0.90,
+            parentDeg: rot,
+            chrId: t > 0.5 ? targetCl.ch.chr_id : origCl.ch.chr_id,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+        cur += bh;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    body += drawPiece(stayItems, clA0, stay0, clStay1, stay1, false, 0, "#94a3b8");
+    body += drawPiece(bItems, clB0, b0, clJoin1, b1, !!c.flip_b, 0, theme.color);
+    body += drawPiece(moveItems, clA0, move0, clJoin1, move1, !!c.flip_move, -32, theme.color);
+
+    const cutY = c.move_is_top ? (move0.cy + move0.h / 2) : (stay0.cy + stay0.h / 2);
+    const cutOp = smooth(0.05, 0.22, t) * (1 - smooth(0.38, 0.52, t));
+    body += svgCutMark(clA0.cx, cutY, clA0.barW, cutOp, "#dc2626", `${c.break_a[0]}|${c.break_a[1]}`);
+    if (uXfer > 0.65 && uRef < 0.55) {
+      const joinY = c.move_on_top ? (move1.cy + move1.h / 2) : (b1.cy + b1.h / 2);
+      body += svgLigationRing(clJoin1.cx, joinY, clamp((t - 0.58) / 0.25, 0, 1), theme.color);
+    }
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 6d. SEGMENT EXCISION (EXC) — Double Cut & Outer Arm Re-Ligation
+  // =========================================================================
+  function renderExcision(scene, step, lFrom, lTo, t) {
+    const c = step.choreo;
+    const cl0 = lFrom.chromLayout[c.chr_from];
+    const clHost1 = lTo.chromLayout[c.chr_host_to];
+    const clExc1 = lTo.chromLayout[c.chr_exc_to];
+    const te = ease(t);
+    const theme = EVENT_THEME.excision;
+    const bgOp = bgOpacityFor(t, 0.25);
+
+    const uSep = smooth(0.28, 0.70, t);
+    const uRef = smooth(0.65, 1.00, t);
+
+    const phaseLabel =
+      t < 0.28 ? "1. Dual Breakpoint Cleavage" :
+      t < 0.70 ? "2. Segment Excision & Re-Ligation" :
+      "3. Karyotype Reflow";
+
+    let body = "";
+    for (const cl of lFrom.chromLayout) {
+      if (cl.idx === c.chr_from) continue;
+      const toCl = findToChrom(cl, lTo);
+      body += drawBackgroundChrom(cl, toCl, te, bgOp, lFrom.st.label);
+    }
+
+    const leftItems = c.left_uids.map(u => cl0.blockMap.get(u)).filter(Boolean);
+    const midItems = c.mid_uids.map(u => cl0.blockMap.get(u)).filter(Boolean);
+    const rightItems = c.right_uids.map(u => cl0.blockMap.get(u)).filter(Boolean);
+    const boundsOf = (items, fb) => {
+      if (!items.length) return { cy: fb.cy, h: 10 };
+      const y0 = Math.min(...items.map(x => x.y));
+      const y1 = Math.max(...items.map(x => x.y + x.h));
+      return { cy: (y0 + y1) / 2, h: Math.max(2, y1 - y0) };
+    };
+    const l0 = boundsOf(leftItems, cl0);
+    const m0 = boundsOf(midItems, cl0);
+    const r0 = boundsOf(rightItems, cl0);
+    const l1 = boundsOf(c.left_uids.map(u => clHost1.blockMap.get(u)).filter(Boolean), clHost1);
+    const r1 = boundsOf(c.right_uids.map(u => clHost1.blockMap.get(u)).filter(Boolean), clHost1);
+    const m1 = boundsOf(c.mid_uids.map(u => clExc1.blockMap.get(u)).filter(Boolean), clExc1);
+
+    function drawPart(items, p0, targetCl, p1, dxMid, strokeCol) {
+      const cx = lerp(cl0.cx + dxMid * uSep, targetCl.cx, uRef);
+      const cy = lerp(p0.cy, p1.cy, smooth(0.32, 0.96, t));
+      const w = lerp(cl0.barW, targetCl.barW, uRef);
+      const curH = lerp(p0.h, p1.h, uRef);
+      const hScale = curH / Math.max(1, p0.h);
+      let g = `<g transform="translate(${cx.toFixed(2)},${cy.toFixed(2)})">`;
+      g += `<rect x="${(-w / 2 - 1.5).toFixed(2)}" y="${(-curH / 2 - 1.5).toFixed(2)}" width="${(w + 3).toFixed(2)}" height="${(curH + 3).toFixed(2)}" ` +
+        `rx="${Math.min(w / 2, 6).toFixed(1)}" fill="#f8fafc" stroke="${strokeCol}" stroke-width="1.35"/>`;
+      let cur = -curH / 2;
+      for (const bi of items) {
+        const bh = bi.h * hScale;
+        g += `<g transform="translate(0,${(cur + bh / 2).toFixed(2)})">` +
+          svgBlockLocal(bi.b, w, bh, colorForBlock(bi.b), {
+            highlight: t > 0.08 && t < 0.88,
+            chrId: t > 0.5 ? targetCl.ch.chr_id : cl0.ch.chr_id,
+            stateLabel: t > 0.5 ? lTo.st.label : lFrom.st.label,
+          }) + `</g>`;
+        cur += bh;
+      }
+      g += `</g>`;
+      return g;
+    }
+
+    body += drawPart(leftItems, l0, clHost1, l1, -8, "#94a3b8");
+    body += drawPart(rightItems, r0, clHost1, r1, -8, "#94a3b8");
+    body += drawPart(midItems, m0, clExc1, m1, 34, theme.color);
+
+    const cutOp = smooth(0.05, 0.22, t) * (1 - smooth(0.36, 0.50, t));
+    body += svgCutMark(cl0.cx, l0.cy + l0.h / 2, cl0.barW, cutOp, theme.color);
+    body += svgCutMark(cl0.cx, r0.cy - r0.h / 2, cl0.barW, cutOp, theme.color);
+    if (uSep > 0.65 && uRef < 0.6) {
+      body += svgLigationRing(clHost1.cx, l1.cy + l1.h / 2, clamp((t - 0.56) / 0.25, 0, 1), EVENT_THEME.eej.color);
+    }
+    return { body, phaseLabel };
+  }
+
+  // =========================================================================
+  // 7. RESIDUAL RECONCILE / CONSERVED / CLADE GAIN — Provenance-Aware!
+  // =========================================================================
+  function renderReconcileOrConserved(scene, step, lFrom, lTo, t) {
+    const te = ease(t);
+    const isConserved = step.kind === "conserved";
+    const isGain = step.kind === "gain";
+    const phaseLabel = isConserved
+      ? "Conserved"
+      : isGain
+      ? "Clade Block Recruitment"
+      : (step.choreo && step.choreo.moved_count ? "Curved Arc Alignment" : "Coordinate Projection");
+
+    let body = "";
+    const srcOp = 1 - smooth(0.05, 0.32, t);
+    const tgtOp = smooth(0.25, 0.72, t);
+
+    for (const cl of lFrom.chromLayout) {
+      body += svgChromShell(cl.cx, cl.top, cl.barW, cl.barH, {
+        opacity: isConserved ? 1 : srcOp,
+        label: cl.ch.chr_id,
+        labelOpacity: isConserved ? 1 : srcOp,
+        teloTop: cl.ch.telomere_left === "present",
+        teloBot: cl.ch.telomere_right === "present",
+      });
+    }
+    if (!isConserved) {
+      for (const cl of lTo.chromLayout) {
+        body += svgChromShell(cl.cx, cl.top, cl.barW, cl.barH, {
+          opacity: tgtOp,
+          stroke: "#1d4f7a",
+          label: cl.ch.chr_id,
+          labelOpacity: smooth(0.65, 0.92, t),
+          teloTop: cl.ch.telomere_left === "present",
+          teloBot: cl.ch.telomere_right === "present",
+        });
+      }
+    }
+
+    const usedFrom = new Set();
+
+    // Group matched blocks on each target chromosome into maximal contiguous
+    // co-moving runs so adjacent blocks on the same chromosome NEVER separate
+    // or cross each other mid-flight!
+    const runArcByUid = new Map();
+    const runMovedByUid = new Map();
+    let crossRunCounter = 0;
+    for (const cl1 of lTo.chromLayout) {
+      let prevSrcCi = null;
+      let prevSrcBi = null;
+      let prevFlipped = null;
+      let curArc = 0;
+      let curMoved = false;
+
+      for (const tb of cl1.blocks) {
+        const sb = lFrom.uidMap.get(tb.b.uid);
+        if (!sb) {
+          prevSrcCi = null;
+          continue;
+        }
+        const srcCl = lFrom.chromLayout[sb.ci];
+        const sameHomologChrom = srcCl.ch.slot_id === cl1.ch.slot_id;
+        const flipped = sb.b.ori !== tb.b.ori;
+        const contiguousWithPrev =
+          prevSrcCi === sb.ci &&
+          prevFlipped === flipped &&
+          (flipped ? sb.bi === prevSrcBi - 1 : sb.bi === prevSrcBi + 1);
+
+        if (!contiguousWithPrev) {
+          if (sameHomologChrom) {
+            // Same chromosome simply reflowing/rescaling: zero vertical arc jitter!
+            curArc = 0;
+            curMoved = false;
+          } else {
+            // Genuine inter-chromosomal segment transfer: one shared arc for the whole run!
+            const sign = (crossRunCounter++ % 2 === 0 ? -1 : 1);
+            curArc = 26 * sign;
+            curMoved = true;
+          }
+        }
+        runArcByUid.set(tb.b.uid, curArc);
+        runMovedByUid.set(tb.b.uid, curMoved);
+        prevSrcCi = sb.ci;
+        prevSrcBi = sb.bi;
+        prevFlipped = flipped;
+      }
+    }
+
+    // Draw stationary / reflowing homologous chromosomes first, then inter-chromosomal movers on top
+    const renderQueue = [];
+    for (const cl1 of lTo.chromLayout) {
+      for (const tb of cl1.blocks) {
+        const sb = lFrom.uidMap.get(tb.b.uid);
+        const isHover = state.hoverMsus.size && state.hoverMsus.has(tb.b.msu_id);
+        const baseOp = state.hoverMsus.size ? (isHover ? 1 : 0.16) : 1;
+        if (sb) {
+          usedFrom.add(sb.b.uid);
+          const movedOtherChr = !!runMovedByUid.get(tb.b.uid);
+          const arcLift = (runArcByUid.get(tb.b.uid) || 0) * Math.sin(Math.PI * te);
+          const cx = lerp(sb.cx, tb.cx, te);
+          const cy = lerp(sb.cy, tb.cy, te) + arcLift;
+          const w = lerp(sb.w, tb.w, te);
+          const h = lerp(sb.h, tb.h, te);
+          const flipped = sb.b.ori !== tb.b.ori;
+          const extraDeg = flipped ? 180 * te : 0;
+          renderQueue.push({
+            z: movedOtherChr ? 2 : 1,
+            svg: svgBlockAt(cx, cy, sb.b, w, h, {
+              opacity: baseOp,
+              highlight: isHover || (movedOtherChr && te > 0.1 && te < 0.9),
+              elevated: movedOtherChr && te > 0.08 && te < 0.92,
+              extraDeg,
+              chrId: te > 0.5 ? cl1.ch.chr_id : lFrom.chromLayout[sb.ci].ch.chr_id,
+              stateLabel: te > 0.5 ? lTo.st.label : lFrom.st.label,
+              reversed: cl1.ch.display_reversed,
+            }),
+          });
+        } else {
+          // Check split-segment provenance: peel smoothly from parent_uid instead of appearing from thin air!
+          const parentSb = tb.b.parent_uid ? lFrom.uidMap.get(tb.b.parent_uid) : null;
+          if (parentSb) {
+            const uPeel = smooth(0.10, 0.90, t);
+            const sameChrSplit = lFrom.chromLayout[parentSb.ci].ch.slot_id === cl1.ch.slot_id;
+            const arcLift = sameChrSplit ? 0 : -24 * Math.sin(Math.PI * uPeel);
+            const cx = lerp(parentSb.cx, tb.cx, uPeel);
+            const cy = lerp(parentSb.cy, tb.cy, uPeel) + arcLift;
+            const w = lerp(parentSb.w, tb.w, uPeel);
+            const h = lerp(Math.min(parentSb.h, tb.h), tb.h, uPeel);
+            const pOp = smooth(0.08, 0.30, t) * baseOp;
+            renderQueue.push({
+              z: sameChrSplit ? 1 : 2,
+              svg: svgBlockAt(cx, cy, tb.b, w, h, {
+                opacity: pOp,
+                dashBorder: uPeel > 0.05 && uPeel < 0.92,
+                highlight: isHover || (!sameChrSplit && uPeel > 0.1 && uPeel < 0.9),
+                chrId: cl1.ch.chr_id,
+                stateLabel: lTo.st.label,
+                reversed: cl1.ch.display_reversed,
+              }),
+            });
+          } else {
+            const gOp = smooth(0.35, 0.90, t) * baseOp;
+            renderQueue.push({
+              z: 0,
+              svg: svgBlockAt(tb.cx, tb.cy, tb.b, tb.w, tb.h, {
+                opacity: gOp,
+                scale: 0.88 + 0.12 * smooth(0.35, 0.90, t),
+                highlight: isHover || tb.b.origin === "clade_gain",
+                dashBorder: tb.b.origin === "clade_gain" && t < 0.9,
+                chrId: cl1.ch.chr_id,
+                stateLabel: lTo.st.label,
+                reversed: cl1.ch.display_reversed,
+              }),
+            });
+          }
+        }
+      }
+    }
+    renderQueue.sort((a, b) => a.z - b.z);
+    for (const item of renderQueue) body += item.svg;
+    // Fade out unmatched source blocks
+    for (const cl0 of lFrom.chromLayout) {
+      for (const sb of cl0.blocks) {
+        if (usedFrom.has(sb.b.uid)) continue;
+        const fOp = 1 - smooth(0, 0.36, t);
+        if (fOp <= 0.02) continue;
+        body += svgBlockAt(sb.cx, sb.cy, sb.b, sb.w, sb.h, {
+          opacity: fOp,
+          chrId: cl0.ch.chr_id,
+          stateLabel: lFrom.st.label,
+        });
+      }
+    }
+    return { body, phaseLabel };
+  }
+
+  // ---------- master frame renderer ----------
+  const stageHost = document.getElementById("stage");
+  const stateLine = document.getElementById("state-line");
+  let lastSvgString = "";
+
+  function renderFrame() {
+    const scene = currentScene();
+    if (!scene || !scene.steps || !scene.steps.length) {
+      stageHost.innerHTML = `<div class="empty">No branch choreography data available.</div>`;
+      return;
+    }
+    const maxPos = scene.steps.length;
+    const p = clamp(state.pos, 0, maxPos);
+    const stepIdx = Math.min(maxPos - 1, Math.max(0, Math.floor(p + 1e-9)));
+    const t = (p >= maxPos - 1e-9) ? 1 : clamp(p - stepIdx, 0, 1);
+    const step = scene.steps[stepIdx];
+    const lFrom = layoutOfState(scene, step.from_state);
+    const lTo = layoutOfState(scene, step.to_state);
+
+    let res;
+    switch (step.kind) {
+      case "inversion":     res = renderInversion(scene, step, lFrom, lTo, t); break;
+      case "rct":           res = renderRct(scene, step, lFrom, lTo, t); break;
+      case "translocation": res = renderTranslocation(scene, step, lFrom, lTo, t); break;
+      case "nci":           res = renderNci(scene, step, lFrom, lTo, t); break;
+      case "excision":      res = renderExcision(scene, step, lFrom, lTo, t); break;
+      case "eej":
+      case "fusion":        res = renderEejOrFusion(scene, step, lFrom, lTo, t); break;
+      case "fission":       res = renderFission(scene, step, lFrom, lTo, t); break;
+      case "wgd":           res = renderWgd(scene, step, lFrom, lTo, t); break;
+      case "loss":          res = renderLoss(scene, step, lFrom, lTo, t); break;
+      default:              res = renderReconcileOrConserved(scene, step, lFrom, lTo, t); break;
+    }
+
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${STAGE_W} ${STAGE_H}" role="img" aria-label="Karyotype evolution rearrangement animation">` +
+      svgDefs(scene) +
+      `<rect x="0" y="0" width="${STAGE_W}" height="${STAGE_H}" fill="#ffffff"/>` +
+      svgStageHud(step, res.phaseLabel, scene, stepIdx) +
+      res.body +
+      `</svg>`;
+
+    lastSvgString = svg;
+    stageHost.innerHTML = svg;
+
+    // Update top state ribbon
+    const fromSt = scene.states[step.from_state];
+    const toSt = scene.states[step.to_state];
+    const theme = EVENT_THEME[step.kind] || EVENT_THEME.reconcile;
+    stateLine.innerHTML =
+      `<span class="node-chip">${fromSt.role === "parent" ? nodeLabelHtml(scene.parent, fromSt.label) : esc(fromSt.label)}<span class="n">n=${fromSt.n_chromosomes}</span></span>` +
+      `<span class="arr">→</span>` +
+      `<span class="node-chip">${toSt.role === "child" ? nodeLabelHtml(scene.child, toSt.label) : esc(toSt.label)}<span class="n">n=${toSt.n_chromosomes}</span></span>` +
+      `<span class="ev-pill ${esc(step.kind)}">${esc(theme.tag)} · ${esc(step.title)}</span>` +
+      `<span class="phase-pill">${esc(res.phaseLabel)}</span>`;
+
+    // Sync active highlight in storyboard sidebar
+    if (state.sideTab === "steps") {
+      for (const el of document.querySelectorAll(".step-row")) {
+        el.classList.toggle("playing", Number(el.dataset.step) === stepIdx);
+      }
+    }
+  }
+
+  // ---------- timeline ----------
+  const tlSegments = document.getElementById("tl-segments");
+  const tlMarkers = document.getElementById("tl-markers");
+  const tlHead = document.getElementById("tl-head");
+
+  function buildTimeline() {
+    const scene = currentScene();
+    const steps = (scene && scene.steps) || [];
+    const n = steps.length;
+    tlSegments.innerHTML = "";
+    tlMarkers.innerHTML = "";
+    if (!n) return;
+
+    steps.forEach((st, idx) => {
+      const theme = EVENT_THEME[st.kind] || EVENT_THEME.reconcile;
+      const seg = document.createElement("div");
+      seg.className = "tl-seg";
+      seg.innerHTML = `<div class="tl-seg-fill" data-seg="${idx}" style="background:${theme.color}"></div>`;
+      tlSegments.appendChild(seg);
+
+      // Step badge above segment midpoint (skip crowded labels if > 14 steps)
+      if (n <= 14 || ["rct", "inversion", "nci", "translocation", "excision", "eej", "wgd", "gain"].includes(st.kind)) {
+        const tag = document.createElement("div");
+        tag.className = "tl-step-tag";
+        tag.style.left = `${((idx + 0.5) / n) * 100}%`;
+        tag.style.background = theme.soft;
+        tag.style.color = theme.color;
+        tag.style.borderColor = theme.border;
+        tag.textContent = st.short_label || theme.tag;
+        tlMarkers.appendChild(tag);
+      }
+    });
+
+    // Endpoint dots & labels (Parent -> Child)
+    const st0 = scene.states[0];
+    const stLast = scene.states[scene.states.length - 1];
+    const endpoints = [
+      { pos: 0, pct: 0, cls: "first", html: `<b>${nodeLabelHtml(scene.parent, st0.label)}</b> <span class="mono muted">n=${st0.n_chromosomes}</span>` },
+      { pos: n, pct: 100, cls: "last", html: `<b>${nodeLabelHtml(scene.child, stLast.label)}</b> <span class="mono muted">n=${stLast.n_chromosomes}</span>` },
+    ];
+    for (const ep of endpoints) {
+      const dot = document.createElement("div");
+      dot.className = "tl-node-dot";
+      dot.dataset.pos = String(ep.pos);
+      dot.style.left = `${ep.pct}%`;
+      tlMarkers.appendChild(dot);
+
+      const lbl = document.createElement("div");
+      lbl.className = `tl-node-lbl ${ep.cls}`;
+      lbl.style.left = `${ep.pct}%`;
+      lbl.innerHTML = ep.html;
+      tlMarkers.appendChild(lbl);
+    }
+  }
+
+  function syncTimeline() {
+    const scene = currentScene();
+    const n = Math.max(1, ((scene && scene.steps) || []).length);
+    const p = clamp(state.pos, 0, n);
+    tlHead.style.left = `${(p / n) * 100}%`;
+    for (const fill of tlSegments.querySelectorAll(".tl-seg-fill")) {
+      const idx = Number(fill.dataset.seg);
+      const frac = clamp(p - idx, 0, 1);
+      fill.style.width = `${frac * 100}%`;
+    }
+    for (const dot of tlMarkers.querySelectorAll(".tl-node-dot")) {
+      const pos = Number(dot.dataset.pos);
+      dot.classList.toggle("active", Math.abs(p - pos) < 0.08);
+    }
+  }
+
+  // ---------- playback engine ----------
+  let raf = null;
+  let lastTs = 0;
+  const playBtn = document.getElementById("btn-play");
+
+  function stepDurationMs(step) {
+    if (!step) return 2000;
+    switch (step.kind) {
+      case "rct":       return 3200;
+      case "inversion": return 2800;
+      case "eej":       return 2600;
+      case "wgd":       return 2600;
+      case "fission":   return 2200;
+      case "fusion":    return 2400;
+      case "loss":      return 1900;
+      case "conserved": return 1600;
+      default:          return 2200;
+    }
+  }
+
+  function updatePlayButton() {
+    playBtn.textContent = state.playing ? "❚❚ Pause" : "▶ Play";
+  }
+  function pause() {
+    state.playing = false;
+    if (raf) { cancelAnimationFrame(raf); raf = null; }
+    lastTs = 0;
+    updatePlayButton();
+  }
+  function play() {
+    const scene = currentScene();
+    const maxPos = (scene && scene.steps) ? scene.steps.length : 0;
+    if (maxPos < 1) return;
+    if (state.pos >= maxPos - 1e-4) state.pos = 0;
+    state.playing = true;
+    lastTs = 0;
+    updatePlayButton();
+    if (!raf) raf = requestAnimationFrame(tick);
+  }
+  function togglePlay() {
+    if (state.playing) pause(); else play();
+  }
+  function tick(ts) {
+    if (!state.playing) { raf = null; return; }
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(80, ts - lastTs);
+    lastTs = ts;
+    const scene = currentScene();
+    const maxPos = scene.steps.length;
+    const curIdx = Math.min(maxPos - 1, Math.max(0, Math.floor(state.pos)));
+    const dur = stepDurationMs(scene.steps[curIdx]);
+    state.pos += (dt / dur) * state.speed;
+    if (state.pos >= maxPos) {
+      if (state.loop) {
+        state.pos = state.pos % maxPos;
+      } else {
+        state.pos = maxPos;
+        state.playing = false;
+      }
+    }
+    renderFrame();
+    syncTimeline();
+    if (state.playing) raf = requestAnimationFrame(tick);
+    else { raf = null; updatePlayButton(); }
+  }
+  function stepBy(delta) {
+    pause();
+    const maxPos = currentScene().steps.length;
+    const cur = state.pos;
+    state.pos = delta > 0
+      ? Math.min(maxPos, Math.floor(cur + 1e-6) + 1)
+      : Math.max(0, Math.ceil(cur - 1e-6) - 1);
+    renderFrame();
+    syncTimeline();
+  }
+  function jumpAndPlayStep(stepIdx) {
+    state.pos = clamp(stepIdx, 0, Math.max(0, currentScene().steps.length - 1));
+    renderFrame();
+    syncTimeline();
+    play();
+  }
+
+  // ---------- controls wiring ----------
+  document.getElementById("btn-play").addEventListener("click", togglePlay);
+  document.getElementById("btn-restart").addEventListener("click", () => {
+    pause(); state.pos = 0; renderFrame(); syncTimeline();
+  });
+  document.getElementById("btn-prev").addEventListener("click", () => stepBy(-1));
+  document.getElementById("btn-next").addEventListener("click", () => stepBy(1));
+  document.getElementById("speed-select").addEventListener("change", e => {
+    state.speed = Number(e.target.value) || 1;
+  });
+  document.getElementById("loop-check").addEventListener("change", e => {
+    state.loop = e.target.checked;
+  });
+  document.getElementById("spotlight-check").addEventListener("change", e => {
+    state.spotlight = e.target.checked;
+    renderFrame();
+  });
+  document.getElementById("polarity-check").addEventListener("change", e => {
+    state.showPolarity = e.target.checked;
+    renderFrame();
+  });
+  document.getElementById("labels-check").addEventListener("change", e => {
+    state.showLabels = e.target.checked;
+    renderFrame();
+  });
+  document.getElementById("btn-export-svg").addEventListener("click", () => {
+    if (!lastSvgString) return;
+    const sc = currentScene();
+    const blob = new Blob([lastSvgString], { type: "image/svg+xml;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `pancake_${sc.parent}_to_${sc.child}_step${Math.floor(state.pos) + 1}.svg`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  window.addEventListener("keydown", e => {
+    const tag = (e.target.tagName || "").toLowerCase();
+    if (["select", "input", "textarea", "button", "a"].includes(tag) || e.target.isContentEditable) return;
+    if (e.code === "Space") { e.preventDefault(); togglePlay(); }
+    else if (e.key === "ArrowRight") { e.preventDefault(); stepBy(1); }
+    else if (e.key === "ArrowLeft") { e.preventDefault(); stepBy(-1); }
+  });
+
+  // Timeline drag
+  const timelineEl = document.getElementById("timeline");
+  let dragging = false;
+  function posFromPointer(e) {
+    const r = timelineEl.getBoundingClientRect();
+    const frac = clamp((e.clientX - r.left) / Math.max(1, r.width), 0, 1);
+    return frac * Math.max(0, currentScene().steps.length);
+  }
+  timelineEl.addEventListener("pointerdown", e => {
+    pause();
+    dragging = true;
+    timelineEl.setPointerCapture(e.pointerId);
+    state.pos = posFromPointer(e);
+    renderFrame();
+    syncTimeline();
+  });
+  timelineEl.addEventListener("pointermove", e => {
+    if (!dragging) return;
+    state.pos = posFromPointer(e);
+    renderFrame();
+    syncTimeline();
+  });
+  function endDrag(e) {
+    if (!dragging) return;
+    dragging = false;
+    try { timelineEl.releasePointerCapture(e.pointerId); } catch (_) { /* no-op */ }
+  }
+  timelineEl.addEventListener("pointerup", endDrag);
+  timelineEl.addEventListener("pointercancel", endDrag);
+
+  // ---------- branch & color frame selectors ----------
+  const branchSelect = document.getElementById("branch-select");
+  function sceneCountsBadge(sc) {
+    const ec = sc.event_counts || {};
+    const parts = [];
+    for (const [k, lbl] of [
+      ["wgd", "WGD"], ["rct", "RCT"], ["inversion", "INV"], ["nci", "NCI"],
+      ["translocation", "uRTA"], ["excision", "EXC"], ["eej", "EEJ"],
+      ["fission", "FIS"], ["fusion", "FUS"], ["loss", "LOSS"], ["gain", "GAIN"],
+    ]) {
+      if (ec[k]) parts.push(`${ec[k]} ${lbl}`);
+    }
+    if (!parts.length && ec.conserved) parts.push("conserved");
+    if (ec.reconcile) {
+      const hasComplex = (sc.steps || []).some(s => s.kind === "reconcile" && s.short_label === "COMPLEX");
+      parts.push(hasComplex ? "+complex" : "+align");
+    }
+    return parts.join(" · ") || "direct";
+  }
+  SCENES.forEach((sc, i) => {
+    const opt = document.createElement("option");
+    opt.value = String(i);
+    opt.textContent = `${pretty(sc.parent_label)} → ${pretty(sc.child_label)}  [${sceneCountsBadge(sc)}]`;
+    branchSelect.appendChild(opt);
+  });
+  branchSelect.value = String(state.branchIdx);
+  branchSelect.addEventListener("change", e => {
+    pause();
+    state.branchIdx = Number(e.target.value) || 0;
+    state.pos = 0;
+    state.hoverMsus = new Set();
+    updateBranchChrome();
+    buildTimeline();
+    buildSidebar();
+    renderFrame();
+    syncTimeline();
+  });
+
+  const frameSelect = document.getElementById("frame-select");
+  const frameChoices = [["primary", `Ancestor (${D.color_frame_label || "primary"})`]];
+  if (COLOR_FRAME_PALETTES.msu) frameChoices.push(["msu", "Per-block (distinct MSU colors)"]);
+  for (const [val, txt] of frameChoices) {
+    const opt = document.createElement("option");
+    opt.value = val;
+    opt.textContent = txt;
+    frameSelect.appendChild(opt);
+  }
+  frameSelect.addEventListener("change", e => {
+    state.colorFrame = e.target.value;
+    buildLegend();
+    renderFrame();
+  });
+
+  function updateBranchChrome() {
+    const sc = currentScene();
+    if (!sc) return;
+    const baseLabel =
+      sc.coupled_summary_label && sc.coupled_summary_label !== sc.summary_label
+        ? `${sc.coupled_summary_label}`
+        : (sc.summary_label || sceneCountsBadge(sc));
+    document.getElementById("branch-title").innerHTML =
+      `${nodeLabelHtml(sc.parent, sc.parent_label)} <span class="arr">→</span> ${nodeLabelHtml(sc.child, sc.child_label)} ` +
+      `<span class="title-meta">${sc.steps.length} step${sc.steps.length > 1 ? "s" : ""} · ${esc(baseLabel)}</span>`;
+    document.getElementById("top-meta").textContent =
+      `${D.dataset || ""}${D.run_id ? " · run " + D.run_id : ""}`;
+  }
+
+  // ---------- sidebar (storyboard steps & raw evidence) ----------
+  const eventListEl = document.getElementById("event-list");
+  for (const tabBtn of document.querySelectorAll(".side-tab")) {
+    tabBtn.addEventListener("click", () => {
+      state.sideTab = tabBtn.dataset.tab;
+      for (const b of document.querySelectorAll(".side-tab")) {
+        b.classList.toggle("active", b.dataset.tab === state.sideTab);
+      }
+      buildSidebar();
+    });
+  }
+
+  function buildSidebar() {
+    const sc = currentScene();
+    const b = currentBranch();
+    if (!sc) return;
+    const steps = sc.steps || [];
+    const rawEvents = (b && b.events) || [];
+    const ambs = (b && b.ambiguous_characters) || [];
+    document.getElementById("event-count").textContent =
+      state.sideTab === "steps" ? `${steps.length} steps` : `${rawEvents.length + ambs.length} items`;
+
+    document.getElementById("event-summary").innerHTML =
+      `<div class="mono">${esc(sceneCountsBadge(sc))}</div>` +
+      (sc.coupled_summary_label ? `<div class="mono muted">⟨${esc(sc.coupled_summary_label)}⟩</div>` : "") +
+      `<div class="muted">${nodeLabelHtml(sc.parent, sc.parent_label)} → ${nodeLabelHtml(sc.child, sc.child_label)}</div>`;
+
+    function miniEvTags(ev) {
+      if (!ev) return "";
+      const bits = [];
+      if (ev.its_scar === "present") bits.push(ev.its_head_to_head ? "H2H-ITS" : "ITS");
+      if (ev.donor_centromere === "present") bits.push("DONOR-CEN");
+      else if (ev.centromere_proximity === "present") bits.push("CEN");
+      if (ev.telomere_ends_consumed === "present") bits.push("TEL");
+      if (ev.telomere_healing === "present") bits.push("TEL-HEAL");
+      return bits.length ? ` [${bits.join("·")}]` : "";
+    }
+
+    if (state.sideTab === "steps") {
+      const curIdx = Math.min(steps.length - 1, Math.max(0, Math.floor(state.pos)));
+      eventListEl.innerHTML = steps.map((st, idx) => {
+        const theme = EVENT_THEME[st.kind] || EVENT_THEME.reconcile;
+        const ev = st.evidence || {};
+        const hint = ev.mechanism_hint && !["unknown", "untyped"].includes(ev.mechanism_hint)
+          ? pretty(ev.mechanism_hint) + miniEvTags(ev) : miniEvTags(ev).trim();
+        return `<div class="step-row${idx === curIdx ? " playing" : ""}" tabindex="0" data-step="${idx}" data-msus="${esc((st.active_msus || []).join(","))}">` +
+          `<div class="ev-top">` +
+            `<span class="step-num">${String(idx + 1).padStart(2, "0")}</span>` +
+            `<span class="tag ${esc(st.kind)}">${esc(st.short_label || theme.tag)}</span>` +
+            `<span class="ev-title">${esc(st.title)}</span>` +
+          `</div>` +
+          `<div class="ev-detail">${esc(st.subtitle)}${hint ? ` · <span class="ev-mech">${esc(hint)}</span>` : ""}</div>` +
+          (st.detail && st.detail !== st.subtitle ? `<div class="ev-sub-detail">${esc(st.detail)}</div>` : "") +
+        `</div>`;
+      }).join("") || `<div class="empty">No steps on this branch.</div>`;
+    } else {
+      const rows = [];
+      for (const ev of rawEvents) {
+        const k = ev.kind === "family_loss" ? "loss" : (EVENT_THEME[ev.kind] ? ev.kind : "reconcile");
+        const theme = EVENT_THEME[k] || EVENT_THEME.reconcile;
+        const fams = ev.families || [];
+        const famTxt = fams.slice(0, 5).join(" · ") + (fams.length > 5 ? ` +${fams.length - 5}` : "");
+        const evid = ev.evidence || {};
+        const hint = evid.mechanism_hint && !["unknown", "untyped"].includes(evid.mechanism_hint)
+          ? pretty(evid.mechanism_hint) + miniEvTags(evid) : miniEvTags(evid).trim();
+        rows.push(
+          `<div class="event-row" tabindex="0" data-msus="${esc(fams.join(","))}">` +
+            `<div class="ev-top"><span class="tag ${esc(k)}">${esc(theme.tag)}</span>` +
+            `<span class="ev-fam">${esc(famTxt || "—")}</span></div>` +
+            `<div class="ev-detail">${esc(ev.detail || "")}${hint ? ` · <span class="ev-mech">${esc(hint)}</span>` : ""}</div>` +
+          `</div>`
+        );
+      }
+      for (const amb of ambs) {
+        const msus = (String(amb.character || "").match(/[A-Za-z]\d+/g) || []).join(",");
+        rows.push(
+          `<div class="event-row" tabindex="0" data-msus="${esc(msus)}">` +
+            `<div class="ev-top"><span class="tag warn">AMB</span>` +
+            `<span class="ev-fam">${esc(amb.character || "")}</span></div>` +
+            `<div class="ev-detail">Sankoff tie · parent=${esc(String(amb.parent_state))}</div>` +
+          `</div>`
+        );
+      }
+      eventListEl.innerHTML = rows.join("") || `<div class="empty">No raw events recorded.</div>`;
+    }
+  }
+
+  eventListEl.addEventListener("click", e => {
+    const row = e.target.closest(".step-row");
+    if (row) jumpAndPlayStep(Number(row.dataset.step));
+  });
+  eventListEl.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") {
+      const row = e.target.closest(".step-row");
+      if (row) { e.preventDefault(); jumpAndPlayStep(Number(row.dataset.step)); }
+    }
+  });
+  function setHover(msus) {
+    state.hoverMsus = new Set(msus);
+    if (!state.playing) renderFrame();
+  }
+  eventListEl.addEventListener("pointerover", e => {
+    const row = e.target.closest("[data-msus]");
+    if (row) setHover((row.dataset.msus || "").split(",").filter(Boolean));
+  });
+  eventListEl.addEventListener("pointerout", e => {
+    const row = e.target.closest("[data-msus]");
+    if (row && !row.contains(e.relatedTarget)) setHover([]);
+  });
+
+  // ---------- tooltip ----------
+  const tipEl = document.getElementById("tooltip");
+  let tipHtml = "";
+  function showTip(e, html) {
+    tipHtml = html;
+    tipEl.innerHTML = html;
+    tipEl.classList.add("show");
+    const pad = 12;
+    let x = e.clientX + pad;
+    let y = e.clientY + pad;
+    const box = tipEl.getBoundingClientRect();
+    if (x + box.width > window.innerWidth - 8) x = e.clientX - box.width - pad;
+    if (y + box.height > window.innerHeight - 8) y = e.clientY - box.height - pad;
+    tipEl.style.left = `${Math.max(8, x)}px`;
+    tipEl.style.top = `${Math.max(8, y)}px`;
+  }
+  function hideTip() { tipEl.classList.remove("show"); }
+  document.addEventListener("pointerover", e => {
+    const n = e.target.closest("[data-tip]");
+    if (n) showTip(e, n.getAttribute("data-tip"));
+  });
+  document.addEventListener("pointermove", e => {
+    if (!tipEl.classList.contains("show")) return;
+    if (!e.target.closest("[data-tip]")) { hideTip(); return; }
+    showTip(e, tipHtml);
+  });
+  document.addEventListener("pointerout", e => {
+    if (e.target.closest("[data-tip]")) hideTip();
+  });
+
+  // ---------- legend ----------
+  function buildLegend() {
+    const { pal } = currentPalette();
+    const keys = Object.keys(pal).sort();
+    const shown = keys.slice(0, 16);
+    document.getElementById("legend").innerHTML =
+      `<span class="lbl">${state.colorFrame === "msu" ? "Blocks" : "Ancestral color frame"}</span>` +
+      shown.map(k => `<span class="leg"><span class="sw" style="background:${pal[k]}"></span>${esc(k)}</span>`).join("") +
+      (keys.length > shown.length ? `<span class="muted">+${keys.length - shown.length} more</span>` : "") +
+      `<span class="leg"><span class="sw" style="background:${UNKNOWN}"></span>unassigned</span>` +
+      `<span class="legend-polarity"><span><b>∨</b> + (5'→3' ↓)</span><span><b>∧</b> − (inverted ↑)</span></span>`;
+  }
+
+  // ---------- init ----------
+  buildLegend();
+  if (!SCENES.length) {
+    stageHost.innerHTML = `<div class="empty">No branch choreography data available.</div>`;
+  } else {
+    updateBranchChrome();
+    buildTimeline();
+    buildSidebar();
+    if (initialPos != null && Number.isFinite(initialPos)) {
+      state.pos = clamp(initialPos, 0, currentScene().steps.length);
+    }
+    renderFrame();
+    syncTimeline();
+    updatePlayButton();
+    if (params.get("autoplay") !== "0" && initialPos == null) {
+      setTimeout(() => { if (!state.playing) play(); }, 650);
+    }
+  }
+})();
+</script>
+</body>
+</html>

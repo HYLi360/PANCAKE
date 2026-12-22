@@ -1,0 +1,32 @@
+# Python & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# Compiled Cython C artifacts
+pancake/coll/_powercoll.c
+pancake/ks/_ng86.c
+
+# Tooling & IDE caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+
+# Local raw data & run outputs
+data/
+/data
+work/
+output_*/
+!tests/**/golden/

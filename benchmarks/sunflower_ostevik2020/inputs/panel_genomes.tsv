@@ -1,0 +1,7 @@
+label	species	accession	assembly	source	n_chr	n_genes	bed	protein
+H_annuus	Helianthus annuus	GCF_002127325.2	HanXRQr2.0-SUNRISE	NCBI RefSeq	17	55965	sunflower_ostevik2020/beds/H_annuus.bed	sunflower_ostevik2020/proteins/H_annuus.faa
+H_argophyllus	Helianthus argophyllus	HargH1_V1.0	ARG_hap1.reviewed.chr_assembled	SunflowerGenomeDB + minimap2-splice	17	40759	sunflower_ostevik2020/beds/H_argophyllus.bed	sunflower_ostevik2020/proteins/H_argophyllus.faa
+H_anomalus	Helianthus anomalus	GCA_047456115.1	Hanom1.0-20201016	NCBI GenBank (INRAE/CNRS)	17	73824	sunflower_ostevik2020/beds/H_anomalus.bed	sunflower_ostevik2020/proteins/H_anomalus.faa
+H_debilis	Helianthus debilis subsp. tardiflorus	GCA_052426805.1	Hdeb2414r1.0-20210622	NCBI GenBank (ICSG)	28	47445	sunflower_ostevik2020/beds/H_debilis.bed	sunflower_ostevik2020/proteins/H_debilis.faa
+Mikania_micrantha	Mikania micrantha	GCA_009363875.1	ASM936387v1	NCBI GenBank	19	39170	sunflower_ostevik2020/beds/Mikania_micrantha.bed	sunflower_ostevik2020/proteins/Mikania_micrantha.faa
+Lactuca_sativa	Lactuca sativa	GCF_002870075.5	Lsat_Salinas_v15	NCBI RefSeq	9	34623	sunflower_ostevik2020/beds/Lactuca_sativa.bed	sunflower_ostevik2020/proteins/Lactuca_sativa.faa

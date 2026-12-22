@@ -1,0 +1,1435 @@
+{
+  "description": "D3 channel separation between model-internal parsimony consistency (certified_ancestral_marker_adjacencies: D3_1 + D3_2, max 17.0) and independent external reference (D3_3, max 8.0) across the 5 affected benchmarks, plus strict parsimony-free RI_100 excluding D2 certified_segments.",
+  "five_parsimony_d3_benchmarks": {
+    "rosaceae_jung2012": {
+      "d3_3_independent_source": "published_curated_ARK9 (Jung 2012 + Ireland 2021)",
+      "pancake_frozen_default": {
+        "RI_100": 83.11,
+        "D3_total": 23.18,
+        "D3_1": 10.68,
+        "D3_2": 4.84,
+        "D3_3": 7.66,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 15.52,
+            "max": 17.0,
+            "pct": 91.29,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.66,
+            "max": 8.0,
+            "pct": 95.75,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+          },
+          "RI_100_independent_d3_only": 81.15,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 80.9,
+          "RI_max_strict_parsimony_free": 61.0,
+          "d2_parsimony_excluded_pts": 8.27,
+          "d2_parsimony_excluded_max": 10.0
+        }
+      },
+      "best_agora_variant": "agora_nhx_plants",
+      "best_agora": {
+        "RI_100": 74.05,
+        "D3_total": 22.82,
+        "D3_1": 10.2,
+        "D3_2": 4.98,
+        "D3_3": 7.64,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 15.18,
+            "max": 17.0,
+            "pct": 89.29,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.64,
+            "max": 8.0,
+            "pct": 95.5,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+          },
+          "RI_100_independent_d3_only": 70.41,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 68.31,
+          "RI_max_strict_parsimony_free": 61.0,
+          "d2_parsimony_excluded_pts": 8.32,
+          "d2_parsimony_excluded_max": 10.0
+        }
+      },
+      "delta_pancake_minus_best_agora": {
+        "RI_100_full": 9.06,
+        "D3_parsimony_consistency_17": 0.34,
+        "D3_independent_reference_8": 0.02,
+        "RI_100_independent_d3_only": 10.74,
+        "RI_100_strict_parsimony_free": 12.59
+      },
+      "all_variants": {
+        "agora_basic": {
+          "RI_100": 67.49,
+          "D3_total": 21.59,
+          "D3_1": 9.24,
+          "D3_2": 4.89,
+          "D3_3": 7.46,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.13,
+              "max": 17.0,
+              "pct": 83.12,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.46,
+              "max": 8.0,
+              "pct": 93.25,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 63.75,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 62.05,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 7.41,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        },
+        "agora_nhx_plants": {
+          "RI_100": 74.05,
+          "D3_total": 22.82,
+          "D3_1": 10.2,
+          "D3_2": 4.98,
+          "D3_3": 7.64,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.18,
+              "max": 17.0,
+              "pct": 89.29,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.64,
+              "max": 8.0,
+              "pct": 95.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 70.41,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 68.31,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 8.32,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        },
+        "agora_plants_orig": {
+          "RI_100": 73.71,
+          "D3_total": 22.51,
+          "D3_1": 9.79,
+          "D3_2": 4.98,
+          "D3_3": 7.74,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.77,
+              "max": 17.0,
+              "pct": 86.88,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.74,
+              "max": 8.0,
+              "pct": 96.75,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 70.55,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 68.23,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 8.47,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        },
+        "agora_plants_relaxed": {
+          "RI_100": 73.38,
+          "D3_total": 22.81,
+          "D3_1": 10.25,
+          "D3_2": 4.99,
+          "D3_3": 7.57,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.24,
+              "max": 17.0,
+              "pct": 89.65,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.57,
+              "max": 8.0,
+              "pct": 94.62,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 69.48,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 67.36,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 8.24,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        },
+        "pancake_default": {
+          "RI_100": 83.11,
+          "D3_total": 23.18,
+          "D3_1": 10.68,
+          "D3_2": 4.84,
+          "D3_3": 7.66,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.52,
+              "max": 17.0,
+              "pct": 91.29,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.66,
+              "max": 8.0,
+              "pct": 95.75,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 81.15,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 80.9,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 8.27,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        },
+        "pancake_default_rec": {
+          "RI_100": 82.53,
+          "D3_total": 23.17,
+          "D3_1": 10.68,
+          "D3_2": 4.84,
+          "D3_3": 7.65,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.52,
+              "max": 17.0,
+              "pct": 91.29,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.65,
+              "max": 8.0,
+              "pct": 95.62,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_curated_ARK9 (Jung 2012 + Ireland 2021)"
+            },
+            "RI_100_independent_d3_only": 80.42,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 80.16,
+            "RI_max_strict_parsimony_free": 61.0,
+            "d2_parsimony_excluded_pts": 8.2,
+            "d2_parsimony_excluded_max": 10.0
+          }
+        }
+      }
+    },
+    "grass_murat2010": {
+      "d3_3_independent_source": "published_AGK12_and_Panicoideae (Murat 2010)",
+      "pancake_frozen_default": {
+        "RI_100": 87.42,
+        "D3_total": 22.77,
+        "D3_1": 10.27,
+        "D3_2": 4.6,
+        "D3_3": 7.9,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 14.87,
+            "max": 17.0,
+            "pct": 87.47,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.9,
+            "max": 8.0,
+            "pct": 98.75,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+          },
+          "RI_100_independent_d3_only": 87.39,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 87.4,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 2.62,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "best_agora_variant": "agora_plants_orig",
+      "best_agora": {
+        "RI_100": 77.89,
+        "D3_total": 23.18,
+        "D3_1": 10.28,
+        "D3_2": 4.97,
+        "D3_3": 7.93,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 15.25,
+            "max": 17.0,
+            "pct": 89.71,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.93,
+            "max": 8.0,
+            "pct": 99.12,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+          },
+          "RI_100_independent_d3_only": 75.06,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 75.04,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 2.26,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "delta_pancake_minus_best_agora": {
+        "RI_100_full": 9.53,
+        "D3_parsimony_consistency_17": -0.38,
+        "D3_independent_reference_8": -0.03,
+        "RI_100_independent_d3_only": 12.33,
+        "RI_100_strict_parsimony_free": 12.36
+      },
+      "all_variants": {
+        "agora_basic": {
+          "RI_100": 67.79,
+          "D3_total": 18.26,
+          "D3_1": 7.19,
+          "D3_2": 3.54,
+          "D3_3": 7.53,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 10.73,
+              "max": 17.0,
+              "pct": 63.12,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.53,
+              "max": 8.0,
+              "pct": 94.12,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 68.92,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 69.47,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 1.69,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_nhx_plants": {
+          "RI_100": 74.92,
+          "D3_total": 22.33,
+          "D3_1": 9.7,
+          "D3_2": 4.98,
+          "D3_3": 7.65,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.68,
+              "max": 17.0,
+              "pct": 86.35,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.65,
+              "max": 8.0,
+              "pct": 95.62,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 72.18,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 72.19,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.16,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_plants_orig": {
+          "RI_100": 77.89,
+          "D3_total": 23.18,
+          "D3_1": 10.28,
+          "D3_2": 4.97,
+          "D3_3": 7.93,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.25,
+              "max": 17.0,
+              "pct": 89.71,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.93,
+              "max": 8.0,
+              "pct": 99.12,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 75.06,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 75.04,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.26,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_plants_relaxed": {
+          "RI_100": 72.32,
+          "D3_total": 22.17,
+          "D3_1": 9.63,
+          "D3_2": 4.93,
+          "D3_3": 7.61,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.56,
+              "max": 17.0,
+              "pct": 85.65,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.61,
+              "max": 8.0,
+              "pct": 95.12,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 69.13,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 69.15,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.06,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default": {
+          "RI_100": 87.42,
+          "D3_total": 22.77,
+          "D3_1": 10.27,
+          "D3_2": 4.6,
+          "D3_3": 7.9,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.87,
+              "max": 17.0,
+              "pct": 87.47,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.9,
+              "max": 8.0,
+              "pct": 98.75,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 87.39,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 87.4,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.62,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default_rec": {
+          "RI_100": 87.42,
+          "D3_total": 22.77,
+          "D3_1": 10.27,
+          "D3_2": 4.6,
+          "D3_3": 7.9,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.87,
+              "max": 17.0,
+              "pct": 87.47,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.9,
+              "max": 8.0,
+              "pct": 98.75,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_AGK12_and_Panicoideae (Murat 2010)"
+            },
+            "RI_100_independent_d3_only": 87.39,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 87.4,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.62,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        }
+      }
+    },
+    "marsupial_deakin2013": {
+      "d3_3_independent_source": "published_M1_M6_MX_curated_FISH (Deakin 2013)",
+      "pancake_frozen_default": {
+        "RI_100": 93.54,
+        "D3_total": 22.68,
+        "D3_1": 10.28,
+        "D3_2": 4.4,
+        "D3_3": 8.0,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 14.68,
+            "max": 17.0,
+            "pct": 86.35,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 8.0,
+            "max": 8.0,
+            "pct": 100.0,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+          },
+          "RI_100_independent_d3_only": 95.25,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 95.4,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 2.76,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "best_agora_variant": "agora_vertebrates_orig",
+      "best_agora": {
+        "RI_100": 89.81,
+        "D3_total": 24.5,
+        "D3_1": 11.55,
+        "D3_2": 4.99,
+        "D3_3": 7.96,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 16.54,
+            "max": 17.0,
+            "pct": 97.29,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.96,
+            "max": 8.0,
+            "pct": 99.5,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+          },
+          "RI_100_independent_d3_only": 88.01,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 87.93,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 2.7,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "delta_pancake_minus_best_agora": {
+        "RI_100_full": 3.73,
+        "D3_parsimony_consistency_17": -1.86,
+        "D3_independent_reference_8": 0.04,
+        "RI_100_independent_d3_only": 7.24,
+        "RI_100_strict_parsimony_free": 7.47
+      },
+      "all_variants": {
+        "agora_basic": {
+          "RI_100": 82.63,
+          "D3_total": 24.19,
+          "D3_1": 11.27,
+          "D3_2": 4.96,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 16.23,
+              "max": 17.0,
+              "pct": 95.47,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+            },
+            "RI_100_independent_d3_only": 79.56,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 79.49,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.44,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_nhx_vertebrates": {
+          "RI_100": 78.61,
+          "D3_total": 22.23,
+          "D3_1": 9.29,
+          "D3_2": 4.97,
+          "D3_3": 7.97,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.26,
+              "max": 17.0,
+              "pct": 83.88,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.97,
+              "max": 8.0,
+              "pct": 99.62,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+            },
+            "RI_100_independent_d3_only": 77.35,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 77.47,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.24,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_vertebrates_orig": {
+          "RI_100": 89.81,
+          "D3_total": 24.5,
+          "D3_1": 11.55,
+          "D3_2": 4.99,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 16.54,
+              "max": 17.0,
+              "pct": 97.29,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+            },
+            "RI_100_independent_d3_only": 88.01,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 87.93,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.7,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default": {
+          "RI_100": 93.54,
+          "D3_total": 22.68,
+          "D3_1": 10.28,
+          "D3_2": 4.4,
+          "D3_3": 8.0,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.68,
+              "max": 17.0,
+              "pct": 86.35,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 8.0,
+              "max": 8.0,
+              "pct": 100.0,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+            },
+            "RI_100_independent_d3_only": 95.25,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 95.4,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.76,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default_rec": {
+          "RI_100": 93.54,
+          "D3_total": 22.68,
+          "D3_1": 10.28,
+          "D3_2": 4.4,
+          "D3_3": 8.0,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.68,
+              "max": 17.0,
+              "pct": 86.35,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 8.0,
+              "max": 8.0,
+              "pct": 100.0,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "published_M1_M6_MX_curated_FISH (Deakin 2013)"
+            },
+            "RI_100_independent_d3_only": 95.25,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 95.4,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.76,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        }
+      }
+    },
+    "sunflower_ostevik2020": {
+      "d3_3_independent_source": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)",
+      "pancake_frozen_default": {
+        "RI_100": 92.58,
+        "D3_total": 22.99,
+        "D3_1": 10.5,
+        "D3_2": 4.53,
+        "D3_3": 7.96,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 15.03,
+            "max": 17.0,
+            "pct": 88.41,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.96,
+            "max": 8.0,
+            "pct": 99.5,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+          },
+          "RI_100_independent_d3_only": 93.58,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 93.65,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 2.76,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "best_agora_variant": "agora_plants_orig",
+      "best_agora": {
+        "RI_100": 80.44,
+        "D3_total": 24.34,
+        "D3_1": 11.4,
+        "D3_2": 4.99,
+        "D3_3": 7.95,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 16.39,
+            "max": 17.0,
+            "pct": 96.41,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.95,
+            "max": 8.0,
+            "pct": 99.38,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+          },
+          "RI_100_independent_d3_only": 76.62,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 77.6,
+          "RI_max_strict_parsimony_free": 68.0,
+          "d2_parsimony_excluded_pts": 1.63,
+          "d2_parsimony_excluded_max": 3.0
+        }
+      },
+      "delta_pancake_minus_best_agora": {
+        "RI_100_full": 12.14,
+        "D3_parsimony_consistency_17": -1.36,
+        "D3_independent_reference_8": 0.01,
+        "RI_100_independent_d3_only": 16.96,
+        "RI_100_strict_parsimony_free": 16.05
+      },
+      "all_variants": {
+        "agora_basic": {
+          "RI_100": 64.97,
+          "D3_total": 22.34,
+          "D3_1": 9.72,
+          "D3_2": 4.92,
+          "D3_3": 7.7,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.64,
+              "max": 17.0,
+              "pct": 86.12,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.7,
+              "max": 8.0,
+              "pct": 96.25,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+            },
+            "RI_100_independent_d3_only": 59.92,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 61.49,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 0.73,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_plants_orig": {
+          "RI_100": 80.44,
+          "D3_total": 24.34,
+          "D3_1": 11.4,
+          "D3_2": 4.99,
+          "D3_3": 7.95,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 16.39,
+              "max": 17.0,
+              "pct": 96.41,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.95,
+              "max": 8.0,
+              "pct": 99.38,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+            },
+            "RI_100_independent_d3_only": 76.62,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 77.6,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 1.63,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "agora_plants_relaxed": {
+          "RI_100": 69.88,
+          "D3_total": 23.6,
+          "D3_1": 10.86,
+          "D3_2": 4.98,
+          "D3_3": 7.76,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.84,
+              "max": 17.0,
+              "pct": 93.18,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.76,
+              "max": 8.0,
+              "pct": 97.0,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+            },
+            "RI_100_independent_d3_only": 64.31,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 65.46,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 1.15,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default": {
+          "RI_100": 92.58,
+          "D3_total": 22.99,
+          "D3_1": 10.5,
+          "D3_2": 4.53,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.03,
+              "max": 17.0,
+              "pct": 88.41,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+            },
+            "RI_100_independent_d3_only": 93.58,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 93.65,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.76,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        },
+        "pancake_default_rec": {
+          "RI_100": 92.5,
+          "D3_total": 22.99,
+          "D3_1": 10.5,
+          "D3_2": 4.53,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 15.03,
+              "max": 17.0,
+              "pct": 88.41,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "outgroup_polarized_A_Hel_cert15_and_clades (Ostevik 2020 + Badouin 2017 + Liu 2020)"
+            },
+            "RI_100_independent_d3_only": 93.48,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 93.54,
+            "RI_max_strict_parsimony_free": 68.0,
+            "d2_parsimony_excluded_pts": 2.76,
+            "d2_parsimony_excluded_max": 3.0
+          }
+        }
+      }
+    },
+    "legume_ren2019": {
+      "d3_3_independent_source": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)",
+      "pancake_frozen_default": {
+        "RI_100": 90.38,
+        "D3_total": 21.16,
+        "D3_1": 9.08,
+        "D3_2": 4.12,
+        "D3_3": 7.96,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 13.2,
+            "max": 17.0,
+            "pct": 77.65,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.96,
+            "max": 8.0,
+            "pct": 99.5,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+          },
+          "RI_100_independent_d3_only": 93.42,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 96.47,
+          "RI_max_strict_parsimony_free": 53.0,
+          "d2_parsimony_excluded_pts": 15.2,
+          "d2_parsimony_excluded_max": 18.0
+        }
+      },
+      "best_agora_variant": "agora_plants_relaxed",
+      "best_agora": {
+        "RI_100": 81.43,
+        "D3_total": 22.11,
+        "D3_1": 9.81,
+        "D3_2": 4.93,
+        "D3_3": 7.37,
+        "channel_split": {
+          "model_internal_parsimony_consistency": {
+            "score": 14.74,
+            "max": 17.0,
+            "pct": 86.71,
+            "items": [
+              "D3_1",
+              "D3_2"
+            ],
+            "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+          },
+          "independent_reference": {
+            "score": 7.37,
+            "max": 8.0,
+            "pct": 92.12,
+            "items": [
+              "D3_3"
+            ],
+            "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+          },
+          "RI_100_independent_d3_only": 80.15,
+          "RI_max_independent_d3_only": 71.0,
+          "RI_100_strict_parsimony_free": 88.45,
+          "RI_max_strict_parsimony_free": 53.0,
+          "d2_parsimony_excluded_pts": 10.03,
+          "d2_parsimony_excluded_max": 18.0
+        }
+      },
+      "delta_pancake_minus_best_agora": {
+        "RI_100_full": 8.95,
+        "D3_parsimony_consistency_17": -1.54,
+        "D3_independent_reference_8": 0.59,
+        "RI_100_independent_d3_only": 13.27,
+        "RI_100_strict_parsimony_free": 8.02
+      },
+      "all_variants": {
+        "agora_basic": {
+          "RI_100": 76.79,
+          "D3_total": 20.71,
+          "D3_1": 8.79,
+          "D3_2": 4.63,
+          "D3_3": 7.29,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 13.42,
+              "max": 17.0,
+              "pct": 78.94,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.29,
+              "max": 8.0,
+              "pct": 91.12,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+            },
+            "RI_100_independent_d3_only": 76.28,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 87.08,
+            "RI_max_strict_parsimony_free": 53.0,
+            "d2_parsimony_excluded_pts": 8.01,
+            "d2_parsimony_excluded_max": 18.0
+          }
+        },
+        "agora_plants_orig": {
+          "RI_100": 81.4,
+          "D3_total": 21.13,
+          "D3_1": 9.05,
+          "D3_2": 4.6,
+          "D3_3": 7.48,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 13.65,
+              "max": 17.0,
+              "pct": 80.29,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.48,
+              "max": 8.0,
+              "pct": 93.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+            },
+            "RI_100_independent_d3_only": 81.68,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 88.17,
+            "RI_max_strict_parsimony_free": 53.0,
+            "d2_parsimony_excluded_pts": 11.26,
+            "d2_parsimony_excluded_max": 18.0
+          }
+        },
+        "agora_plants_relaxed": {
+          "RI_100": 81.43,
+          "D3_total": 22.11,
+          "D3_1": 9.81,
+          "D3_2": 4.93,
+          "D3_3": 7.37,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 14.74,
+              "max": 17.0,
+              "pct": 86.71,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.37,
+              "max": 8.0,
+              "pct": 92.12,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+            },
+            "RI_100_independent_d3_only": 80.15,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 88.45,
+            "RI_max_strict_parsimony_free": 53.0,
+            "d2_parsimony_excluded_pts": 10.03,
+            "d2_parsimony_excluded_max": 18.0
+          }
+        },
+        "pancake_default": {
+          "RI_100": 90.38,
+          "D3_total": 21.16,
+          "D3_1": 9.08,
+          "D3_2": 4.12,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 13.2,
+              "max": 17.0,
+              "pct": 77.65,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+            },
+            "RI_100_independent_d3_only": 93.42,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 96.47,
+            "RI_max_strict_parsimony_free": 53.0,
+            "d2_parsimony_excluded_pts": 15.2,
+            "d2_parsimony_excluded_max": 18.0
+          }
+        },
+        "pancake_default_rec": {
+          "RI_100": 90.59,
+          "D3_total": 21.15,
+          "D3_1": 9.08,
+          "D3_2": 4.11,
+          "D3_3": 7.96,
+          "channel_split": {
+            "model_internal_parsimony_consistency": {
+              "score": 13.19,
+              "max": 17.0,
+              "pct": 77.59,
+              "items": [
+                "D3_1",
+                "D3_2"
+              ],
+              "provenance": "certified_ancestral_marker_adjacencies (parsimony/Dollo on extant marker orders)"
+            },
+            "independent_reference": {
+              "score": 7.96,
+              "max": 8.0,
+              "pct": 99.5,
+              "items": [
+                "D3_3"
+              ],
+              "provenance": "parsimony_free_extant_clean7_cochromosomal_corroboration (Table S1 Ren 2019)"
+            },
+            "RI_100_independent_d3_only": 93.69,
+            "RI_max_independent_d3_only": 71.0,
+            "RI_100_strict_parsimony_free": 96.79,
+            "RI_max_strict_parsimony_free": 53.0,
+            "d2_parsimony_excluded_pts": 15.22,
+            "d2_parsimony_excluded_max": 18.0
+          }
+        }
+      }
+    }
+  },
+  "four_fully_external_reference_benchmarks": [
+    "avian_damas2018",
+    "eutherian_kim2017",
+    "mammal_damas2022",
+    "brassicaceae_jiang2025"
+  ],
+  "nine_benchmark_independent_summary": {
+    "rosaceae_jung2012": {
+      "d3_uses_parsimony_certified": true,
+      "pancake_RI_100_full": 83.11,
+      "agora_best_RI_100_full": 74.05,
+      "pancake_RI_100_independent_d3_only": 81.15,
+      "agora_best_RI_100_independent_d3_only": 70.41,
+      "delta_independent_d3_only": 10.74,
+      "pancake_RI_100_strict_parsimony_free": 80.9,
+      "agora_best_RI_100_strict_parsimony_free": 68.31,
+      "delta_strict_parsimony_free": 12.59
+    },
+    "grass_murat2010": {
+      "d3_uses_parsimony_certified": true,
+      "pancake_RI_100_full": 87.42,
+      "agora_best_RI_100_full": 77.89,
+      "pancake_RI_100_independent_d3_only": 87.39,
+      "agora_best_RI_100_independent_d3_only": 75.06,
+      "delta_independent_d3_only": 12.33,
+      "pancake_RI_100_strict_parsimony_free": 87.4,
+      "agora_best_RI_100_strict_parsimony_free": 75.04,
+      "delta_strict_parsimony_free": 12.36
+    },
+    "marsupial_deakin2013": {
+      "d3_uses_parsimony_certified": true,
+      "pancake_RI_100_full": 93.54,
+      "agora_best_RI_100_full": 89.81,
+      "pancake_RI_100_independent_d3_only": 95.25,
+      "agora_best_RI_100_independent_d3_only": 88.01,
+      "delta_independent_d3_only": 7.24,
+      "pancake_RI_100_strict_parsimony_free": 95.4,
+      "agora_best_RI_100_strict_parsimony_free": 87.93,
+      "delta_strict_parsimony_free": 7.47
+    },
+    "sunflower_ostevik2020": {
+      "d3_uses_parsimony_certified": true,
+      "pancake_RI_100_full": 92.58,
+      "agora_best_RI_100_full": 80.44,
+      "pancake_RI_100_independent_d3_only": 93.58,
+      "agora_best_RI_100_independent_d3_only": 76.62,
+      "delta_independent_d3_only": 16.96,
+      "pancake_RI_100_strict_parsimony_free": 93.65,
+      "agora_best_RI_100_strict_parsimony_free": 77.6,
+      "delta_strict_parsimony_free": 16.05
+    },
+    "legume_ren2019": {
+      "d3_uses_parsimony_certified": true,
+      "pancake_RI_100_full": 90.38,
+      "agora_best_RI_100_full": 81.43,
+      "pancake_RI_100_independent_d3_only": 93.42,
+      "agora_best_RI_100_independent_d3_only": 80.15,
+      "delta_independent_d3_only": 13.27,
+      "pancake_RI_100_strict_parsimony_free": 96.47,
+      "agora_best_RI_100_strict_parsimony_free": 88.45,
+      "delta_strict_parsimony_free": 8.02
+    },
+    "avian_damas2018": {
+      "d3_uses_parsimony_certified": false,
+      "pancake_RI_100_full": 94.77,
+      "agora_best_RI_100_full": 90.22,
+      "pancake_RI_100_independent_d3_only": 94.77,
+      "agora_best_RI_100_independent_d3_only": 90.22,
+      "delta_independent_d3_only": 4.55,
+      "pancake_RI_100_strict_parsimony_free": 94.77,
+      "agora_best_RI_100_strict_parsimony_free": 90.22,
+      "delta_strict_parsimony_free": 4.55
+    },
+    "eutherian_kim2017": {
+      "d3_uses_parsimony_certified": false,
+      "pancake_RI_100_full": 88.83,
+      "agora_best_RI_100_full": 88.36,
+      "pancake_RI_100_independent_d3_only": 88.83,
+      "agora_best_RI_100_independent_d3_only": 88.36,
+      "delta_independent_d3_only": 0.47,
+      "pancake_RI_100_strict_parsimony_free": 88.83,
+      "agora_best_RI_100_strict_parsimony_free": 88.36,
+      "delta_strict_parsimony_free": 0.47
+    },
+    "mammal_damas2022": {
+      "d3_uses_parsimony_certified": false,
+      "pancake_RI_100_full": 89.95,
+      "agora_best_RI_100_full": 80.7,
+      "pancake_RI_100_independent_d3_only": 89.95,
+      "agora_best_RI_100_independent_d3_only": 80.7,
+      "delta_independent_d3_only": 9.25,
+      "pancake_RI_100_strict_parsimony_free": 89.95,
+      "agora_best_RI_100_strict_parsimony_free": 80.7,
+      "delta_strict_parsimony_free": 9.25
+    },
+    "brassicaceae_jiang2025": {
+      "d3_uses_parsimony_certified": false,
+      "pancake_RI_100_full": 91.14,
+      "agora_best_RI_100_full": 74.39,
+      "pancake_RI_100_independent_d3_only": 91.14,
+      "agora_best_RI_100_independent_d3_only": 74.39,
+      "delta_independent_d3_only": 16.75,
+      "pancake_RI_100_strict_parsimony_free": 91.14,
+      "agora_best_RI_100_strict_parsimony_free": 74.39,
+      "delta_strict_parsimony_free": 16.75
+    }
+  }
+}

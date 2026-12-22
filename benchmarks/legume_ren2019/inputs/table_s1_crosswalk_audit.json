@@ -1,0 +1,79 @@
+{
+  "Pv": {
+    "species": "Phaseolus_vulgaris",
+    "n_s1_genes": 5219,
+    "n_id_hit": 5214,
+    "n_coord_fallback": 5,
+    "total_hit_rate": 1.0
+  },
+  "Ad": {
+    "species": "Arachis_duranensis",
+    "n_s1_genes": 4650,
+    "n_id_hit": 4650,
+    "n_coord_fallback": 0,
+    "total_hit_rate": 1.0
+  },
+  "Ai": {
+    "species": "Arachis_ipaensis",
+    "n_s1_genes": 4617,
+    "n_id_hit": 4617,
+    "n_coord_fallback": 0,
+    "total_hit_rate": 1.0
+  },
+  "Cc": {
+    "species": "Cajanus_cajan",
+    "n_s1_genes": 3820,
+    "n_id_hit": 3813,
+    "n_coord_fallback": 1,
+    "total_hit_rate": 0.9984
+  },
+  "Ca": {
+    "species": "Cicer_arietinum",
+    "n_s1_genes": 4814,
+    "n_id_hit": 4814,
+    "n_coord_fallback": 0,
+    "total_hit_rate": 1.0
+  },
+  "Lj": {
+    "species": "Lotus_japonicus",
+    "n_s1_genes": 3176,
+    "n_id_hit": 0,
+    "n_coord_fallback": 3174,
+    "total_hit_rate": 0.9994
+  },
+  "Mt": {
+    "species": "Medicago_truncatula",
+    "n_s1_genes": 4980,
+    "n_id_hit": 4980,
+    "n_coord_fallback": 0,
+    "total_hit_rate": 1.0
+  },
+  "Vr": {
+    "species": "Vigna_radiata",
+    "n_s1_genes": 4548,
+    "n_id_hit": 4548,
+    "n_coord_fallback": 0,
+    "total_hit_rate": 1.0
+  },
+  "Gm1": {
+    "species": "Glycine_max",
+    "n_s1_genes": 4947,
+    "n_id_hit": 4944,
+    "n_coord_fallback": 3,
+    "total_hit_rate": 1.0
+  },
+  "Gm2": {
+    "species": "Glycine_max",
+    "n_s1_genes": 4785,
+    "n_id_hit": 4782,
+    "n_coord_fallback": 3,
+    "total_hit_rate": 1.0
+  },
+  "Pp": {
+    "species": "Prunus_persica",
+    "n_s1_genes": 2497,
+    "n_id_hit": 2494,
+    "n_coord_fallback": 3,
+    "total_hit_rate": 1.0
+  }
+}

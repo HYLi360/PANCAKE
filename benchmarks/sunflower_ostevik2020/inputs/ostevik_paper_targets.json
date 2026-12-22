@@ -1,0 +1,99 @@
+{
+  "citation": "Ostevik, K. L., Samuk, K., & Rieseberg, L. H. (2020). Ancestral Reconstruction of Karyotypes Reveals an Exceptional Rate of Nonrandom Chromosomal Evolution in Sunflower. Genetics 214(4):1031-1045.",
+  "doi": "10.1534/genetics.120.303026",
+  "dryad_doi": "10.5061/dryad.7sqv9s4pc",
+  "zenodo_mirror": "https://zenodo.org/records/5016501",
+  "base_chromosome_number": 17,
+  "tree_newick_5taxa": "((H_annuus,H_argophyllus)A_ann_arg,(H_niveus,(H_petiolaris_pet,H_petiolaris_fal)A_pet)A_pet_niv)A_hel;",
+  "collinear_chromosomes_9": [
+    "A01",
+    "A02",
+    "A03",
+    "A05",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "A14"
+  ],
+  "translocating_chromosomes_8": [
+    "A04",
+    "A06",
+    "A07",
+    "A12",
+    "A13",
+    "A15",
+    "A16",
+    "A17"
+  ],
+  "paper_headline_metrics": {
+    "total_rearrangements_BG": 88,
+    "inversions_BG": 74,
+    "translocations_BG": 14,
+    "total_rearrangements_MC": 60,
+    "inversions_MC": 45,
+    "translocations_MC": 15,
+    "total_rearrangements_AK": 60,
+    "inversions_AK": 50,
+    "translocations_AK": 10,
+    "rearrangement_rate_per_mya_conservative": 7.9,
+    "translocation_nonrandomness_p_BG": 8.03594e-08,
+    "translocation_nonrandomness_p_AK": 0.000118446
+  },
+  "certified_summary": {
+    "BG": {
+      "A_hel": {
+        "n_certified_adjacencies": 58,
+        "n_certified_segments": 39
+      },
+      "A_ann_arg": {
+        "n_certified_adjacencies": 74,
+        "n_certified_segments": 23
+      },
+      "A_pet_niv": {
+        "n_certified_adjacencies": 68,
+        "n_certified_segments": 29
+      },
+      "A_pet": {
+        "n_certified_adjacencies": 62,
+        "n_certified_segments": 35
+      }
+    },
+    "MC": {
+      "A_hel": {
+        "n_certified_adjacencies": 41,
+        "n_certified_segments": 26
+      },
+      "A_ann_arg": {
+        "n_certified_adjacencies": 48,
+        "n_certified_segments": 19
+      },
+      "A_pet_niv": {
+        "n_certified_adjacencies": 44,
+        "n_certified_segments": 23
+      },
+      "A_pet": {
+        "n_certified_adjacencies": 40,
+        "n_certified_segments": 26
+      }
+    },
+    "AK": {
+      "A_hel": {
+        "n_certified_adjacencies": 54,
+        "n_certified_segments": 22
+      },
+      "A_ann_arg": {
+        "n_certified_adjacencies": 56,
+        "n_certified_segments": 20
+      },
+      "A_pet_niv": {
+        "n_certified_adjacencies": 53,
+        "n_certified_segments": 23
+      },
+      "A_pet": {
+        "n_certified_adjacencies": 48,
+        "n_certified_segments": 28
+      }
+    }
+  }
+}

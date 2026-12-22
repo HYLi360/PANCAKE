@@ -1,0 +1,12 @@
+*.zip
+*/logs/
+*/html/
+*/figures/
+*/inputs/beds_main/
+*/results/*
+!*/results/scale_sweep.tsv
+!*/results/diagnosis/
+!*/results/diagnosis/*.json
+/results/runs/
+/results/ablations/
+__pycache__/

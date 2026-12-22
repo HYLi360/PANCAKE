@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+#  Copyright (c) 2026 hyli360
+#  SPDX-License-Identifier: BSD-2-Clause
+"""Run a cached AGORA 3.1 workflow in its micromamba environment."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import subprocess
+import time
+from pathlib import Path
+
+BENCH = Path(__file__).resolve().parents[1]
+REPO = BENCH.parents[2]
+CACHE = REPO / "data/_cache/rosaceae_jung2012"
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--workflow", choices=("basic", "plants"), default="basic")
+    parser.add_argument("--orthology", choices=("rbh", "orthofinder"), default="rbh")
+    parser.add_argument("--panel", type=int, choices=(3, 4), default=4)
+    parser.add_argument("--replicate", type=int, default=1)
+    parser.add_argument("--threads", type=int, default=int(os.environ.get("PANCAKE_THREADS", "4")))
+    parser.add_argument("--force", action="store_true")
+    args = parser.parse_args(argv)
+
+    prefix = "of_" if args.orthology == "orthofinder" else ""
+    input_name = f"input{args.panel}_of" if args.orthology == "orthofinder" else f"input{args.panel}"
+    input_dir = CACHE / "agora" / input_name
+    work_dir = CACHE / "agora" / f"{prefix}{args.workflow}_{args.panel}g_rep{args.replicate}"
+    expected = work_dir / f"ancGenomes/{args.workflow}-workflow/ancGenome.Rosaceae.list.bz2"
+    if expected.is_file() and not args.force:
+        print(f"cached {expected}")
+        return 0
+    if not input_dir.is_dir():
+        raise SystemExit("run prepare_agora.py first")
+    work_dir.mkdir(parents=True, exist_ok=True)
+    logs = BENCH / "logs"
+    logs.mkdir(parents=True, exist_ok=True)
+    log = logs / f"agora_{prefix}{args.workflow}_{args.panel}g_rep{args.replicate}.log"
+    command = [
+        "micromamba",
+        "run",
+        "-n",
+        "agora",
+        f"agora-{args.workflow}.py",
+        str(input_dir / "Species.nwk"),
+        str(input_dir / "orthologyGroups/orthologyGroups.%s.list"),
+        str(input_dir / "genes/genes.%s.list"),
+        f"-workingDir={work_dir}",
+        f"-nbThreads={args.threads}",
+    ]
+    if args.force:
+        command.append("+forceRerun")
+    started = time.time()
+    with log.open("w", encoding="utf-8") as fh:
+        process = subprocess.run(command, cwd=REPO, stdout=fh, stderr=subprocess.STDOUT)
+    seconds = round(time.time() - started, 1)
+    status = {
+        "workflow": args.workflow,
+        "orthology": args.orthology,
+        "panel": args.panel,
+        "replicate": args.replicate,
+        "returncode": process.returncode,
+        "seconds": seconds,
+        "work_dir": str(work_dir),
+        "log": str(log),
+        "command": command,
+    }
+    (work_dir / "run_status.json").write_text(json.dumps(status, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(status, indent=2))
+    if process.returncode != 0 or not expected.is_file():
+        raise SystemExit(f"AGORA failed; inspect {log}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,469 @@
+{
+  "schema_version": "t11_scaling_benchmark_v1.0",
+  "host": {
+    "cpu_model": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "logical_cpus": 24,
+    "ram_gib": 31.0,
+    "os": "Linux-7.3.0-15-generic-x86_64-with-glibc2.44",
+    "python": "3.14.7"
+  },
+  "notes": {
+    "brassicaceae_34g_agora_default_oom": "Default AGORA agora-plants.py (-minSize=0.9 -maxSize=1.1) retains only 4/52,134 backbone genes on 34-genome Brassicaceae (8 polyploids) and OOMs >47 GiB RSS in integr-fillin; reported AGORA timings use relaxed -minSize=0.7 -maxSize=1.8.",
+    "orthofinder_aligner_transition": "Small panels (rosaceae, grass, sunflower, marsupial) ran OrthoFinder 3.1.5 with -A mafft -T fasttree; large panels (legume, avian, eutherian, brassicaceae, mammal) used -A famsa -T fasttree after mafft hit ~20 GiB RSS on large plant gene families."
+  },
+  "unified_9bench_scaling": [
+    {
+      "benchmark": "rosaceae_jung2012",
+      "n_genomes": 4,
+      "n_pairs": 10,
+      "panel_type": "plant_wgd",
+      "total_proteins": 128793,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": 37.21,
+        "diamond_peak_rss_mib": 721.6,
+        "coll_s": 6.7,
+        "multigenome_wall_s": 7.14,
+        "multigenome_peak_rss_mib": 343.2,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 0.66,
+        "contiguous_peak_rss_mib": 137.7,
+        "e2e_wall_s": 51.7,
+        "e2e_peak_rss_mib": 721.6,
+        "e2e_peak_rss_gib": 0.7,
+        "e2e_provenance": "measured_time_v_live_16t"
+      },
+      "orthofinder_agora": {
+        "total_proteins": 128793,
+        "orthofinder_wall_s": 2310.5,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 2310.5,
+        "orthofinder_aligner": "mafft",
+        "agora_wall_s": 40.8,
+        "agora_e2e_total_s": 2351.3,
+        "agora_peak_rss_mib_live": 201.6,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": 45.5
+    },
+    {
+      "benchmark": "grass_murat2010",
+      "n_genomes": 4,
+      "n_pairs": 10,
+      "panel_type": "plant_wgd",
+      "total_proteins": 141696,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": 22.43,
+        "diamond_peak_rss_mib": 596.8,
+        "coll_s": 9.57,
+        "multigenome_wall_s": 9.07,
+        "multigenome_peak_rss_mib": 413.1,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 0.52,
+        "contiguous_peak_rss_mib": 113.6,
+        "e2e_wall_s": 41.6,
+        "e2e_peak_rss_mib": 596.8,
+        "e2e_peak_rss_gib": 0.58,
+        "e2e_provenance": "measured_time_v_live_16t"
+      },
+      "orthofinder_agora": {
+        "total_proteins": 141696,
+        "orthofinder_wall_s": 3127.5,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 3127.5,
+        "orthofinder_aligner": "mafft",
+        "agora_wall_s": 50.9,
+        "agora_e2e_total_s": 3178.4,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": 76.4
+    },
+    {
+      "benchmark": "sunflower_ostevik2020",
+      "n_genomes": 6,
+      "n_pairs": 21,
+      "panel_type": "plant_wgd",
+      "total_proteins": 291786,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": null,
+        "diamond_peak_rss_mib": null,
+        "coll_s": null,
+        "multigenome_wall_s": 28.65,
+        "multigenome_peak_rss_mib": 845.1,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 1.09,
+        "contiguous_peak_rss_mib": 180.7,
+        "e2e_wall_s": null,
+        "e2e_peak_rss_mib": 845.1,
+        "e2e_peak_rss_gib": 0.83,
+        "e2e_provenance": null
+      },
+      "orthofinder_agora": {
+        "total_proteins": 291786,
+        "orthofinder_wall_s": 7523.3,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 7523.3,
+        "orthofinder_aligner": "mafft",
+        "agora_wall_s": 117.2,
+        "agora_e2e_total_s": 7640.5,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": null
+    },
+    {
+      "benchmark": "marsupial_deakin2013",
+      "n_genomes": 10,
+      "n_pairs": 55,
+      "panel_type": "vertebrate_diploid",
+      "total_proteins": 198627,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": 84.85,
+        "diamond_peak_rss_mib": 737.0,
+        "coll_s": 15.6,
+        "multigenome_wall_s": 35.93,
+        "multigenome_peak_rss_mib": 1063.4,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 1.54,
+        "contiguous_peak_rss_mib": 181.7,
+        "e2e_wall_s": 137.9,
+        "e2e_peak_rss_mib": 1063.4,
+        "e2e_peak_rss_gib": 1.04,
+        "e2e_provenance": "recorded_same_machine_vert10_16t_proxy"
+      },
+      "orthofinder_agora": {
+        "total_proteins": 198627,
+        "orthofinder_wall_s": 9277.1,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 9277.1,
+        "orthofinder_aligner": "mafft",
+        "agora_wall_s": 60.7,
+        "agora_e2e_total_s": 9337.8,
+        "agora_peak_rss_mib_live": 857.9,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": 67.7
+    },
+    {
+      "benchmark": "legume_ren2019",
+      "n_genomes": 10,
+      "n_pairs": 55,
+      "panel_type": "plant_wgd",
+      "total_proteins": 319467,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": null,
+        "diamond_peak_rss_mib": null,
+        "coll_s": null,
+        "multigenome_wall_s": 58.16,
+        "multigenome_peak_rss_mib": 1107.4,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 4.54,
+        "contiguous_peak_rss_mib": 188.7,
+        "e2e_wall_s": null,
+        "e2e_peak_rss_mib": 1107.4,
+        "e2e_peak_rss_gib": 1.08,
+        "e2e_provenance": null
+      },
+      "orthofinder_agora": {
+        "total_proteins": 319467,
+        "orthofinder_wall_s": 1591.7,
+        "orthofinder_reused_blast_b": true,
+        "orthofinder_e2e_wall_s": 3271.7,
+        "orthofinder_aligner": "famsa",
+        "agora_wall_s": 214.7,
+        "agora_e2e_total_s": 3486.4,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": null
+    },
+    {
+      "benchmark": "avian_damas2018",
+      "n_genomes": 20,
+      "n_pairs": 210,
+      "panel_type": "vertebrate_diploid",
+      "total_proteins": 321699,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": null,
+        "diamond_peak_rss_mib": null,
+        "coll_s": null,
+        "multigenome_wall_s": 82.308,
+        "multigenome_peak_rss_mib": 2227.5,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 2.32,
+        "contiguous_peak_rss_mib": 213.5,
+        "e2e_wall_s": null,
+        "e2e_peak_rss_mib": 2227.5,
+        "e2e_peak_rss_gib": 2.18,
+        "e2e_provenance": null
+      },
+      "orthofinder_agora": {
+        "total_proteins": 321699,
+        "orthofinder_wall_s": 5999.5,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 5999.5,
+        "orthofinder_aligner": "famsa",
+        "agora_wall_s": 233.9,
+        "agora_e2e_total_s": 6233.4,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": null
+    },
+    {
+      "benchmark": "eutherian_kim2017",
+      "n_genomes": 21,
+      "n_pairs": 231,
+      "panel_type": "vertebrate_diploid",
+      "total_proteins": 432011,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": null,
+        "diamond_peak_rss_mib": null,
+        "coll_s": null,
+        "multigenome_wall_s": 141.869,
+        "multigenome_peak_rss_mib": 3913.6,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 4.026,
+        "contiguous_peak_rss_mib": 303.1,
+        "e2e_wall_s": null,
+        "e2e_peak_rss_mib": 3913.6,
+        "e2e_peak_rss_gib": 3.82,
+        "e2e_provenance": null
+      },
+      "orthofinder_agora": {
+        "total_proteins": 432011,
+        "orthofinder_wall_s": 8401.8,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 8401.8,
+        "orthofinder_aligner": "famsa",
+        "agora_wall_s": 309.6,
+        "agora_e2e_total_s": 8711.4,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": null
+    },
+    {
+      "benchmark": "brassicaceae_jiang2025",
+      "n_genomes": 34,
+      "n_pairs": 595,
+      "panel_type": "plant_polyploid_8wgd",
+      "total_proteins": 1133634,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": null,
+        "diamond_peak_rss_mib": null,
+        "coll_s": null,
+        "multigenome_wall_s": 800.066,
+        "multigenome_peak_rss_mib": 11018.4,
+        "multigenome_provenance": "measured_time_v_live",
+        "contiguous_wall_s": 5.171,
+        "contiguous_peak_rss_mib": 428.0,
+        "e2e_wall_s": null,
+        "e2e_peak_rss_mib": 11018.4,
+        "e2e_peak_rss_gib": 10.76,
+        "e2e_provenance": null
+      },
+      "orthofinder_agora": {
+        "total_proteins": 1133634,
+        "orthofinder_wall_s": 21566.8,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 21566.8,
+        "orthofinder_aligner": "famsa",
+        "agora_wall_s": 1070.0,
+        "agora_e2e_total_s": 22636.8,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": null
+    },
+    {
+      "benchmark": "mammal_damas2022",
+      "n_genomes": 34,
+      "n_pairs": 595,
+      "panel_type": "vertebrate_diploid",
+      "total_proteins": 666153,
+      "pancake": {
+        "strategy": "all_pairs",
+        "diamond_16t_s": 877.4,
+        "diamond_peak_rss_mib": 1997.0,
+        "coll_s": 189.0,
+        "multigenome_wall_s": 310.94,
+        "multigenome_peak_rss_mib": 6324.0,
+        "multigenome_provenance": "recorded_same_machine_mammal_report",
+        "contiguous_wall_s": 13.274,
+        "contiguous_peak_rss_mib": 422.8,
+        "e2e_wall_s": 1390.6,
+        "e2e_peak_rss_mib": 6324.0,
+        "e2e_peak_rss_gib": 6.18,
+        "e2e_provenance": "recorded_same_machine_diamond_eval_16t"
+      },
+      "orthofinder_agora": {
+        "total_proteins": 666153,
+        "orthofinder_wall_s": 19682.7,
+        "orthofinder_reused_blast_b": false,
+        "orthofinder_e2e_wall_s": 19682.7,
+        "orthofinder_aligner": "famsa",
+        "agora_wall_s": 736.0,
+        "agora_e2e_total_s": 20418.7,
+        "agora_peak_rss_mib_live": null,
+        "provenance": "recorded_same_machine_run_status_json"
+      },
+      "e2e_speedup_pancake_vs_of_agora": 14.7
+    }
+  ],
+  "mammal_nested_scaling": [
+    {
+      "panel": "mammal_n8",
+      "n_genomes": 8,
+      "n_pairs": 36,
+      "strategy": "all_pairs",
+      "mg_wall_s": 21.97,
+      "mg_peak_rss_gib": 0.74,
+      "provenance": "recorded_same_machine_mammal_report"
+    },
+    {
+      "panel": "mammal_n16",
+      "n_genomes": 16,
+      "n_pairs": 136,
+      "strategy": "all_pairs",
+      "mg_wall_s": 68.16,
+      "mg_peak_rss_gib": 1.79,
+      "provenance": "recorded_same_machine_mammal_report"
+    },
+    {
+      "panel": "mammal_n25_chr",
+      "n_genomes": 25,
+      "n_pairs": 325,
+      "strategy": "all_pairs",
+      "mg_wall_s": 189.65,
+      "mg_peak_rss_gib": 4.2,
+      "provenance": "recorded_same_machine_mammal_report"
+    },
+    {
+      "panel": "mammal_n34_full",
+      "n_genomes": 34,
+      "n_pairs": 595,
+      "strategy": "all_pairs",
+      "mg_wall_s": 310.94,
+      "mg_peak_rss_gib": 6.18,
+      "provenance": "recorded_same_machine_mammal_report"
+    },
+    {
+      "panel": "mammal_n34_clade_hub_125p",
+      "n_genomes": 34,
+      "n_pairs": 125,
+      "strategy": "sparse_clade_hub",
+      "mg_wall_s": 158.82,
+      "mg_peak_rss_gib": 2.67,
+      "provenance": "recorded_same_machine_sparse_perf_json"
+    }
+  ],
+  "sparse_clade_hub_large_n": [
+    {
+      "benchmark": "avian_damas2018",
+      "n_genomes": 20,
+      "strategy": "sparse_clade_hub",
+      "n_pairs": 52,
+      "pair_reduction_x": 4.04,
+      "multigenome_wall_s": 39.0,
+      "multigenome_peak_rss_mib": 1320.0,
+      "provenance": "recorded_same_machine_sparse_report"
+    },
+    {
+      "benchmark": "eutherian_kim2017",
+      "n_genomes": 21,
+      "strategy": "sparse_clade_hub",
+      "n_pairs": 47,
+      "pair_reduction_x": 4.91,
+      "multigenome_wall_s": 61.9,
+      "multigenome_peak_rss_mib": 1734.0,
+      "provenance": "recorded_same_machine_sparse_report"
+    },
+    {
+      "benchmark": "mammal_damas2022",
+      "n_genomes": 34,
+      "strategy": "sparse_clade_hub_88p_archA_fast",
+      "n_pairs": 88,
+      "pair_reduction_x": 6.76,
+      "diamond_16t_s": 125.2,
+      "coll_s": 28.0,
+      "multigenome_wall_s": 123.7,
+      "contiguous_wall_s": 7.34,
+      "e2e_wall_s": 284.2,
+      "e2e_peak_rss_mib": 2543.0,
+      "e2e_peak_rss_gib": 2.48,
+      "e2e_speedup_vs_of_agora": 71.8,
+      "provenance": "recorded_same_machine_diamond_sparse_eval_plus_live_kar_bridge"
+    },
+    {
+      "benchmark": "mammal_damas2022",
+      "n_genomes": 34,
+      "strategy": "sparse_clade_hub_125p_native",
+      "n_pairs": 125,
+      "pair_reduction_x": 4.76,
+      "multigenome_wall_s": 158.82,
+      "multigenome_peak_rss_mib": 2730.2,
+      "contiguous_wall_s": 7.34,
+      "contiguous_peak_rss_mib": 404.6,
+      "provenance": "recorded_same_machine_sparse_perf_json_plus_live_kar_bridge"
+    }
+  ],
+  "agora_live_rss_probes": {
+    "rosaceae_jung2012": {
+      "wall_s": 25.668,
+      "user_s": 33.13,
+      "sys_s": 3.01,
+      "peak_rss_mib": 201.6,
+      "peak_rss_gib": 0.197,
+      "provenance": "measured_time_v_live"
+    },
+    "marsupial_deakin2013": {
+      "wall_s": 50.406,
+      "user_s": 99.35,
+      "sys_s": 3.87,
+      "peak_rss_mib": 857.9,
+      "peak_rss_gib": 0.838,
+      "provenance": "measured_time_v_live"
+    }
+  },
+  "power_law_fits": {
+    "pancake_multigenome_wall_all_9bench": {
+      "exponent": 1.768,
+      "coeff": 0.7665,
+      "r2": 0.9298,
+      "n_points": 9
+    },
+    "pancake_multigenome_rss_all_9bench": {
+      "exponent": 1.381,
+      "coeff": 53.855,
+      "r2": 0.9516,
+      "n_points": 9
+    },
+    "pancake_mammal_nested_wall_n8_to_n34": {
+      "exponent": 1.865,
+      "coeff": 0.4351,
+      "r2": 0.9949,
+      "n_points": 4
+    },
+    "pancake_mammal_nested_rss_n8_to_n34": {
+      "exponent": 1.499,
+      "coeff": 0.0314,
+      "r2": 0.9927,
+      "n_points": 4
+    },
+    "orthofinder_famsa_plus_agora_wall_n10_to_n34": {
+      "exponent": 1.53,
+      "coeff": 87.5977,
+      "r2": 0.9369,
+      "n_points": 5
+    }
+  }
+}

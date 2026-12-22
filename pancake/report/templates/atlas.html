@@ -1,0 +1,1995 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PANCAKE · Backbone QC Report</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --surface: #f7f7f7;
+    --surface-hover: #efefef;
+    --border: #d9d9d9;
+    --border-strong: #b0b0b0;
+    --ink: #1a1a1a;
+    --ink-2: #4a4a4a;
+    --ink-3: #6e6e6e;
+    --accent: #1d4f7a;
+    --accent-hover: #163d5e;
+    --accent-soft: #eef4f9;
+    --ok: #1f7a3f;
+    --warn: #b4690e;
+    --fail: #b82e24;
+    --gap: #e5e5e5;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: auto; }
+  body {
+    margin: 0;
+    min-width: 1120px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 13px;
+    line-height: 1.45;
+  }
+
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  .mono { font-family: var(--mono); }
+  .nowrap { white-space: nowrap; }
+  .muted { color: var(--ink-3); }
+  .num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+  /* Top bar */
+  header.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 20px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border-strong);
+  }
+  .brand { font-weight: 700; font-size: 14px; letter-spacing: 0.01em; white-space: nowrap; }
+  .brand span { color: var(--ink-2); font-weight: 400; margin-left: 8px; }
+  .topbar-meta {
+    margin-left: auto;
+    color: var(--ink-2);
+    font-size: 11.5px;
+    font-family: var(--mono);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Two-pane desktop shell (FastQC layout) */
+  .shell {
+    display: grid;
+    grid-template-columns: 224px minmax(0, 1fr);
+    min-height: calc(100vh - 40px);
+  }
+
+  /* Left summary sidebar */
+  aside.sidebar {
+    position: sticky;
+    top: 40px;
+    height: calc(100vh - 40px);
+    overflow-y: auto;
+    background: var(--surface);
+    border-right: 1px solid var(--border-strong);
+    padding: 0 0 20px;
+  }
+  .sidebar-title {
+    padding: 10px 14px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-2);
+    border-bottom: 1px solid var(--border);
+  }
+  nav.nav { display: flex; flex-direction: column; }
+  nav.nav a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px 7px 11px;
+    border-left: 3px solid transparent;
+    border-bottom: 1px solid var(--border);
+    color: var(--ink);
+    font-size: 12.5px;
+    text-decoration: none;
+  }
+  nav.nav a:hover { background: var(--surface-hover); text-decoration: none; }
+  nav.nav a.active {
+    background: var(--accent-soft);
+    border-left-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .status-icon { flex: 0 0 14px; width: 14px; height: 14px; display: inline-block; vertical-align: middle; }
+
+  /* Main content column */
+  main.content {
+    padding: 18px 28px 56px;
+    min-width: 0;
+    max-width: 1360px;
+  }
+
+  section.module {
+    scroll-margin-top: 52px;
+    padding: 20px 0 22px;
+    border-top: 1px solid var(--border-strong);
+  }
+  section.module:first-child { padding-top: 0; border-top: 0; }
+
+  .mod-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 6px;
+    margin: 0 0 12px;
+    border-bottom: 1px solid var(--border);
+  }
+  .mod-head h2 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .mod-stat {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  h3.subhead {
+    margin: 16px 0 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  /* Key-value tables (FastQC Basic Statistics / Empty Spans / Run Info) */
+  .kv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: start;
+  }
+  table.kv {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border-strong);
+    font-size: 12px;
+  }
+  table.kv th, table.kv td {
+    padding: 5px 8px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  table.kv thead th {
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  table.kv thead th.num { text-align: right; }
+  table.kv tbody tr:last-child td { border-bottom: 0; }
+  table.kv td.k { color: var(--ink-2); width: 44%; white-space: nowrap; }
+  table.kv td.v {
+    font-family: var(--mono);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    word-break: break-word;
+  }
+  table.kv tbody tr:nth-child(even) { background: var(--surface); }
+
+  /* Semantic inline status text */
+  .st { font-family: var(--mono); font-weight: 600; font-size: 11.5px; }
+  .st-ok { color: var(--ok); }
+  .st-warn { color: var(--warn); }
+  .st-fail { color: var(--fail); }
+  .st-unknown { color: var(--ink-3); }
+
+  /* Compact toolbars */
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    margin: 0 0 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 12px;
+  }
+  .toolbar label {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    color: var(--ink);
+    cursor: pointer;
+    user-select: none;
+  }
+  .toolbar .sep { width: 1px; height: 14px; background: var(--border-strong); }
+  .toolbar .right { margin-left: auto; font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); }
+
+  input[type="search"], select {
+    font: inherit;
+    font-size: 12px;
+    padding: 3px 6px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink);
+  }
+  input[type="search"] { width: 250px; }
+  input[type="checkbox"] { accent-color: var(--accent); margin: 0; }
+
+  button {
+    font: inherit;
+    font-size: 12px;
+    padding: 3px 8px;
+    border: 1px solid var(--border-strong);
+    background: var(--bg);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  button:hover:not(:disabled) { background: var(--surface-hover); }
+  button:disabled { color: var(--ink-3); border-color: var(--border); cursor: default; }
+
+  /* Legends & swatches */
+  .sw { display: inline-block; width: 10px; height: 10px; flex: 0 0 10px; vertical-align: middle; }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin: 0 0 8px;
+    font-size: 11.5px;
+    color: var(--ink-2);
+  }
+  .legend .item { display: inline-flex; align-items: center; gap: 5px; }
+
+  /* Chromosome tracks */
+  .genome-block { margin: 14px 0 4px; }
+  .genome-block:first-child { margin-top: 4px; }
+  .genome-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin: 0 0 4px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--border);
+  }
+  .genome-head h3 { margin: 0; font-size: 13px; font-weight: 700; }
+  .genome-head .stat { font-family: var(--mono); font-size: 11px; color: var(--ink-3); }
+
+  .track-row { display: flex; align-items: center; gap: 10px; margin: 2px 0; }
+  .track-label {
+    flex: 0 0 240px;
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    min-width: 0;
+    font-size: 11.5px;
+  }
+  .track-label .chr {
+    font-family: var(--mono);
+    color: var(--ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .track-label .meta {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    color: var(--ink-3);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .track-svg { flex: 1 1 auto; min-width: 0; }
+  .track-svg svg { display: block; width: 100%; height: 38px; }
+  .track-svg rect[data-family] { cursor: pointer; }
+
+  /* Data tables */
+  .table-wrap {
+    border: 1px solid var(--border-strong);
+    overflow: auto;
+    max-height: 64vh;
+    background: var(--bg);
+  }
+  .table-wrap.compact { max-height: 36vh; }
+  table.data {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: 100%;
+    font-size: 12px;
+  }
+  table.data th, table.data td {
+    padding: 4px 8px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  table.data th.num, table.data td.num { text-align: right; }
+  table.data thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    background: var(--surface);
+    color: var(--ink-2);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  table.data tbody tr:hover { background: var(--surface-hover); }
+  table.data tbody tr.clickable { cursor: pointer; }
+  table.data tbody tr.selected { background: var(--accent-soft); }
+  table.data tbody tr.selected td:first-child { border-left: 3px solid var(--accent); padding-left: 5px; }
+  table.data tbody tr:last-child td { border-bottom: 0; }
+  #genome-table th, #genome-table td { padding: 4px 6px; font-size: 11.5px; }
+  .subnum { display: block; font-size: 10.5px; color: var(--ink-3); }
+
+  .family-id { font-family: var(--mono); font-size: 11.5px; white-space: nowrap; }
+  .chips { display: flex; flex-wrap: wrap; gap: 3px; }
+  .chip-box { display: inline-block; max-width: 185px; }
+  .chip {
+    display: inline-block;
+    max-width: 185px;
+    padding: 1px 5px;
+    color: #ffffff;
+    font-size: 10.5px;
+    font-family: var(--mono);
+    line-height: 1.35;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border: 1px solid rgba(0, 0, 0, 0.22);
+  }
+  .chip.partial { outline: 1px dashed rgba(255, 255, 255, 0.85); outline-offset: -2px; }
+  .mini { display: block; height: 2px; background: var(--gap); margin-top: 1px; }
+  .mini i { display: block; height: 100%; background: var(--accent); }
+  .absent { color: var(--ink-3); font-family: var(--mono); }
+
+  .table-foot {
+    margin: 5px 0 0;
+    font-size: 11.5px;
+    font-family: var(--mono);
+    color: var(--ink-3);
+  }
+  .empty-state {
+    padding: 16px 12px;
+    text-align: center;
+    color: var(--ink-3);
+    font-size: 12px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+  td.empty-cell { text-align: center; color: var(--ink-3); padding: 14px; }
+
+  /* Family alignment */
+  .sel-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 10px;
+    margin: 0 0 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    font-size: 12px;
+  }
+  .sel-bar .stat { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); }
+  .sel-bar .actions { margin-left: auto; display: inline-flex; gap: 4px; }
+  .detail-svg {
+    border: 1px solid var(--border-strong);
+    padding: 6px 8px;
+    background: var(--bg);
+    overflow-x: auto;
+  }
+  .detail-svg svg { display: block; }
+
+  /* Diagnostic plot panels */
+  .plot-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .plot-box {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    background: var(--bg);
+  }
+  .plot-head {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    margin: 0 0 6px;
+  }
+  .plot-head h3 { margin: 0; font-size: 12.5px; font-weight: 700; }
+  .plot-head .meta {
+    margin-left: auto;
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+  }
+  .plot-box svg:not(.sw) { display: block; width: 100%; height: auto; }
+  .plot-foot {
+    margin-top: 6px;
+    font-size: 11.5px;
+    color: var(--ink-2);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 14px;
+  }
+
+  .coverage-box {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    margin: 0 0 12px;
+    background: var(--bg);
+  }
+  .coverage-box svg:not(.sw) { display: block; width: 100%; height: auto; }
+
+  details.audit {
+    margin-top: 14px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+  }
+  details.audit summary {
+    padding: 6px 10px;
+    background: var(--surface);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+  }
+  details.audit[open] summary { border-bottom: 1px solid var(--border); }
+  details.audit .table-wrap { border: 0; max-height: 40vh; }
+
+  /* Tooltip */
+  .tooltip {
+    position: fixed;
+    z-index: 90;
+    pointer-events: none;
+    max-width: 340px;
+    background: var(--ink);
+    color: #ffffff;
+    border: 1px solid #000000;
+    padding: 6px 8px;
+    font-size: 11.5px;
+    line-height: 1.4;
+    opacity: 0;
+  }
+  .tooltip.show { opacity: 1; }
+  .tooltip b { color: #ffffff; }
+  .tooltip .k { color: #cccccc; font-family: var(--mono); }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">PANCAKE <span>Backbone QC Report</span></div>
+  <div class="topbar-meta" id="top-meta"></div>
+</header>
+
+<div class="shell">
+  <aside class="sidebar" aria-label="QC Modules">
+    <div class="sidebar-title">Summary</div>
+    <nav class="nav" id="sidebar-nav"></nav>
+  </aside>
+
+  <main class="content">
+    <section class="module" id="basic-stats">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="basic-stats"></span>
+        <h2>Basic Statistics</h2>
+        <span class="mod-stat" id="stat-basic"></span>
+      </div>
+      <div class="kv-grid">
+        <table class="kv" id="kv-core">
+          <thead><tr><th>Measure</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <table class="kv" id="kv-qc">
+          <thead><tr><th>QC / Channel</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="tracks">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="tracks"></span>
+        <h2>Chromosome Tracks</h2>
+        <span class="mod-stat" id="stat-tracks"></span>
+      </div>
+      <div class="toolbar">
+        <span class="muted">Genomes</span>
+        <span id="genome-toggles"></span>
+        <span class="sep"></span>
+        <label><input type="checkbox" id="toggle-overlays" checked> Overlays</label>
+        <label><input type="checkbox" id="toggle-labels" checked> Stats</label>
+        <span class="right" id="track-hidden"></span>
+      </div>
+      <div class="legend" id="track-legend"></div>
+      <div id="track-root"></div>
+    </section>
+
+    <section class="module" id="matrix">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="matrix"></span>
+        <h2>Family Matrix</h2>
+        <span class="mod-stat" id="stat-matrix"></span>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="family-search" placeholder="Filter family / chromosome / genome" aria-label="Filter families">
+        <label>Sort
+          <select id="family-sort">
+            <option value="support">Support (desc)</option>
+            <option value="columns">Columns (desc)</option>
+            <option value="instances">Instances (asc)</option>
+            <option value="span">Median span (desc)</option>
+            <option value="id">Family ID</option>
+          </select>
+        </label>
+        <span class="right" id="family-count"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="family-table">
+          <thead><tr></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="alignment">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="alignment"></span>
+        <h2>Family Alignment</h2>
+        <span class="mod-stat" id="stat-alignment"></span>
+      </div>
+      <div id="detail-root"></div>
+    </section>
+
+    <section class="module" id="coverage">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="coverage"></span>
+        <h2>Coverage Decomposition</h2>
+        <span class="mod-stat" id="stat-coverage"></span>
+      </div>
+      <div class="coverage-box">
+        <div id="chart-coverage"></div>
+        <div class="legend" id="coverage-legend" style="margin:6px 0 0"></div>
+      </div>
+      <div class="table-wrap compact">
+        <table class="data" id="genome-table">
+          <thead>
+            <tr>
+              <th>Genome</th>
+              <th class="num">Total genes</th>
+              <th class="num">Raw anchors</th>
+              <th class="num">Retained</th>
+              <th class="num">Plain span</th>
+              <th class="num">Full-only (unknown)</th>
+              <th class="num">Partition span</th>
+              <th class="num">Full-evidence</th>
+              <th class="num">Gap: no anchor</th>
+              <th class="num">Gap: demoted</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3 class="subhead">Anchor Support</h3>
+      <div class="table-wrap compact">
+        <table class="data" id="support-table">
+          <thead><tr id="support-head"></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="gaps">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="gaps"></span>
+        <h2>Low-Evidence Gaps</h2>
+        <span class="mod-stat" id="stat-gaps"></span>
+      </div>
+      <div class="toolbar">
+        <label>Status
+          <select id="gap-filter">
+            <option value="all">All</option>
+            <option value="no_raw_anchor">No raw anchor</option>
+            <option value="mixed">Mixed</option>
+            <option value="demoted_only">Demoted only</option>
+          </select>
+        </label>
+        <span class="right" id="gap-count"></span>
+      </div>
+      <div class="table-wrap compact">
+        <table class="data" id="gap-table">
+          <thead>
+            <tr>
+              <th>Genome</th>
+              <th>Locus</th>
+              <th>Order range</th>
+              <th class="num">Genes</th>
+              <th class="num">Demoted anchors</th>
+              <th class="num">No-anchor genes</th>
+              <th class="num">Physical Mb</th>
+              <th class="num">Genes/Mb</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="table-foot" id="gap-foot"></div>
+    </section>
+
+    <section class="module" id="empty-spans">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="empty-spans"></span>
+        <h2>Empty Spans</h2>
+        <span class="mod-stat" id="stat-empty"></span>
+      </div>
+      <div class="kv-grid" style="margin-bottom:12px">
+        <table class="kv" id="kv-empty">
+          <thead><tr><th>Empty Span Metric</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <table class="kv" id="kv-channels">
+          <thead><tr><th>Channel State</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="table-wrap compact">
+        <table class="data" id="empty-table">
+          <thead>
+            <tr>
+              <th>Genome</th>
+              <th>Locus</th>
+              <th>Order range</th>
+              <th class="num">Empty genes</th>
+              <th class="num">Allowed</th>
+              <th class="num">Continuations</th>
+              <th>Reason</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="table-foot" id="empty-foot"></div>
+    </section>
+
+    <section class="module" id="readiness">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="readiness"></span>
+        <h2>Phasing &amp; Readiness</h2>
+        <span class="mod-stat" id="stat-readiness"></span>
+      </div>
+      <div class="kv-grid" style="margin-bottom:12px">
+        <table class="kv" id="kv-phasing">
+          <thead><tr><th>Phasing / Micro-Events</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <table class="kv" id="kv-adjacency">
+          <thead><tr><th>Adjacency Export (plain)</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3 class="subhead">Tree-Indexed Hierarchical Blocks</h3>
+      <div class="table-wrap compact">
+        <table class="data" id="hier-table">
+          <thead>
+            <tr>
+              <th>Node</th>
+              <th>Role</th>
+              <th class="num">Leaves</th>
+              <th class="num">Atom inst</th>
+              <th class="num">Hier inst</th>
+              <th class="num">Closed boundaries</th>
+              <th class="num">Med / chr</th>
+              <th class="num">Max / chr</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <h3 class="subhead">Copy Slots by Genome &amp; Parent</h3>
+      <div class="table-wrap compact">
+        <table class="data" id="slots-table">
+          <thead>
+            <tr>
+              <th>Genome</th>
+              <th>Parent genome</th>
+              <th class="num">Slots</th>
+              <th class="num">Instances</th>
+              <th class="num">Chromosomes</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="module" id="diagnostics">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="diagnostics"></span>
+        <h2>Demotion &amp; Convergence</h2>
+        <span class="mod-stat" id="stat-diag"></span>
+      </div>
+      <div class="plot-grid">
+        <div class="plot-box">
+          <div class="plot-head"><h3>Instance Width (columns)</h3><span class="meta" id="meta-width"></span></div>
+          <div id="chart-width"></div>
+        </div>
+        <div class="plot-box">
+          <div class="plot-head"><h3>Family Genome Support</h3><span class="meta" id="meta-support"></span></div>
+          <div id="chart-support"></div>
+        </div>
+        <div class="plot-box">
+          <div class="plot-head"><h3>Demotion Reasons (genes)</h3><span class="meta" id="meta-reasons"></span></div>
+          <div id="chart-reasons"></div>
+        </div>
+        <div class="plot-box">
+          <div class="plot-head"><h3>Demotions per Round</h3><span class="meta" id="meta-rounds"></span></div>
+          <div id="chart-rounds"></div>
+        </div>
+        <div class="plot-box">
+          <div class="plot-head"><h3>Convergence</h3><span class="meta" id="meta-cuts"></span></div>
+          <div id="chart-cuts"></div>
+        </div>
+        <div class="plot-box">
+          <div class="plot-head"><h3>Boundary Evidence</h3><span class="meta" id="meta-boundaries"></span></div>
+          <div id="chart-boundaries"></div>
+          <div class="plot-foot" id="boundary-foot"></div>
+        </div>
+      </div>
+      <details class="audit">
+        <summary>Round Audit Table</summary>
+        <div class="table-wrap">
+          <table class="data" id="round-table">
+            <thead>
+              <tr>
+                <th class="num">Round</th>
+                <th>Step</th>
+                <th class="num">Cut pairs</th>
+                <th class="num">Runs</th>
+                <th>Demoted</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="module" id="loci">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="loci"></span>
+        <h2>Loci</h2>
+        <span class="mod-stat" id="stat-loci"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="locus-table">
+          <thead>
+            <tr>
+              <th>Genome</th>
+              <th>Locus</th>
+              <th class="num">Genes</th>
+              <th class="num">Blocks</th>
+              <th class="num">Block cols</th>
+              <th class="num">Block span</th>
+              <th class="num">Span cover</th>
+              <th class="num">Overlay stretches</th>
+              <th class="num">Overlay cols</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="table-foot" id="hidden-loci"></div>
+    </section>
+
+    <section class="module" id="run-info">
+      <div class="mod-head">
+        <span class="mod-icon" data-mod="run-info"></span>
+        <h2>Run Parameters</h2>
+        <span class="mod-stat" id="stat-run"></span>
+      </div>
+      <div class="kv-grid">
+        <table class="kv" id="kv-params-left">
+          <thead><tr><th>Parameter</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+        <table class="kv" id="kv-params-right">
+          <thead><tr><th>Parameter</th><th class="num">Value</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="tooltip" id="tooltip" role="tooltip"></div>
+<script>window.ATLAS = __ATLAS_DATA__;</script>
+<script>
+(() => {
+  "use strict";
+  const A = window.ATLAS || {};
+  const M = A.meta || {};
+  const GENOMES = A.genomes || [];
+  const REASONS = A.reasons || [];
+  const FAMILIES = A.families || [];
+  const FAMILY_BY_ID = new Map(FAMILIES.map(f => [f.id, f]));
+
+  const NF = new Intl.NumberFormat("en-US");
+  const fmt = n => (n == null ? "–" : NF.format(n));
+  const pct = x => (x == null ? "–" : (100 * x).toFixed(1) + "%");
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  }[c]));
+
+  function hash(text) {
+    let h = 2166136261 >>> 0;
+    for (let i = 0; i < text.length; i++) {
+      h ^= text.charCodeAt(i);
+      h = Math.imul(h, 16777619) >>> 0;
+    }
+    return h >>> 0;
+  }
+  function familyColor(id) {
+    return `hsl(${hash(id) % 360} 54% 48%)`;
+  }
+  function chromColor(genome, chromosome) {
+    return `hsl(${hash(genome + "|" + chromosome) % 360} 46% 46%)`;
+  }
+
+  // Palette constants (SVG data encodings only)
+  const PAL = {
+    accent: "var(--accent)",
+    accentLight: "#7da3c4",
+    accentPale: "#9eb7cc",
+    warn: "#d08a2e",
+    gap: "#d9d9d9",
+    grid: "#e5e5e5",
+    axis: "#b0b0b0",
+    ink: "#1a1a1a",
+    ink2: "#4a4a4a",
+    ink3: "#6e6e6e",
+    trackBg: "#ebebeb"
+  };
+
+  const REASON_COLORS = {
+    column_defect: "#6a3d9a",
+    minority_short_run: "#1f78b4",
+    subscale_run: "#2e8b57",
+    nonlinear_occurrence: "#c93b3b",
+    subscale_instance: "#d97706",
+    breakpoint_region: "#9c5a2d",
+    weak_link: "#7f9eb2"
+  };
+  const reasonColor = r => REASON_COLORS[r] || "#6e6e6e";
+
+  function shortGenome(g) {
+    return String(g).replace(/^([A-Z])[a-z]+_/, "$1. ").replace(/_/g, " ");
+  }
+  function shortChr(c) {
+    const s = String(c);
+    if (s.length <= 24) return s;
+    return s.slice(0, 12) + "…" + s.slice(-9);
+  }
+  function swatchSvg(fill, stroke) {
+    const st = stroke ? ` stroke="${stroke}" stroke-width="1.5"` : "";
+    return `<svg class="sw" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect x="0.75" y="0.75" width="8.5" height="8.5" fill="${fill}"${st}/></svg>`;
+  }
+  function statusSvg(kind) {
+    if (kind === "pass") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="pass"><circle cx="8" cy="8" r="7" fill="#1f7a3f"/><path d="M4.6 8.3l2.2 2.2 4.6-4.8" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="square"/></svg>`;
+    }
+    if (kind === "warn") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="warn"><circle cx="8" cy="8" r="7" fill="#b4690e"/><rect x="7.2" y="4.2" width="1.6" height="4.8" fill="#ffffff"/><rect x="7.2" y="10.2" width="1.6" height="1.6" fill="#ffffff"/></svg>`;
+    }
+    if (kind === "fail") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="fail"><circle cx="8" cy="8" r="7" fill="#b82e24"/><path d="M5.2 5.2l5.6 5.6M10.8 5.2l-5.6 5.6" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="square"/></svg>`;
+    }
+    if (kind === "unknown") {
+      return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="unknown"><circle cx="8" cy="8" r="7" fill="#6e6e6e"/><text x="8" y="11.5" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">?</text></svg>`;
+    }
+    return `<svg class="status-icon" viewBox="0 0 16 16" aria-label="info"><circle cx="8" cy="8" r="7" fill="#6e6e6e"/><rect x="7.2" y="4.2" width="1.6" height="1.6" fill="#ffffff"/><rect x="7.2" y="7" width="1.6" height="4.8" fill="#ffffff"/></svg>`;
+  }
+
+  function statusSpan(text, kind) {
+    const cls = kind === "ok" ? "st-ok" : kind === "warn" ? "st-warn" : kind === "fail" ? "st-fail" : "st-unknown";
+    return `<span class="st ${cls}">${esc(text)}</span>`;
+  }
+
+  function kvRows(rows) {
+    return rows.map(([k, v]) => `<tr><td class="k">${esc(k)}</td><td class="v">${v}</td></tr>`).join("");
+  }
+
+  // ---------- tooltip ----------
+  const tip = document.getElementById("tooltip");
+  function showTip(event, html) {
+    tip.innerHTML = html;
+    tip.classList.add("show");
+    const pad = 12;
+    let x = event.clientX + pad, y = event.clientY + pad;
+    const box = tip.getBoundingClientRect();
+    if (x + box.width > window.innerWidth - 8) x = event.clientX - box.width - pad;
+    if (y + box.height > window.innerHeight - 8) y = event.clientY - box.height - pad;
+    tip.style.left = Math.max(8, x) + "px";
+    tip.style.top = Math.max(8, y) + "px";
+  }
+  function hideTip() { tip.classList.remove("show"); }
+  document.addEventListener("mouseover", event => {
+    const node = event.target.closest("[data-tip]");
+    if (node) showTip(event, node.getAttribute("data-tip"));
+  });
+  document.addEventListener("mousemove", event => {
+    if (tip.classList.contains("show")) showTip(event, tip.innerHTML);
+  });
+  document.addEventListener("mouseout", event => {
+    if (event.target.closest("[data-tip]")) hideTip();
+  });
+
+  // ---------- derived metrics & sidebar ----------
+  const violations = Object.keys(M.partition_violations || {}).length;
+  const boundariesTotal = Object.values(M.boundaries || {}).reduce((a, v) => a + v, 0);
+  const projectedTotal = Object.entries(M.boundaries || {})
+    .filter(([k]) => k.startsWith("projected"))
+    .reduce((a, [, v]) => a + v, 0);
+  const projectedFrac = boundariesTotal ? projectedTotal / boundariesTotal : null;
+  const support3 = FAMILIES.filter(f => f.support.length >= Math.min(3, GENOMES.length)).length;
+  const singleGenome = FAMILIES.filter(f => f.support.length === 1).length;
+  const emptyCount = M.empty_spans?.count;
+
+  const MODULES = [
+    {
+      id: "basic-stats",
+      label: "Basic Statistics",
+      status: violations > 0 ? "fail" : (M.converged ? "pass" : "warn")
+    },
+    { id: "tracks", label: "Chromosome Tracks", status: "info" },
+    { id: "matrix", label: "Family Matrix", status: "info" },
+    { id: "alignment", label: "Family Alignment", status: "info" },
+    {
+      id: "coverage",
+      label: "Coverage Decomposition",
+      status: (M.per_genome && M.per_genome.length) ? "info" : "unknown"
+    },
+    { id: "gaps", label: "Low-Evidence Gaps", status: "info" },
+    {
+      id: "empty-spans",
+      label: "Empty Spans",
+      status: emptyCount == null ? "unknown" : (emptyCount === 0 ? "pass" : "warn")
+    },
+    {
+      id: "readiness",
+      label: "Phasing & Readiness",
+      status: !M.copy_slots && !M.hierarchical_blocks && !M.adjacency_export
+        ? "unknown"
+        : (((M.adjacency_export?.adjacency_conflicts_count || 0) + (M.adjacency_export?.unoriented_conflicts_count || 0)) > 0 ? "fail" : "pass")
+    },
+    {
+      id: "diagnostics",
+      label: "Demotion & Convergence",
+      status: M.converged ? "pass" : "warn"
+    },
+    { id: "loci", label: "Loci", status: "info" },
+    { id: "run-info", label: "Run Parameters", status: "info" }
+  ];
+
+  const navEl = document.getElementById("sidebar-nav");
+  navEl.innerHTML = MODULES.map((m, i) =>
+    `<a href="#${m.id}" data-target="${m.id}" class="${i === 0 ? "active" : ""}">${statusSvg(m.status)}<span>${esc(m.label)}</span></a>`
+  ).join("");
+  document.querySelectorAll(".mod-icon").forEach(el => {
+    const mod = MODULES.find(m => m.id === el.dataset.mod);
+    if (mod) el.innerHTML = statusSvg(mod.status);
+  });
+
+  function setActiveNav(id) {
+    navEl.querySelectorAll("a").forEach(a => {
+      a.classList.toggle("active", a.dataset.target === id);
+    });
+  }
+  navEl.addEventListener("click", event => {
+    const link = event.target.closest("a[data-target]");
+    if (link) setActiveNav(link.dataset.target);
+  });
+  let scrollRaf = 0;
+  function syncActiveNav() {
+    scrollRaf = 0;
+    const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 24;
+    if (atBottom) {
+      setActiveNav(MODULES[MODULES.length - 1].id);
+      return;
+    }
+    let current = MODULES[0].id;
+    for (const m of MODULES) {
+      const el = document.getElementById(m.id);
+      if (el && el.getBoundingClientRect().top <= 84) current = m.id;
+    }
+    setActiveNav(current);
+  }
+  window.addEventListener("scroll", () => {
+    if (!scrollRaf) scrollRaf = requestAnimationFrame(syncActiveNav);
+  }, { passive: true });
+
+  // ---------- state ----------
+  const state = {
+    selected: FAMILIES.length ? FAMILIES[0].id : null,
+    filteredFamilyIds: [],
+    genomes: new Set(GENOMES),
+    overlays: true,
+    labels: true,
+    search: "",
+    sort: "support",
+    gapFilter: "all"
+  };
+
+  // ---------- top bar & Basic Statistics ----------
+  const metaParts = [M.dataset || "panel", `K=${M.scale ?? "–"}`];
+  if (M.run_id) metaParts.push(M.run_id);
+  if (M.generated) metaParts.push(M.generated);
+  document.getElementById("top-meta").textContent = metaParts.join(" · ");
+
+  document.getElementById("stat-basic").textContent =
+    `${GENOMES.length} genomes · ${fmt(A.total_genes)} genes · ${fmt(M.families)} families`;
+
+  document.querySelector("#kv-core tbody").innerHTML = kvRows([
+    ["Dataset", esc(M.dataset || "–")],
+    ["Genomes", fmt(GENOMES.length)],
+    ["Total genes / placed anchors", `${fmt(A.total_genes)} / ${fmt(M.placed_genes)} (${pct(M.raw_anchor_coverage)})`],
+    ["Families / instances", `${fmt(M.families)} / ${fmt(M.instances)}`],
+    ["Median columns / span N50", `${fmt(M.median_columns)} / ${fmt(M.span_n50_genes)} genes`],
+    ["Median genes per column", M.median_genes_per_column == null ? "–" : Number(M.median_genes_per_column).toFixed(2)],
+    [`Support ≥${Math.min(3, GENOMES.length)} genomes`, `${fmt(support3)} (${pct(support3 / Math.max(1, M.families))})`],
+    ["Single-genome families", `${fmt(singleGenome)} (${pct(singleGenome / Math.max(1, M.families))})`],
+    ["Single-orientation families", pct(M.orientation_consistent_fraction)],
+    ["ColumnModel (≥12 / max)", M.column_model_summary ? `${fmt(M.column_model_summary.total_columns)} (${fmt(M.column_model_summary.snowball_ge12)} / ${fmt(M.column_model_summary.max_members)})` : "–"],
+    ["Copy status (single / phased / ambig)", M.copy_status_counts ? `${fmt((M.copy_status_counts.single || 0) + (M.copy_status_counts.single_copy || 0))} / ${fmt(M.copy_status_counts.phased || 0)} / ${fmt(M.copy_status_counts.ambiguous || 0)}` : `${fmt(M.copy_ambiguous_instances)} ambiguous`],
+    ["Demoted genes / stretches", `${fmt(M.demoted_genes)} (${pct(M.demoted_genes / Math.max(1, M.placed_genes))}) / ${fmt(M.overlay_summary?.stretches)}`],
+    ["Boundaries (projected)", `${fmt(boundariesTotal)} (${pct(projectedFrac)})`]
+  ]);
+
+  const ksState = M.ks_status || "unknown";
+  const ksKind = ksState === "computed" ? "ok" : (ksState === "unknown" ? "unknown" : "warn");
+  const aqc = M.assembly_qc || {};
+  const aqcStatus = aqc.status || "unknown";
+  const aqcFlagged = aqc.flagged_noisy_genomes || [];
+  const aqcText = aqcFlagged.length
+    ? `warn: ${aqcFlagged.length} noisy pseudo-chr (${aqcFlagged.map(shortGenome).join(", ")})`
+    : aqcStatus;
+  const aqcKind = aqcStatus === "ok" ? "ok" : (aqcStatus === "warn" ? "warn" : "unknown");
+  document.querySelector("#kv-qc tbody").innerHTML = kvRows([
+    ["Convergence", statusSpan(`${M.converged ? "converged" : "round_limit"} (${M.rounds ?? 0} rounds)`, M.converged ? "ok" : "warn")],
+    ["Partition violations", statusSpan(fmt(violations), violations === 0 ? "ok" : "fail")],
+    ["Assembly QC (mis-scaffolding)", statusSpan(aqcText, aqcKind)],
+    ["Plain solid span coverage", pct(M.plain_span_coverage ?? M.atom_span_coverage)],
+    ["Full-only (unknown) coverage", pct(M.full_only_span_coverage ?? 0)],
+    ["Partition span coverage", pct(M.atom_span_coverage)],
+    ["Full-evidence span (atom ∪ overlay)", pct(M.full_span_coverage)],
+    ["Anchored in instances", pct(M.anchored_in_instances_fraction)],
+    ["Plain intact / plain units", `${pct(M.plain_fraction)} · ${fmt(M.plain_channel?.units)} units`],
+    ["Empty spans (excluded from plain)", statusSpan(`${fmt(M.empty_spans?.count)} (${fmt(M.empty_spans?.genes)} genes)`, emptyCount === 0 ? "ok" : (emptyCount > 0 ? "warn" : "unknown"))],
+    ["Overlay coverage complete", statusSpan(String(M.overlay_summary?.complete === true), M.overlay_summary?.complete === true ? "ok" : "warn")],
+    ["Ks / CDS status", `${statusSpan(ksState, ksKind)} / ${esc(M.cds_status || "unknown")}`],
+    ["Tree / ploidy status", `${esc(M.tree_status || "unknown")} / ${esc(M.ploidy_status || "unknown")}`]
+  ]);
+
+  // ---------- tracks ----------
+  function ratio(order, max) {
+    return (order - 1) / Math.max(1, max - 1);
+  }
+  function trackTip(fam, inst) {
+    return `<b>${esc(fam.id)}</b><br>` +
+      `<span class="k">locus</span> ${esc(shortGenome(inst.genome))} · ${esc(inst.chromosome)}<br>` +
+      `<span class="k">span</span> ${fmt(inst.start)}–${fmt(inst.end)} (${fmt(inst.end - inst.start + 1)} genes)<br>` +
+      `<span class="k">cols</span> ${fmt(inst.n_columns)} / ${fmt(fam.n_columns)} · ` +
+      `<span class="k">orient</span> ${esc(inst.orientation)}<br>` +
+      `<span class="k">copy</span> #${inst.copy_index} (${esc(inst.copy_status)})${inst.copy_slot_id && inst.copy_slot_id !== "unknown" ? ` · <span class="k">slot</span> ${esc(inst.copy_slot_id)}` : ""} · ` +
+      `<span class="k">unit</span> ${esc(inst.unit_status)}`;
+  }
+  function overlayTip(counts) {
+    return counts.map(([ri, n]) => `<span class="k">${esc(REASONS[ri])}</span> ${fmt(n)}`).join("<br>");
+  }
+  function trackSvg(entries, maxOrder, bins) {
+    const W = 1000, H = 38, pad = 1;
+    const x = order => pad + ratio(order, maxOrder) * (W - 2 * pad);
+    let s = `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img">`;
+    s += `<rect x="0" y="3" width="${W}" height="18" fill="${PAL.trackBg}"/>`;
+    const selected = state.selected;
+    for (const entry of entries) {
+      if (entry[0] !== "a") continue;
+      const [, fi, ii, start, end] = entry;
+      const fam = FAMILIES[fi];
+      const inst = fam.instances[ii];
+      const left = x(start), right = x(end + 1);
+      const width = Math.max(1.2, right - left);
+      const isSel = fam.id === selected;
+      s += `<rect x="${left.toFixed(2)}" y="3" width="${width.toFixed(2)}" height="18" ` +
+        `fill="${familyColor(fam.id)}" opacity="${isSel ? 1 : 0.88}" ` +
+        `${isSel ? `stroke="${PAL.ink}" stroke-width="2"` : 'stroke="rgba(0,0,0,0.12)" stroke-width="0.5"'} ` +
+        `data-family="${esc(fam.id)}" data-tip="${esc(trackTip(fam, inst))}"/>`;
+    }
+    if (state.overlays && bins && bins.bins) {
+      const max = Math.max(1, ...bins.bins.map(([, counts]) => counts.reduce((a, [, n]) => a + n, 0)));
+      for (const [slot, counts] of bins.bins) {
+        const total = counts.reduce((a, [, n]) => a + n, 0);
+        let best = counts[0];
+        for (const item of counts) if (item[1] > best[1]) best = item;
+        const h = Math.max(1.2, 11 * Math.log1p(total) / Math.log1p(max));
+        const left = (slot / 100) * W;
+        s += `<rect x="${left.toFixed(2)}" y="${(35 - h).toFixed(2)}" width="${(W / 100 + 0.4).toFixed(2)}" ` +
+          `height="${h.toFixed(2)}" fill="${reasonColor(REASONS[best[0]])}" opacity="0.85" ` +
+          `data-tip="${esc(overlayTip(counts))}"/>`;
+      }
+    }
+    s += `<line x1="0" y1="21.5" x2="${W}" y2="21.5" stroke="${PAL.gap}" stroke-width="0.8"/>`;
+    s += `</svg>`;
+    return s;
+  }
+
+  document.getElementById("track-legend").innerHTML =
+    `<span class="item">${swatchSvg("#3a7ca5")}Instance (color = family)</span>` +
+    `<span class="item">${swatchSvg(PAL.trackBg, PAL.axis)}Uncovered interval</span>` +
+    `<span class="item">${swatchSvg("#c93b3b")}Overlay density (color = dominant reason)</span>` +
+    `<span class="item">${swatchSvg("#ffffff", PAL.ink)}Selected family</span>`;
+
+  function renderGenomeToggles() {
+    document.getElementById("genome-toggles").innerHTML = GENOMES.map(g =>
+      `<label style="margin-right:8px"><input type="checkbox" data-genome="${esc(g)}" checked> ${esc(shortGenome(g))}</label>`
+    ).join("");
+    document.querySelectorAll("#genome-toggles input").forEach(input => {
+      input.addEventListener("change", () => {
+        if (input.checked) state.genomes.add(input.dataset.genome);
+        else state.genomes.delete(input.dataset.genome);
+        renderTracks();
+      });
+    });
+  }
+
+  function renderTracks() {
+    const root = document.getElementById("track-root");
+    const chunks = [];
+    let shown = 0;
+    const allLoci = M.loci || [];
+    for (const genome of GENOMES) {
+      if (!state.genomes.has(genome)) continue;
+      const loci = allLoci.filter(l => l.genome === genome)
+        .sort((a, b) => a.chromosome.localeCompare(b.chromosome, undefined, { numeric: true }));
+      if (!loci.length) continue;
+      const atoms = loci.reduce((a, l) => a + l.atoms, 0);
+      const genes = loci.reduce((a, l) => a + l.genes, 0);
+      const hid = A.hidden_loci?.[genome] || 0;
+      chunks.push(`<div class="genome-block"><div class="genome-head"><h3>${esc(shortGenome(genome))}</h3>` +
+        `<span class="stat">${loci.length} loci · ${fmt(atoms)} blocks · ${fmt(genes)} genes` +
+        `${hid ? ` · ${fmt(hid)} empty hidden` : ""}</span></div>`);
+      for (const locus of loci) {
+        const t = A.tracks?.[genome]?.[locus.chromosome];
+        if (!t) continue;
+        const cover = locus.genes ? locus.atom_span_genes / locus.genes : 0;
+        chunks.push(`<div class="track-row">` +
+          `<div class="track-label" title="${esc(locus.chromosome)}">` +
+          `<span class="chr">${esc(shortChr(locus.chromosome))}</span>` +
+          (state.labels ? `<span class="meta">${fmt(locus.atoms)} blk · ${pct(cover)}</span>` : "") +
+          `</div><div class="track-svg">` +
+          trackSvg(t.entries, t.max_order, A.overlay_bins?.[`${genome}|${locus.chromosome}`]) +
+          `</div></div>`);
+        shown++;
+      }
+      chunks.push(`</div>`);
+    }
+    root.innerHTML = chunks.join("") || `<div class="empty-state">No genomes selected.</div>`;
+    const totalHidden = Object.values(A.hidden_loci || {}).reduce((a, v) => a + v, 0);
+    document.getElementById("track-hidden").textContent = `${shown} loci shown · ${fmt(totalHidden)} without blocks`;
+    document.getElementById("stat-tracks").textContent = `${shown} loci`;
+  }
+
+  document.getElementById("track-root").addEventListener("click", event => {
+    const rect = event.target.closest("rect[data-family]");
+    if (rect) selectFamily(rect.getAttribute("data-family"), true);
+  });
+
+  function updateTrackSelection() {
+    document.querySelectorAll("#track-root rect[data-family]").forEach(rect => {
+      const isSel = rect.getAttribute("data-family") === state.selected;
+      rect.setAttribute("opacity", isSel ? "1" : "0.88");
+      rect.setAttribute("stroke", isSel ? PAL.ink : "rgba(0,0,0,0.12)");
+      rect.setAttribute("stroke-width", isSel ? "2" : "0.5");
+    });
+  }
+
+  // ---------- family matrix ----------
+  function familyCell(fam, genome) {
+    const instances = fam.instances.filter(inst => inst.genome === genome);
+    if (!instances.length) return `<span class="absent">–</span>`;
+    return `<div class="chips">` + instances.map(inst => {
+      const color = chromColor(genome, inst.chromosome);
+      const label = `${shortChr(inst.chromosome)} ${inst.orientation}${inst.copy_index ? " c" + inst.copy_index : ""}`;
+      const complete = Math.max(0.04, inst.n_columns / Math.max(1, fam.n_columns));
+      return `<span class="chip-box">` +
+        `<span class="chip ${inst.unit_status !== "segment" ? "partial" : ""}" style="background:${color}" ` +
+        `data-tip="${esc(trackTip(fam, inst))}">${esc(label)}</span>` +
+        `<span class="mini"><i style="width:${(100 * Math.min(1, complete)).toFixed(1)}%"></i></span>` +
+        `</span>`;
+    }).join("") + `</div>`;
+  }
+
+  function sortedFamilies() {
+    const key = state.sort;
+    const copy = FAMILIES.slice();
+    copy.sort((a, b) => {
+      if (key === "support") return (b.support.length - a.support.length) || (b.n_columns - a.n_columns) || a.id.localeCompare(b.id);
+      if (key === "columns") return (b.n_columns - a.n_columns) || (b.support.length - a.support.length) || a.id.localeCompare(b.id);
+      if (key === "instances") return (a.n_instances - b.n_instances) || (b.support.length - a.support.length) || a.id.localeCompare(b.id);
+      if (key === "span") return (b.median_span - a.median_span) || (b.n_columns - a.n_columns) || a.id.localeCompare(b.id);
+      return a.id.localeCompare(b.id);
+    });
+    return copy;
+  }
+
+  function renderMatrix() {
+    const query = state.search.trim().toLowerCase();
+    const list = sortedFamilies().filter(f => {
+      if (!query) return true;
+      return f.id.toLowerCase().includes(query) ||
+        (f.short || "").toLowerCase().includes(query) ||
+        f.support.some(g => g.toLowerCase().includes(query)) ||
+        f.instances.some(i => i.chromosome.toLowerCase().includes(query));
+    });
+    state.filteredFamilyIds = list.map(f => f.id);
+    document.getElementById("family-count").textContent = `${fmt(list.length)} / ${fmt(FAMILIES.length)}`;
+    document.getElementById("stat-matrix").textContent = `${fmt(FAMILIES.length)} families · ${fmt(M.instances)} instances`;
+
+    const cols = 6 + GENOMES.length;
+    document.querySelector("#family-table thead tr").innerHTML =
+      `<th class="num">#</th><th>Family</th><th class="num">Cols</th>` +
+      `<th class="num">Support</th><th class="num">Inst</th>` +
+      `<th class="num">Med span</th>` +
+      GENOMES.map(g => `<th title="${esc(g)}">${esc(shortGenome(g))}</th>`).join("");
+
+    const tbody = document.querySelector("#family-table tbody");
+    if (!list.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="${cols}">No matching families.</td></tr>`;
+      return;
+    }
+    tbody.innerHTML = list.map((f, index) => {
+      const sel = f.id === state.selected;
+      return `<tr data-family="${esc(f.id)}" class="clickable${sel ? " selected" : ""}">` +
+        `<td class="num">${index + 1}</td>` +
+        `<td><span class="family-id">${esc(f.id)}</span></td>` +
+        `<td class="num">${fmt(f.n_columns)}</td>` +
+        `<td class="num">${f.support.length}/${GENOMES.length}</td>` +
+        `<td class="num">${fmt(f.n_instances)}</td>` +
+        `<td class="num">${fmt(Math.round(f.median_span))}</td>` +
+        GENOMES.map(g => `<td>${familyCell(f, g)}</td>`).join("") +
+        `</tr>`;
+    }).join("");
+  }
+
+  document.querySelector("#family-table tbody").addEventListener("click", event => {
+    const row = event.target.closest("tr[data-family]");
+    if (row) selectFamily(row.dataset.family, true);
+  });
+
+  function updateMatrixSelection() {
+    document.querySelectorAll("#family-table tbody tr[data-family]").forEach(row => {
+      row.classList.toggle("selected", row.dataset.family === state.selected);
+    });
+  }
+
+  // ---------- family alignment ----------
+  function detailSvg(fam) {
+    const N = fam.n_columns;
+    if (!N) return `<div class="empty-state">Empty family (0 canonical columns).</div>`;
+    const width = 1080, left = 290, right = 24, top = 16, rowH = 17, bottom = 38;
+    const plotW = width - left - right;
+    const rows = [];
+    const notes = [];
+    for (const genome of GENOMES) {
+      const instances = fam.instances.filter(inst => inst.genome === genome);
+      instances.slice(0, 8).forEach((inst, lane) => rows.push({ genome, inst, lane }));
+      if (instances.length > 8) notes.push(`${shortGenome(genome)}: +${instances.length - 8} more instances`);
+    }
+    const coverageH = 22;
+    const extraH = notes.length ? 16 : 0;
+    const height = top + coverageH + rows.length * rowH + bottom + extraH;
+    const x = pos => left + (N <= 1 ? 0 : (pos / (N - 1)) * plotW);
+    const axisY = height - bottom - extraH + 4;
+
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (let t = 0; t <= 4; t++) {
+      const v = Math.round(t * (N - 1) / 4);
+      const gx = x(v);
+      s += `<line x1="${gx.toFixed(1)}" y1="${top}" x2="${gx.toFixed(1)}" y2="${axisY}" stroke="${PAL.grid}" stroke-width="1"/>`;
+      s += `<text x="${gx.toFixed(1)}" y="${axisY + 13}" text-anchor="middle" font-size="9.5" font-family="var(--mono)" fill="${PAL.ink3}">${fmt(v)}</text>`;
+    }
+    s += `<text x="${(left + plotW / 2).toFixed(1)}" y="${axisY + 27}" text-anchor="middle" font-size="9.5" fill="${PAL.ink2}">Canonical column index</text>`;
+
+    // Genome coverage track
+    const genomePositions = new Map();
+    for (const genome of GENOMES) {
+      const set = new Set();
+      for (const inst of fam.instances) if (inst.genome === genome) for (const p of inst.positions) set.add(p);
+      genomePositions.set(genome, set);
+    }
+    const bins = Math.min(N, 420);
+    const covBase = top + coverageH;
+    for (let b = 0; b < bins; b++) {
+      const lo = Math.floor(b * N / bins), hi = Math.max(lo + 1, Math.floor((b + 1) * N / bins));
+      let total = 0;
+      for (let p = lo; p < hi; p++) {
+        let c = 0;
+        for (const genome of GENOMES) if (genomePositions.get(genome).has(p)) c++;
+        total += c;
+      }
+      const frac = total / ((hi - lo) * Math.max(1, GENOMES.length));
+      const h = frac * (coverageH - 3);
+      const bx = left + (b / bins) * plotW;
+      s += `<rect x="${bx.toFixed(2)}" y="${(covBase - h).toFixed(2)}" width="${(plotW / bins + 0.3).toFixed(2)}" height="${h.toFixed(2)}" fill="${PAL.accentLight}"/>`;
+    }
+    s += `<text x="${left - 8}" y="${covBase - 7}" text-anchor="end" font-size="9.5" fill="${PAL.ink2}">Genome coverage</text>`;
+    s += `<line x1="${left}" y1="${covBase}" x2="${left + plotW}" y2="${covBase}" stroke="${PAL.axis}" stroke-width="1"/>`;
+
+    // Instance lanes
+    rows.forEach((row, index) => {
+      const y = covBase + 13 + index * rowH;
+      const inst = row.inst;
+      const color = chromColor(row.genome, inst.chromosome);
+      if (index % 2) {
+        s += `<rect x="0" y="${y - rowH + 4}" width="${width}" height="${rowH}" fill="#f7f7f7"/>`;
+      }
+      s += `<text x="6" y="${y}" font-size="10" fill="${PAL.ink2}">${esc(shortGenome(row.genome))}</text>`;
+      s += `<text x="${left - 8}" y="${y}" text-anchor="end" font-size="9.5" font-family="var(--mono)" fill="${PAL.ink}">` +
+        `${esc(shortChr(inst.chromosome))} ${esc(inst.orientation)}${inst.copy_index ? " c" + inst.copy_index : ""}</text>`;
+      s += `<g data-tip="${esc(trackTip(fam, inst))}">`;
+      const positions = inst.positions || [];
+      if (positions.length) {
+        for (let i = 0; i < positions.length; i++) {
+          let j = i;
+          while (j + 1 < positions.length && positions[j + 1] === positions[j] + 1) j++;
+          const x0 = x(positions[i]), x1 = x(positions[j]);
+          s += `<line x1="${x0.toFixed(2)}" y1="${y - 3}" x2="${Math.max(x0 + 1, x1).toFixed(2)}" y2="${y - 3}" stroke="${color}" stroke-width="4.2"/>`;
+          i = j;
+        }
+        const first = positions[0], last = positions[positions.length - 1];
+        const arrowAt = inst.orientation === "-" ? x(first) : x(last);
+        const dir = inst.orientation === "-" ? -1 : 1;
+        s += `<polygon points="${(arrowAt + dir * 3.2).toFixed(2)},${y - 3} ${(arrowAt - dir * 3).toFixed(2)},${y - 6.4} ${(arrowAt - dir * 3).toFixed(2)},${y + 0.4}" fill="${color}"/>`;
+      }
+      s += `</g>`;
+    });
+
+    if (notes.length) {
+      s += `<text x="${left}" y="${height - 4}" font-size="9.5" fill="${PAL.ink3}">${esc(notes.join(" · "))}</text>`;
+    }
+    s += `</svg>`;
+    return s;
+  }
+
+  function renderDetail() {
+    const root = document.getElementById("detail-root");
+    const statEl = document.getElementById("stat-alignment");
+    if (!state.selected || !FAMILY_BY_ID.has(state.selected)) {
+      statEl.textContent = "none selected";
+      root.innerHTML = `<div class="empty-state">Select a block in Chromosome Tracks or a row in Family Matrix.</div>`;
+      return;
+    }
+    const fam = FAMILY_BY_ID.get(state.selected);
+    const list = state.filteredFamilyIds;
+    const idx = list.indexOf(fam.id);
+    const support = `${fam.support.length}/${GENOMES.length}`;
+    const copies = Object.entries(fam.copies_per_genome || {})
+      .map(([g, n]) => `${shortGenome(g)}×${n}`).join(" · ");
+
+    statEl.textContent = `${fam.id} · ${support} genomes · ${fmt(fam.n_columns)} cols`;
+    root.innerHTML =
+      `<div class="sel-bar">` +
+      swatchSvg(familyColor(fam.id), PAL.ink) +
+      `<span class="family-id"><b>${esc(fam.id)}</b></span>` +
+      `<span class="stat">${support} genomes · ${fam.n_instances} inst · ${fmt(fam.n_columns)} cols · med ${fam.median_columns} cols / ${fmt(Math.round(fam.median_span))} genes · ${esc(copies)}</span>` +
+      `<span class="actions">` +
+      `<button type="button" id="prev-family" ${idx <= 0 ? "disabled" : ""}>Prev</button>` +
+      `<button type="button" id="next-family" ${idx >= list.length - 1 ? "disabled" : ""}>Next</button>` +
+      `<button type="button" id="clear-family">Clear</button>` +
+      `</span>` +
+      `</div>` +
+      `<div class="detail-svg">${detailSvg(fam)}</div>`;
+
+    document.getElementById("prev-family").addEventListener("click", () => {
+      if (idx > 0) selectFamily(list[idx - 1], false);
+    });
+    document.getElementById("next-family").addEventListener("click", () => {
+      if (idx < list.length - 1) selectFamily(list[idx + 1], false);
+    });
+    document.getElementById("clear-family").addEventListener("click", () => selectFamily(null, false));
+  }
+
+  function selectFamily(id, scroll) {
+    state.selected = id;
+    updateTrackSelection();
+    updateMatrixSelection();
+    renderDetail();
+    if (scroll) document.getElementById("alignment").scrollIntoView({ block: "start" });
+  }
+
+  // ---------- charts ----------
+  function chartFrame(width, height, m) {
+    const left = m.left ?? 46, right = m.right ?? 12, top = m.top ?? 12, bottom = m.bottom ?? 34;
+    return { width, height, left, right, top, bottom, plotW: width - left - right, plotH: height - top - bottom };
+  }
+
+  function barChart(el, items, opts = {}) {
+    if (!items || !items.length) {
+      el.innerHTML = `<div class="empty-state">No data.</div>`;
+      return;
+    }
+    const width = opts.width || 520, height = opts.height || 185;
+    const f = chartFrame(width, height, { left: 46, right: 12, top: 14, bottom: 38 });
+    const max = Math.max(1, ...items.map(d => d.count));
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (let t = 0; t <= 4; t++) {
+      const y = f.top + f.plotH - (t / 4) * f.plotH;
+      s += `<line x1="${f.left}" y1="${y}" x2="${f.left + f.plotW}" y2="${y}" stroke="${PAL.grid}"/>`;
+      s += `<text x="${f.left - 6}" y="${y + 3}" text-anchor="end" font-size="9" font-family="var(--mono)" fill="${PAL.ink3}">${fmt(Math.round(max * t / 4))}</text>`;
+    }
+    const bw = f.plotW / items.length;
+    items.forEach((d, i) => {
+      const h = (d.count / max) * (f.plotH - 2);
+      const x = f.left + i * bw + bw * 0.16;
+      const y = f.top + f.plotH - h;
+      s += `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${(bw * 0.68).toFixed(2)}" height="${h.toFixed(2)}" ` +
+        `fill="${opts.fill || PAL.accent}" data-tip="${esc(d.label)}: ${fmt(d.count)}"/>`;
+      if (d.count && bw > 22) {
+        s += `<text x="${(x + bw * 0.34).toFixed(2)}" y="${(y - 3).toFixed(2)}" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="${PAL.ink2}">${fmt(d.count)}</text>`;
+      }
+      if (items.length <= 12 || i % 2 === 0) {
+        const lx = (f.left + i * bw + bw / 2).toFixed(2);
+        const ly = height - 18;
+        s += `<text x="${lx}" y="${ly}" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="${PAL.ink2}" transform="rotate(-24 ${lx} ${ly})">${esc(d.label)}</text>`;
+      }
+    });
+    s += `<line x1="${f.left}" y1="${f.top + f.plotH}" x2="${f.left + f.plotW}" y2="${f.top + f.plotH}" stroke="${PAL.axis}"/>`;
+    s += `</svg>`;
+    el.innerHTML = s;
+  }
+
+  function hBarChart(el, items) {
+    if (!items || !items.length) {
+      el.innerHTML = `<div class="empty-state">No demotions.</div>`;
+      return;
+    }
+    const width = 540, rowH = 22, labelW = 152, rightPad = 122;
+    const height = Math.max(56, items.length * rowH + 12);
+    const max = Math.max(1, ...items.map(d => d.value));
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    items.forEach((d, i) => {
+      const y = 6 + i * rowH;
+      const w = (d.value / max) * (width - labelW - rightPad);
+      s += `<text x="0" y="${y + 13}" font-size="9.5" font-family="var(--mono)" fill="${PAL.ink}">${esc(d.label)}</text>`;
+      s += `<rect x="${labelW}" y="${y + 3}" width="${Math.max(1, w).toFixed(2)}" height="12" fill="${d.fill || PAL.accent}" data-tip="${esc(d.label)}: ${fmt(d.value)} genes (${esc(d.note || "")})"/>`;
+      s += `<text x="${(labelW + w + 6).toFixed(1)}" y="${y + 13}" font-size="9" font-family="var(--mono)" fill="${PAL.ink2}">${fmt(d.value)}${d.note ? ` (${esc(d.note)})` : ""}</text>`;
+    });
+    s += `</svg>`;
+    el.innerHTML = s;
+  }
+
+  function stackedRounds(el) {
+    const rounds = M.rounds_audit || [];
+    if (!rounds.length) {
+      el.innerHTML = `<div class="empty-state">No rounds recorded.</div>`;
+      return;
+    }
+    const width = 540, height = 185;
+    const f = chartFrame(width, height, { left: 46, right: 12, top: 12, bottom: 26 });
+    const totals = rounds.map(r => Object.values(r.demoted || {}).reduce((a, v) => a + v, 0));
+    const max = Math.max(1, ...totals);
+    const bw = f.plotW / rounds.length;
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (let t = 0; t <= 4; t++) {
+      const y = f.top + f.plotH - (t / 4) * f.plotH;
+      s += `<line x1="${f.left}" y1="${y}" x2="${f.left + f.plotW}" y2="${y}" stroke="${PAL.grid}"/>`;
+      s += `<text x="${f.left - 6}" y="${y + 3}" text-anchor="end" font-size="9" font-family="var(--mono)" fill="${PAL.ink3}">${fmt(Math.round(max * t / 4))}</text>`;
+    }
+    rounds.forEach((round, i) => {
+      let y = f.top + f.plotH;
+      const x = f.left + i * bw + bw * 0.12;
+      for (const reason of REASONS) {
+        const value = round.demoted?.[reason] || 0;
+        if (!value) continue;
+        const h = (value / max) * f.plotH;
+        y -= h;
+        s += `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${(bw * 0.76).toFixed(2)}" height="${h.toFixed(2)}" ` +
+          `fill="${reasonColor(reason)}" data-tip="round ${round.round} · ${esc(reason)}: ${fmt(value)}"/>`;
+      }
+      if (rounds.length <= 20 || i % Math.ceil(rounds.length / 15) === 0) {
+        s += `<text x="${(f.left + i * bw + bw / 2).toFixed(2)}" y="${height - 8}" text-anchor="middle" font-size="8.5" font-family="var(--mono)" fill="${PAL.ink3}">${round.round}</text>`;
+      }
+    });
+    s += `<line x1="${f.left}" y1="${f.top + f.plotH}" x2="${f.left + f.plotW}" y2="${f.top + f.plotH}" stroke="${PAL.axis}"/>`;
+    s += `</svg>`;
+    s += `<div class="legend" style="margin:6px 0 0">` + REASONS.map(r =>
+      `<span class="item">${swatchSvg(reasonColor(r))}${esc(r)}</span>`
+    ).join("") + `</div>`;
+    el.innerHTML = s;
+  }
+
+  function lineChart(el, rounds) {
+    if (!rounds || !rounds.length) {
+      el.innerHTML = `<div class="empty-state">No convergence rounds.</div>`;
+      return;
+    }
+    const width = 540, height = 185;
+    const f = chartFrame(width, height, { left: 48, right: 48, top: 14, bottom: 26 });
+    const cuts = rounds.map(r => r.cut_pairs);
+    const runs = rounds.map(r => r.runs);
+    const maxCuts = Math.max(1, ...cuts), maxRuns = Math.max(1, ...runs);
+    const x = i => f.left + (rounds.length <= 1 ? 0 : (i / (rounds.length - 1)) * f.plotW);
+    const yCuts = v => f.top + f.plotH - (v / maxCuts) * f.plotH;
+    const yRuns = v => f.top + f.plotH - (v / maxRuns) * f.plotH;
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (let t = 0; t <= 4; t++) {
+      const y = f.top + f.plotH - (t / 4) * f.plotH;
+      s += `<line x1="${f.left}" y1="${y}" x2="${f.left + f.plotW}" y2="${y}" stroke="${PAL.grid}"/>`;
+      s += `<text x="${f.left - 6}" y="${y + 3}" text-anchor="end" font-size="8.5" font-family="var(--mono)" fill="${PAL.accent}">${fmt(Math.round(maxCuts * t / 4))}</text>`;
+      s += `<text x="${f.left + f.plotW + 6}" y="${y + 3}" font-size="8.5" font-family="var(--mono)" fill="${PAL.warn}">${fmt(Math.round(maxRuns * t / 4))}</text>`;
+    }
+    const path = (vals, yf) => vals.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(2)},${yf(v).toFixed(2)}`).join(" ");
+    s += `<path d="${path(cuts, yCuts)}" fill="none" stroke="${PAL.accent}" stroke-width="1.8"/>`;
+    s += `<path d="${path(runs, yRuns)}" fill="none" stroke="${PAL.warn}" stroke-width="1.4" stroke-dasharray="4 3"/>`;
+    rounds.forEach((r, i) => {
+      s += `<circle cx="${x(i).toFixed(2)}" cy="${yCuts(r.cut_pairs).toFixed(2)}" r="2" fill="${PAL.accent}" ` +
+        `data-tip="round ${r.round}: ${fmt(r.cut_pairs)} cut pairs, ${fmt(r.runs)} runs"/>`;
+    });
+    s += `<text x="${f.left}" y="${height - 6}" font-size="8.5" font-family="var(--mono)" fill="${PAL.accent}">— cut pairs</text>`;
+    s += `<text x="${f.left + 92}" y="${height - 6}" font-size="8.5" font-family="var(--mono)" fill="${PAL.warn}">--- runs</text>`;
+    s += `<line x1="${f.left}" y1="${f.top + f.plotH}" x2="${f.left + f.plotW}" y2="${f.top + f.plotH}" stroke="${PAL.axis}"/>`;
+    s += `</svg>`;
+    el.innerHTML = s;
+  }
+
+  function boundaryChart(el) {
+    const b = M.boundaries || {};
+    const order = [
+      ["observed_uncontested", "observed · uncontested", PAL.accent],
+      ["observed_contested", "observed · contested", PAL.warn],
+      ["projected_uncontested", "projected · uncontested", PAL.accentPale]
+    ];
+    const total = Object.values(b).reduce((a, v) => a + v, 0);
+    if (!total) {
+      el.innerHTML = `<div class="empty-state">No boundaries.</div>`;
+      return;
+    }
+    const width = 540, height = 42;
+    let x = 0;
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (const [key, label, fill] of order) {
+      const value = b[key] || 0;
+      const w = (value / total) * (width - 2);
+      s += `<rect x="${(1 + x).toFixed(2)}" y="10" width="${Math.max(0, w).toFixed(2)}" height="20" fill="${fill}" ` +
+        `data-tip="${esc(label)}: ${fmt(value)} (${pct(value / total)})"/>`;
+      x += w;
+    }
+    s += `</svg>`;
+    el.innerHTML = s;
+    document.getElementById("boundary-foot").innerHTML = order.map(([key, label, fill]) =>
+      `<span class="item" style="display:inline-flex;align-items:center;gap:5px">${swatchSvg(fill)}${esc(label)} <b class="mono">${fmt(b[key] || 0)}</b> <span class="muted mono">(${pct((b[key] || 0) / total)})</span></span>`
+    ).join("");
+  }
+
+  function coverageChart(el) {
+    const rows = M.per_genome || [];
+    if (!rows.length) {
+      el.innerHTML = `<div class="empty-state">No per-genome coverage data.</div>`;
+      return;
+    }
+    const width = 1040, labelW = 165, rightW = 240, rowH = 30, top = 12, bottom = 36;
+    const barW = width - labelW - rightW;
+    const height = top + rows.length * rowH + bottom;
+    const axisY = top + rows.length * rowH + 2;
+    let s = `<svg viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">`;
+    for (let t = 0; t <= 4; t++) {
+      const gx = labelW + (t / 4) * barW;
+      s += `<line x1="${gx}" y1="${top - 4}" x2="${gx}" y2="${axisY}" stroke="${PAL.grid}"/>`;
+      s += `<text x="${gx}" y="${axisY + 13}" text-anchor="middle" font-size="9" font-family="var(--mono)" fill="${PAL.ink3}">${t * 25}%</text>`;
+    }
+    s += `<text x="${(labelW + barW / 2).toFixed(1)}" y="${axisY + 27}" text-anchor="middle" font-size="9.5" fill="${PAL.ink2}">Gene-order fraction</text>`;
+
+    rows.forEach((row, i) => {
+      const y = top + i * rowH;
+      const part = row.span_fraction ?? 0;
+      const plainPart = row.plain_span_fraction ?? part;
+      const fullOnlyPart = row.full_only_span_fraction ?? Math.max(0, part - plainPart);
+      const dem = row.gap_demoted_fraction ?? 0;
+      const no = row.gap_no_anchor_fraction ?? Math.max(0, 1 - part - dem);
+      const full = row.full_span_fraction ?? part;
+      const x0 = labelW, y0 = y + 6, h = 16;
+
+      s += `<text x="0" y="${y0 + 12}" font-size="10.5" fill="${PAL.ink}">${esc(shortGenome(row.genome))}</text>`;
+      s += `<rect x="${x0}" y="${y0}" width="${barW}" height="${h}" fill="${PAL.trackBg}"/>`;
+      let cursor = x0;
+      const seg = (fraction, fill, tipText) => {
+        const w = Math.max(0, fraction) * barW;
+        if (w <= 0) return;
+        s += `<rect x="${cursor.toFixed(2)}" y="${y0}" width="${w.toFixed(2)}" height="${h}" fill="${fill}" data-tip="${esc(tipText)}"/>`;
+        cursor += w;
+      };
+      seg(plainPart, PAL.accent, `${row.genome}: plain solid span ${fmt(row.plain_span_genes ?? row.span_genes)} (${pct(plainPart)})`);
+      seg(fullOnlyPart, PAL.accentLight, `${row.genome}: full-only (unknown) ${fmt(row.full_only_span_genes ?? 0)} (${pct(fullOnlyPart)})`);
+      seg(dem, PAL.warn, `${row.genome}: gap demoted anchor ${fmt(row.gap_demoted)} (${pct(dem)})`);
+      seg(no, PAL.gap, `${row.genome}: gap no raw anchor ${fmt(row.gap_no_anchor)} (${pct(no)})`);
+
+      const fx = x0 + Math.min(1, full) * barW;
+      s += `<line x1="${fx.toFixed(2)}" y1="${y0 - 3}" x2="${fx.toFixed(2)}" y2="${y0 + h + 3}" stroke="${PAL.ink}" stroke-width="2" data-tip="full-evidence upper bound: ${pct(full)}"/>`;
+      s += `<text x="${x0 + barW + 10}" y="${y0 + 11}" font-size="9.5" font-family="var(--mono)" fill="${PAL.ink}">plain ${pct(plainPart)} · full ${pct(part)}</text>`;
+      s += `<text x="${x0 + barW + 10}" y="${y0 + 22}" font-size="9" font-family="var(--mono)" fill="${PAL.ink3}">${fmt(row.genes_total)} g · upper ${pct(full)}</text>`;
+    });
+    s += `</svg>`;
+    el.innerHTML = s;
+    document.getElementById("coverage-legend").innerHTML =
+      `<span class="item">${swatchSvg(PAL.accent)}Plain solid span</span>` +
+      `<span class="item">${swatchSvg(PAL.accentLight)}Full-only (unknown)</span>` +
+      `<span class="item">${swatchSvg(PAL.warn)}Gap: demoted anchor</span>` +
+      `<span class="item">${swatchSvg(PAL.gap, PAL.axis)}Gap: no raw anchor</span>` +
+      `<span class="item">${swatchSvg(PAL.ink)}Full-evidence upper (atom ∪ overlay)</span>`;
+    document.getElementById("stat-coverage").textContent =
+      `plain ${pct(M.plain_span_coverage ?? M.atom_span_coverage)} · partition ${pct(M.atom_span_coverage)} · upper ${pct(M.full_span_coverage)}`;
+  }
+
+  // ---------- tables ----------
+  function renderGenomeTable() {
+    const tbody = document.querySelector("#genome-table tbody");
+    const rows = M.per_genome || [];
+    if (!rows.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="10">No per-genome coverage data.</td></tr>`;
+      return;
+    }
+    const cell = (val, frac) => `<td class="num">${fmt(val)}<span class="subnum">${pct(frac)}</span></td>`;
+    tbody.innerHTML = rows.map(row =>
+      `<tr><td class="nowrap">${esc(shortGenome(row.genome))}</td>` +
+      `<td class="num">${fmt(row.genes_total)}</td>` +
+      cell(row.placed, row.placed_fraction) +
+      cell(row.retained, row.retained_fraction) +
+      cell(row.plain_span_genes ?? row.span_genes, row.plain_span_fraction ?? row.span_fraction) +
+      cell(row.full_only_span_genes ?? 0, row.full_only_span_fraction ?? 0) +
+      cell(row.span_genes, row.span_fraction) +
+      cell(row.full_span_genes, row.full_span_fraction) +
+      cell(row.gap_no_anchor, row.gap_no_anchor_fraction) +
+      cell(row.gap_demoted, row.gap_demoted_fraction) +
+      `</tr>`
+    ).join("");
+  }
+
+  function renderAnchorSupport() {
+    const head = document.getElementById("support-head");
+    head.innerHTML = `<th>Genome</th><th class="num">Raw anchors</th>` +
+      GENOMES.map((_, i) => `<th class="num">${i + 1} genome${i ? "s" : ""}</th>`).join("") +
+      `<th class="num">Multi-copy</th><th class="num">Max copy</th>`;
+    const tbody = document.querySelector("#support-table tbody");
+    const rows = M.per_genome || [];
+    if (!rows.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="${4 + GENOMES.length}">No anchor support data.</td></tr>`;
+      return;
+    }
+    tbody.innerHTML = rows.map(row => {
+      const sup = row.anchor_support || {};
+      const fr = row.anchor_support_fractions || {};
+      const cells = GENOMES.map((_, i) => {
+        const k = String(i + 1);
+        return `<td class="num">${fmt(sup[k] || 0)} <span class="muted">${pct(fr[k])}</span></td>`;
+      }).join("");
+      return `<tr><td>${esc(shortGenome(row.genome))}</td>` +
+        `<td class="num">${fmt(row.placed)}</td>${cells}` +
+        `<td class="num">${fmt(row.multi_member)} <span class="muted">${pct(row.multi_member_fraction)}</span></td>` +
+        `<td class="num">${fmt(row.max_multiplicity)}</td></tr>`;
+    }).join("");
+  }
+
+  function renderGaps() {
+    const tbody = document.querySelector("#gap-table tbody");
+    const all = M.low_evidence_gaps || [];
+    const filtered = all.filter(row => state.gapFilter === "all" || row.status === state.gapFilter);
+    const rows = filtered.slice(0, 80);
+    const labels = { no_raw_anchor: "no_raw_anchor", mixed: "mixed", demoted_only: "demoted_only" };
+
+    document.getElementById("stat-gaps").textContent =
+      `${fmt(M.low_evidence_gap_count)} gaps · ${fmt(M.low_evidence_genes)} no-anchor genes`;
+    document.getElementById("gap-count").textContent =
+      `showing ${rows.length} / ${fmt(filtered.length)} (of ${fmt(all.length)} embedded)`;
+
+    if (!rows.length) {
+      let emptyMsg = "No gaps matching filter.";
+      if (state.gapFilter === "no_raw_anchor" && (M.pure_no_anchor_gap_count || 0) > 0) {
+        emptyMsg = `None in the ${fmt(all.length)} embedded top gaps (${fmt(M.pure_no_anchor_gap_count)} pure no_raw_anchor in .coverage_gaps.tsv).`;
+      } else if (state.gapFilter === "demoted_only" && all.length) {
+        emptyMsg = `None in the ${fmt(all.length)} embedded top gaps (see .coverage_gaps.tsv for full list).`;
+      }
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="9">${esc(emptyMsg)}</td></tr>`;
+    } else {
+      tbody.innerHTML = rows.map(row => {
+        const stKind = row.status === "no_raw_anchor" ? "unknown" : "warn";
+        return `<tr><td class="nowrap">${esc(shortGenome(row.genome))}</td>` +
+          `<td class="mono nowrap" title="${esc(row.chromosome)}">${esc(shortChr(row.chromosome))}</td>` +
+          `<td class="mono nowrap">${fmt(row.start_order)}–${fmt(row.end_order)}</td>` +
+          `<td class="num">${fmt(row.genes)}</td>` +
+          `<td class="num">${fmt(row.demoted_anchors)}</td>` +
+          `<td class="num">${fmt(row.no_anchor_genes)}</td>` +
+          `<td class="num">${row.physical_mb == null ? "–" : row.physical_mb.toFixed(3)}</td>` +
+          `<td class="num">${row.genes_per_mb == null ? "–" : row.genes_per_mb.toFixed(1)}</td>` +
+          `<td>${statusSpan(labels[row.status] || row.status, stKind)}</td></tr>`;
+      }).join("");
+    }
+    document.getElementById("gap-foot").textContent =
+      `pure no_raw_anchor: ${fmt(M.pure_no_anchor_gap_count)} (${fmt(M.pure_no_anchor_genes)} genes) · ` +
+      `mixed: ${fmt(M.mixed_gap_count)} (${fmt(M.mixed_no_anchor_genes)} no-anchor genes) · full list in .coverage_gaps.tsv`;
+  }
+
+  function renderEmptySpans() {
+    const e = M.empty_spans || {};
+    const plain = M.plain_channel || {};
+    const full = M.full_channel || {};
+    const unknown = (plain.excluded_units_marked_unknown || {}).unknown || 0;
+    const byGenome = Object.entries(e.by_genome || {})
+      .map(([g, n]) => `${shortGenome(g)} ${fmt(n)}`).join(" · ");
+
+    document.getElementById("stat-empty").textContent =
+      `${fmt(e.count)} spans · ${fmt(e.genes)} genes excluded`;
+
+    document.querySelector("#kv-empty tbody").innerHTML = kvRows([
+      ["Empty spans", fmt(e.count)],
+      ["Excluded genes (plain)", fmt(e.genes)],
+      ["Unknown instances", fmt(e.unknown_instances)],
+      ["Max empty / max no-anchor / allowed", `${fmt(e.max_empty_genes)} / ${fmt(e.max_no_anchor_gap ?? e.max_empty_genes)} / ${fmt(e.allowed_max)}`],
+      ["Plain subspans / subscale flanks", `${fmt(e.plain_subspans || 0)} / ${fmt(e.subscale_flanks || 0)}`],
+      ["Policy", esc(e.policy || "–")]
+    ]);
+    document.querySelector("#kv-channels tbody").innerHTML = kvRows([
+      ["Plain units", `${fmt(plain.units)} (${fmt(unknown)} excluded as unknown)`],
+      ["Full units", `${fmt(full.units)} (${fmt((full.unit_statuses || {}).unknown || 0)} unknown)`],
+      ["Channel relation", plain.complete === false ? "plain ⊂ full" : (plain.complete === true ? "plain = full" : "–")],
+      ["Full channel complete", statusSpan(String(full.complete === true), full.complete === true ? "ok" : "warn")],
+      ["By genome", esc(byGenome || "–")]
+    ]);
+
+    const rows = e.top || [];
+    const tbody = document.querySelector("#empty-table tbody");
+    if (!rows.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="7">No empty spans recorded.</td></tr>`;
+    } else {
+      tbody.innerHTML = rows.map(row =>
+        `<tr><td>${esc(shortGenome(row.genome))}</td>` +
+        `<td class="mono" title="${esc(row.chromosome)}">${esc(shortChr(row.chromosome))}</td>` +
+        `<td class="mono">${fmt(row.start_order)}–${fmt(row.end_order)}</td>` +
+        `<td class="num">${fmt(row.empty_genes)}</td>` +
+        `<td class="num">${fmt(row.allowed_empty_genes)}</td>` +
+        `<td class="num">${fmt(row.continuations)}</td>` +
+        `<td>${statusSpan(row.reason, "warn")}</td></tr>`
+      ).join("");
+    }
+    document.getElementById("empty-foot").textContent =
+      rows.length ? `top ${rows.length} by empty_genes · full list in empty_spans.tsv` : "";
+  }
+
+  function renderReadiness() {
+    const cs = M.copy_status_counts || {};
+    const slots = M.copy_slots;
+    const micro = M.overlay_micro_events;
+    const ref = M.boundary_refinement;
+    const hier = M.hierarchical_blocks;
+    const adj = M.adjacency_export;
+
+    const statParts = [];
+    if (slots) statParts.push(`${fmt(slots.n_slots)} copy slots`);
+    if (adj) statParts.push(`${fmt(adj.segments_count)} plain segments · ${fmt(adj.adjacencies_count)} adj · ${fmt(adj.adjacency_conflicts_count || 0)} conflicts`);
+    document.getElementById("stat-readiness").textContent = statParts.join(" · ") || "unavailable in run";
+
+    const stMap = adj?.segment_copy_states || {};
+    const microStr = micro?.stretches || {};
+    const refCounts = ref?.by_status || ref?.counts || ref || {};
+    const singleCount = (cs.single || 0) + (cs.single_copy || 0);
+    document.querySelector("#kv-phasing tbody").innerHTML = kvRows([
+      ["Copy status (s / p / a)", M.copy_status_counts ? `${fmt(singleCount)} / ${fmt(cs.phased || 0)} / ${fmt(cs.ambiguous || 0)}` : "unknown"],
+      ["Chromosome-local copy slots", slots ? fmt(slots.n_slots) : "unknown"],
+      ["Micro-inversions (str / genes)", micro ? `${fmt(microStr.micro_inversion || 0)} / ${fmt(micro.genes?.micro_inversion || 0)}` : "unknown"],
+      ["Paralog shadow / transposed", micro ? `${fmt(microStr.paralog_shadow || 0)} / ${fmt(microStr.transposed_insertion || 0)}` : "unknown"],
+      ["Refined bounds (t / u / c)", ref ? `${fmt(refCounts.tightened || 0)} / ${fmt(refCounts.unchanged || 0)} / ${fmt(refCounts.conflict || 0)}` : "unknown"],
+      ["Hierarchical policy", hier ? esc(hier.policy || "–") : "unknown"]
+    ]);
+
+    const dualEndStatus = adj?.dual_end_status || "unknown";
+    const seqSt = adj?.sequence_evidence_input || "unknown";
+    const gapSt = adj?.assembly_gap_input || "unknown";
+    const adjConflicts = (adj?.adjacency_conflicts_count || 0) + (adj?.unoriented_conflicts_count || 0);
+    document.querySelector("#kv-adjacency tbody").innerHTML = kvRows([
+      ["Segments / adjacencies", adj ? `${fmt(adj.segments_count)} / ${fmt(adj.adjacencies_count)}` : "unknown"],
+      ["Adjacency / unoriented conflicts", adj ? statusSpan(`${fmt(adj.adjacency_conflicts_count || 0)} / ${fmt(adj.unoriented_conflicts_count || 0)}`, adjConflicts === 0 ? "ok" : "fail") : statusSpan("unknown", "unknown")],
+      ["Transitions (multi-lineage / dual-end)", adj ? `${fmt(adj.transitions_count)} (${fmt(adj.multi_lineage_transitions)} / ${fmt(adj.dual_end_structural_prefilter_transitions)})` : "unknown"],
+      ["Segment copy states (s / p / u)", adj ? `${fmt(stMap.single || 0)} / ${fmt(stMap.phased || 0)} / ${fmt(stMap.unknown || 0)}` : "unknown"],
+      ["Dual-end status", statusSpan(dualEndStatus, dualEndStatus === "evaluated" ? "ok" : "unknown")],
+      ["Sequence evidence / assembly gaps", `${statusSpan(seqSt, seqSt === "provided" ? "ok" : "unknown")} / ${statusSpan(gapSt, gapSt === "provided" ? "ok" : "unknown")}`]
+    ]);
+
+    const hierBody = document.querySelector("#hier-table tbody");
+    const nodes = hier?.nodes || [];
+    if (!nodes.length) {
+      hierBody.innerHTML = `<tr><td class="empty-cell" colspan="8">No hierarchical blocks in this run.</td></tr>`;
+    } else {
+      hierBody.innerHTML = nodes.map(n =>
+        `<tr><td class="mono">${esc(n.node_id)}</td>` +
+        `<td>${n.is_root ? "root" : "internal"}</td>` +
+        `<td class="num">${fmt((n.leaves || []).length)}</td>` +
+        `<td class="num">${fmt(n.atom_instances)}</td>` +
+        `<td class="num">${fmt(n.hierarchical_instances)}</td>` +
+        `<td class="num">${fmt(n.closed_boundaries)} / ${fmt(n.atom_boundaries)} <span class="muted">${pct(n.boundary_closure_fraction)}</span></td>` +
+        `<td class="num">${n.median_blocks_per_chromosome_before} → ${n.median_blocks_per_chromosome_after}</td>` +
+        `<td class="num">${fmt(n.max_blocks_per_chromosome_before)} → ${fmt(n.max_blocks_per_chromosome_after)}</td></tr>`
+      ).join("");
+    }
+
+    const slotBody = document.querySelector("#slots-table tbody");
+    const gp = slots?.by_genome_parent || [];
+    if (!gp.length) {
+      slotBody.innerHTML = `<tr><td class="empty-cell" colspan="5">No copy slots in this run.</td></tr>`;
+    } else {
+      slotBody.innerHTML = gp.map(r =>
+        `<tr><td>${esc(shortGenome(r.genome))}</td>` +
+        `<td>${r.parent_genome === "unknown" ? `<span class="st st-unknown">unknown (cis only)</span>` : esc(shortGenome(r.parent_genome))}</td>` +
+        `<td class="num">${fmt(r.slots)}</td>` +
+        `<td class="num">${fmt(r.instances)}</td>` +
+        `<td class="num">${fmt(r.chromosomes)}</td></tr>`
+      ).join("");
+    }
+  }
+
+  function renderRounds() {
+    const tbody = document.querySelector("#round-table tbody");
+    const rounds = M.rounds_audit || [];
+    if (!rounds.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="5">No rounds recorded.</td></tr>`;
+      return;
+    }
+    tbody.innerHTML = rounds.map(round => {
+      const demoted = Object.entries(round.demoted || {})
+        .map(([r, n]) => `${esc(r)}: ${fmt(n)}`).join(", ");
+      return `<tr><td class="num">${round.round}</td><td class="mono">${esc(round.step)}</td>` +
+        `<td class="num">${fmt(round.cut_pairs)}</td><td class="num">${fmt(round.runs)}</td>` +
+        `<td class="mono">${demoted || "–"}</td></tr>`;
+    }).join("");
+  }
+
+  function renderLoci() {
+    const tbody = document.querySelector("#locus-table tbody");
+    const loci = M.loci || [];
+    document.getElementById("stat-loci").textContent = `${fmt(loci.length)} loci with blocks`;
+    if (!loci.length) {
+      tbody.innerHTML = `<tr><td class="empty-cell" colspan="9">No loci with blocks.</td></tr>`;
+    } else {
+      tbody.innerHTML = loci.map(l => {
+        const cover = l.genes ? l.atom_span_genes / l.genes : 0;
+        return `<tr><td>${esc(shortGenome(l.genome))}</td>` +
+          `<td class="mono" title="${esc(l.chromosome)}">${esc(shortChr(l.chromosome))}</td>` +
+          `<td class="num">${fmt(l.genes)}</td><td class="num">${fmt(l.atoms)}</td>` +
+          `<td class="num">${fmt(l.atom_columns)}</td><td class="num">${fmt(l.atom_span_genes)}</td>` +
+          `<td class="num">${pct(cover)}</td><td class="num">${fmt(l.overlay_stretches)}</td>` +
+          `<td class="num">${fmt(l.overlay_columns)}</td></tr>`;
+      }).join("");
+    }
+    const hidParts = Object.entries(A.hidden_loci || {}).map(([g, n]) => `${shortGenome(g)} ${fmt(n)}`);
+    document.getElementById("hidden-loci").textContent =
+      hidParts.length ? `Loci without blocks (hidden): ${hidParts.join(" · ")}` : "";
+  }
+
+  function renderRunParams() {
+    const params = M.parameters || {};
+    const formatVal = v => {
+      if (v === null || v === undefined || v === "") return "–";
+      if (Array.isArray(v)) return v.length ? v.map(shortGenome).join(", ") : "[]";
+      if (typeof v === "object") {
+        const entries = Object.entries(v);
+        return entries.length ? entries.map(([k, val]) => `${k}=${val}`).join(", ") : "{}";
+      }
+      return String(v);
+    };
+    const topKeys = new Set(["run_id", "generated", "cds_status", "ks_status", "tree_status", "ploidy_status"]);
+    const entries = [
+      ["run_id", M.run_id || "–"],
+      ["generated", M.generated || "–"],
+      ["scale (K)", M.scale ?? "–"],
+      ["cds_status", M.cds_status || "unknown"],
+      ["ks_status", M.ks_status || "unknown"],
+      ["tree_status", M.tree_status || "unknown"],
+      ["ploidy_status", M.ploidy_status || "unknown"],
+      ...Object.keys(params).filter(k => !topKeys.has(k)).sort().map(k => [k, formatVal(params[k])])
+    ];
+    const mid = Math.ceil(entries.length / 2);
+    document.querySelector("#kv-params-left tbody").innerHTML = kvRows(entries.slice(0, mid).map(([k, v]) => [k, esc(v)]));
+    document.querySelector("#kv-params-right tbody").innerHTML = kvRows(entries.slice(mid).map(([k, v]) => [k, esc(v)]));
+    document.getElementById("stat-run").textContent = M.run_id || "";
+  }
+
+  // ---------- boot ----------
+  document.getElementById("stat-diag").textContent = `${M.rounds ?? 0} rounds · ${M.converged ? "converged" : "round_limit"}`;
+  document.getElementById("meta-width").textContent = `med ${fmt(M.median_columns)} · N50 ${fmt(M.span_n50_genes)} g`;
+  document.getElementById("meta-support").textContent = `${fmt(M.families)} families`;
+  document.getElementById("meta-reasons").textContent = `${fmt(M.demoted_genes)} genes`;
+  document.getElementById("meta-rounds").textContent = `${M.rounds ?? 0} rounds`;
+  document.getElementById("meta-cuts").textContent = M.converged ? "converged" : "round_limit";
+  document.getElementById("meta-boundaries").textContent = `${fmt(boundariesTotal)} total · ${pct(projectedFrac)} projected`;
+
+  barChart(document.getElementById("chart-width"), M.width_hist || []);
+  barChart(document.getElementById("chart-support"), (M.support_bars || []).map(d => ({
+    ...d,
+    label: String(d.label).replace(/^1 genomes$/, "1 genome")
+  })));
+  hBarChart(document.getElementById("chart-reasons"),
+    Object.entries(M.overlay_genes_by_reason || {})
+      .sort((a, b) => b[1] - a[1])
+      .map(([reason, genes]) => ({
+        label: reason,
+        value: genes,
+        note: fmt(M.overlay_reasons?.[reason] || 0) + " str",
+        fill: reasonColor(reason)
+      })));
+  stackedRounds(document.getElementById("chart-rounds"));
+  lineChart(document.getElementById("chart-cuts"), M.rounds_audit || []);
+  boundaryChart(document.getElementById("chart-boundaries"));
+  renderRounds();
+
+  coverageChart(document.getElementById("chart-coverage"));
+  renderGenomeTable();
+  renderAnchorSupport();
+  renderGaps();
+  renderEmptySpans();
+  renderReadiness();
+  renderLoci();
+  renderRunParams();
+  renderGenomeToggles();
+  renderTracks();
+  renderMatrix();
+  renderDetail();
+
+  document.getElementById("toggle-overlays").addEventListener("change", event => {
+    state.overlays = event.target.checked;
+    renderTracks();
+  });
+  document.getElementById("toggle-labels").addEventListener("change", event => {
+    state.labels = event.target.checked;
+    renderTracks();
+  });
+  document.getElementById("family-search").addEventListener("input", event => {
+    state.search = event.target.value;
+    renderMatrix();
+    renderDetail();
+  });
+  document.getElementById("family-sort").addEventListener("change", event => {
+    state.sort = event.target.value;
+    renderMatrix();
+    renderDetail();
+  });
+  document.getElementById("gap-filter").addEventListener("change", event => {
+    state.gapFilter = event.target.value;
+    renderGaps();
+  });
+})();
+</script>
+</body>
+</html>

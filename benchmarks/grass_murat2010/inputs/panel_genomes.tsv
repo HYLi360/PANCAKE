@@ -1,0 +1,6 @@
+label	short	role	subfamily	source	version	n_chr	n_genes	n_cds	bed	protein	cds
+Ananas_comosus	Ac	outgroup_poales	Bromeliaceae	EnsemblPlants-r60	F153	25	23154	23154	grass_murat2010/beds/Ananas_comosus.bed	grass_murat2010/proteins/Ananas_comosus.faa	grass_murat2010/cds/Ananas_comosus.cds.fa
+Brachypodium_distachyon	Bd	core_grass	Pooideae	EnsemblPlants-r60	Brachypodium_distachyon_v3.0	5	33736	33736	grass_murat2010/beds/Brachypodium_distachyon.bed	grass_murat2010/proteins/Brachypodium_distachyon.faa	grass_murat2010/cds/Brachypodium_distachyon.cds.fa
+Oryza_sativa	Os	core_grass	Ehrhartoideae	EnsemblPlants-r60	IRGSP-1.0	12	35540	35540	grass_murat2010/beds/Oryza_sativa.bed	grass_murat2010/proteins/Oryza_sativa.faa	grass_murat2010/cds/Oryza_sativa.cds.fa
+Sorghum_bicolor	Sb	core_grass	Panicoideae	EnsemblPlants-r60	Sorghum_bicolor_NCBIv3	10	33522	33522	grass_murat2010/beds/Sorghum_bicolor.bed	grass_murat2010/proteins/Sorghum_bicolor.faa	grass_murat2010/cds/Sorghum_bicolor.cds.fa
+Zea_mays	Zm	core_grass	Panicoideae	EnsemblPlants-r60	Zm-B73-REFERENCE-NAM-5.0	10	38898	38898	grass_murat2010/beds/Zea_mays.bed	grass_murat2010/proteins/Zea_mays.faa	grass_murat2010/cds/Zea_mays.cds.fa

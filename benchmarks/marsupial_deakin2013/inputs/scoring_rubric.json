@@ -1,0 +1,223 @@
+{
+  "rubric_version": "marsupial_deakin2013_v1.0",
+  "benchmark": "marsupial_deakin2013",
+  "scope": "Pipeline-agnostic five-dimension scoring rubric for ancestral marsupial karyotype reconstruction (2n=14, M1-M6 + MX, C1-C19) on the 10-genome vertebrate panel (7 chromosome-level marsupials + Homo_sapiens, Ornithorhynchus_anatinus, Gallus_gallus).",
+  "provenance": {
+    "primary_paper": {
+      "citation": "Deakin JE, Delbridge ML, Koina E, Harley N, Alsop AE, Wang C, Patel VS, Graves JAM (2013). Reconstruction of the ancestral marsupial karyotype from comparative gene maps. BMC Evolutionary Biology 13:258.",
+      "doi": "10.1186/1471-2148-13-258",
+      "pmcid": "PMC4222502"
+    },
+    "revisions_and_refutations": [
+      {
+        "item": "5 wet-lab BAC-FISH vs VGP Notamacropus_eugenii discrepancies (ANXA11, DMRT1, GAS2, HNRNPM, SYAP1) and 4 Monodelphis_domestica discrepancies",
+        "action": "curated_exclusion_in_fish_scoring",
+        "reason": "Cross-checking all 407 unique Additional file 1 FISH symbols against chromosome-level VGP mMacEug1.pri_v2 (344/349 = 98.57% concordant) and mMonDom1.pri (329/333 = 98.80% concordant) confirmed 5 wallaby BAC-FISH/table errors (cross-hybridization, C2/C3 boundary ambiguity, XAR alias LMO6/SYAP1, table transposition). Curated FISH evaluation excludes these documented discordant probes while logging them transparently.",
+        "references": [
+          "Deakin JE, O'Neill RJ (2020). Evolution of Marsupial Genomes. Annual Review of Animal Biosciences 8:25-45. doi:10.1146/annurev-animal-021419-083651"
+        ]
+      },
+      {
+        "item": "Notamacropus_eugenii Chr 2p (Meu2p, 344 genes homologous to Mdo5/Sha6/Dgl6/Tvu6/Hsa11 -> M6/C17)",
+        "action": "adopted_and_revised",
+        "reason": "Deakin 2013 Fig. 2 & Additional file 1 mapped 9 FISH genes to Meu2p, but the simplified chromosome summary omitted Meu2p from wallaby Chr 2. Zero-leakage RBH synteny on mMacEug1.pri_v2 recovers 6 collinear markers (344 genes) at (Mdo5, Meu2) = C17_Meu2p (M6), now included explicitly.",
+        "references": [
+          "Deakin JE, et al. (2013). BMC Evolutionary Biology 13:258 (PMC4222502)"
+        ]
+      },
+      {
+        "item": "Trichosurus_vulpecula Additional file 2 label typo '2n=18'",
+        "action": "corrected_to_2n_20",
+        "reason": "Additional file 2 actually draws 9 autosomes + X (2n=20) matching VGP mTriVul1.pri (Chr 1-9 + X).",
+        "references": [
+          "Deakin JE, et al. (2013). BMC Evolutionary Biology 13:258, Additional file 2"
+        ]
+      },
+      {
+        "item": "Theria ancestral karyotype (Deakin 2013 Fig. 9B putative 2n=38 / 19 haploid vs Damas 2022 19 autosomes + X = 20 haploid)",
+        "action": "demoted_to_diagnostic_zero_weight",
+        "reason": "Modern chromosome-level mammalian reconstruction (Damas et al. 2022) supports 19 ancestral therian autosomes + X, and this marsupial-focused 10-genome panel includes only a single eutherian (Homo_sapiens), which cannot polarize eutherian-specific rearrangements from therian ancestral states. Theria/Mammalia/Amniota CAR counts are therefore reported as 0-weight diagnostics.",
+        "references": [
+          "Damas J, Corbo M, Kim J, et al. (2022). Evolution of the ancestral mammalian karyotype and syntenic regions. PNAS 119(40):e2209139119. doi:10.1073/pnas.2209139119",
+          "Feng S, Bai M, Rivas-Gonzalez I, et al. (2022). Incomplete lineage sorting and phenotypic evolution in marsupials. Cell 185(10):1646-1660. doi:10.1016/j.cell.2022.03.034"
+        ]
+      },
+      {
+        "item": "Zero-leakage 316-marker marsupial RBH reference (replacing pipeline-dependent macroblock adjacencies)",
+        "action": "replaced_with_independent_rbh",
+        "reason": "Previous evaluation derived certified adjacencies from PANCAKE's own macroblocks, preventing resolution-independent cross-tool scoring. Independent 3-way RBH collinear chaining across Mdo x Sha x Meu yields 316 markers (15,871 genes; 100% mapped to M1-M6+MX; 98.4% mapped to canonical C1-C19 incl. C11/C12 and Meu2p) with 1:1 ortholog slots across all 10 vertebrate genomes.",
+        "references": [
+          "Deakin JE, O'Neill RJ (2020). Annual Review of Animal Biosciences 8:25-45.",
+          "PANCAKE AGENTS.md Hard Rule #4"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "description": "Hard validity gates. Failing any gate marks status='INVALID' and disqualifies the run from ranked ordering.",
+    "checks": {
+      "G1_graph_invariants": {
+        "require_no_duplicates": true,
+        "require_zero_state_view_mismatch": true,
+        "require_directed_valid_when_directed": true,
+        "nodes": ["Marsupialia", "Australidelphia", "Ameridelphia", "Eometatheria", "Dasyuridae", "Diprotodontia"]
+      },
+      "G2_extant_chromosome_completeness": {
+        "expected_min_marsupial_chromosomes_autosomes_plus_X": {
+          "Monodelphis_domestica": 9,
+          "Gracilinanus_agilis": 7,
+          "Dromiciops_gliroides": 7,
+          "Sarcophilus_harrisii": 7,
+          "Sminthopsis_crassicaudata": 7,
+          "Notamacropus_eugenii": 8,
+          "Trichosurus_vulpecula": 10
+        }
+      },
+      "G3_min_anchor_coverage": {
+        "min_three_core_marker_coverage": 0.50,
+        "description": "At least 50% of independent 3-core-marsupial (Mdo, Sha, Meu) RBH markers must be placed in Marsupialia via explicit atoms.tsv membership (no gapped span interpolation)."
+      }
+    }
+  },
+  "coverage_coupling": {
+    "formula": "g(C, C_ref) = min(1.0, C / C_ref)",
+    "default_c_ref": 0.80
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "weight": 20.0,
+      "items": {
+        "D1_1_ingroup_block_purity": {
+          "weight": 12.0,
+          "species": [
+            "Monodelphis_domestica",
+            "Gracilinanus_agilis",
+            "Dromiciops_gliroides",
+            "Sarcophilus_harrisii",
+            "Sminthopsis_crassicaudata",
+            "Notamacropus_eugenii",
+            "Trichosurus_vulpecula"
+          ],
+          "c_ref": 0.80,
+          "formula": "12 * g(C_marker, 0.80) * (0.7 * weighted_block_purity_7mars + 0.3 * clean_block_rate_ge80); distant outgroups (Hsa, Oan, Gga) excluded."
+        },
+        "D1_2_four_clade_ortholog_coassignment": {
+          "weight": 8.0,
+          "c_ref": 0.80,
+          "formula": "8 * g(C_4clade_marker, 0.80) * same_car_rate_across_Ameridelphia_Microbiotheria_Dasyuridae_Diprotodontia_at_Marsupialia"
+        }
+      }
+    },
+    "D2_ancestral_partition": {
+      "weight": 25.0,
+      "items": {
+        "D2_1_marsupialia_partition": {
+          "weight": 11.0,
+          "c_ref": 0.80,
+          "formula": "11 * g(C_Mars, 0.80) * (0.50 * max(0, ARI_Mars) + 0.25 * hom_Mars + 0.25 * comp_Mars)"
+        },
+        "D2_2_australidelphia_partition": {
+          "weight": 7.0,
+          "c_ref": 0.80,
+          "formula": "7 * g(C_Aust, 0.80) * (0.50 * max(0, ARI_Aust) + 0.25 * hom_Aust + 0.25 * comp_Aust)"
+        },
+        "D2_3_false_fusion_safety": {
+          "weight": 4.0,
+          "formula": "4 * cov_gate * (0.5 * exp(-0.75 * n_ff_Mars) + 0.5 * exp(-0.75 * n_ff_Aust))"
+        },
+        "D2_4_certified_segment_cohesion": {
+          "weight": 3.0,
+          "c_ref": 0.75,
+          "formula": "3 * 0.5 * (g(C_cert_Mars, 0.75) * (0.6 * v_Mars + 0.4 * coh_Mars) + g(C_cert_Aust, 0.75) * (0.6 * v_Aust + 0.4 * coh_Aust))"
+        }
+      }
+    },
+    "D3_adjacency_and_orientation": {
+      "weight": 25.0,
+      "undirected_f1_cap": 0.60,
+      "nodes": ["Marsupialia", "Australidelphia", "Dasyuridae"],
+      "items": {
+        "D3_1_certified_adjacency_f1": {
+          "weight": 12.0,
+          "c_ref": 0.75,
+          "formula": "Mean over Marsupialia and Australidelphia of 12 * g(C_cert, 0.75) * (0.6 * signed_f1 + 0.4 * end_to_end_signed_recall), capped at 0.60 * unsigned when undirected."
+        },
+        "D3_2_orientation_fidelity": {
+          "weight": 5.0,
+          "c_ref": 0.75,
+          "formula": "Mean over Marsupialia, Australidelphia, and Dasyuridae (or Marsupialia+Australidelphia on paper3) of 5 * g(C_ori, 0.75) * rel_ori_fidelity (0 if undirected)."
+        },
+        "D3_3_edge_safety": {
+          "weight": 8.0,
+          "formula": "Mean over Marsupialia and Australidelphia of 8 * safety_cov * (1 - n_chimeric_cross_M / max(1, n_safety_evaluable))."
+        }
+      }
+    },
+    "D4_fish_and_landmarks": {
+      "weight": 20.0,
+      "items": {
+        "D4_1_zero_wgd_specificity": {
+          "weight": 4.0,
+          "formula": "4.0 * max(0.0, 1.0 - 0.5 * n_false_positive_wgd_in_marsupials)"
+        },
+        "D4_2_curated_wetlab_fish_concordance": {
+          "weight": 8.0,
+          "c_ref": 0.70,
+          "formula": "4.0 * g(C_fish, 0.70) * fish_segment_cohesion_in_Marsupialia + 4.0 * g(C_fish, 0.70) * (0.5 * max(0, fish_M_ari) + 0.5 * fish_M_purity)"
+        },
+        "D4_3_diagnostic_joins_and_polarity": {
+          "weight": 8.0,
+          "formula": "5.0 * mean_same_car_rate_of_9_diagnostic_ancestral_joins(Marsupialia, Australidelphia) + 3.0 * derived_fusion_exclusion_and_MX_purity_at_Marsupialia"
+        }
+      }
+    },
+    "D5_cohesion_and_robustness": {
+      "weight": 10.0,
+      "items": {
+        "D5_1_cohesion_and_car_band": {
+          "weight": 4.0,
+          "major_car_min_share": 0.02,
+          "ideal_car_band": [6, 10],
+          "formula": "2.5 * mean_major_anchor_share(Mars, Aust) + 1.5 * mean_car_band_score(Mars, Aust)"
+        },
+        "D5_2_taxon_sampling_stability": {
+          "weight": 4.0,
+          "formula": "4.0 * max(0, ARI(Marsupialia_10g, Marsupialia_paper3)) on shared independent markers (unknown if no paired paper3 run)"
+        },
+        "D5_3_determinism": {
+          "weight": 2.0,
+          "formula": "2.0 if independent repeat matches canonical Marsupialia+Australidelphia digest else 0.0 (unknown if not checked)"
+        }
+      }
+    }
+  },
+  "common_comparison_v1": {
+    "primary_score": "RI_100",
+    "bundle_contract": {
+      "files": [
+        "leaf_blocks.tsv",
+        "ancestral_karyotype.json",
+        "branch_wgd.tsv",
+        "atoms.tsv"
+      ],
+      "gene_membership": "atoms.tsv explicitly maps atom_id -> block_id -> literal (genome, gene_id) rows; repeated atom_id rows are preserved; no gapped-span interpolation.",
+      "coordinates": "1-based gene_order inclusive intervals; ancestral JSON declares coordinate_system, gene_order_base, and interval_convention."
+    },
+    "D1_native_block_purity": {
+      "action": "exclude_D1_1_from_primary_score_keep_as_diagnostic",
+      "reason": "Singleton ancestral genes have trivially perfect within-block chromosome purity, so native block purity is resolution-dependent.",
+      "formula": "RI_100 = 100 * (total_raw - D1_1) / (max_evaluable - 12)"
+    },
+    "D3_marker_order": {
+      "action": "replace_native_block_D3_for_all_common_runs",
+      "formula": "Locate independent markers by (atom_rank, canonical_column_rank), applying atom local orientation and containing block/CAR orientation; derive marker orientation from present diploid marsupial gene ranks (Mdo -> Sha -> Meu -> Dgl); exact-position ties form ambiguous groups and never generate marker_id-ordered edges.",
+      "undirected_cap": 0.60
+    }
+  },
+  "diagnostics_zero_weight": [
+    "theria_mammalia_amniota_n_car",
+    "bare_marsupialia_australidelphia_dasyuridae_n_car",
+    "excluded_5_wallaby_and_4_opossum_discordant_fish_probes",
+    "trichosurus_vulpecula_s2_2n18_typo"
+  ]
+}

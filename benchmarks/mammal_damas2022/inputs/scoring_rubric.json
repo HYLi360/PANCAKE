@@ -1,0 +1,139 @@
+{
+  "rubric_version": "mammal_damas2022_v1.0",
+  "benchmark": "mammal_damas2022",
+  "primary_reference": {
+    "citation": "Damas J, Corbo M, Kim J, Turner-Maier J, Farre M, Larkin DM, Ryder OA, Steiner C, Houck ML, Hall S, Shiue L, Thomas S, Swale T, Daly M, Korlach J, Uliano-Silva M, Mazzoni CJ, Birren BW, Genereux DP, Johnson J, Lindblad-Toh K, Karlsson EK, Nweeia MT, Johnson RN, Lewin HA (2022). Evolution of the ancestral mammalian karyotype and syntenic regions. PNAS 119(40):e2209139119.",
+    "doi": "10.1073/pnas.2209139119",
+    "pmcid": "PMC9550189",
+    "revisions_with_citations": [
+      {
+        "claim": "Table S1 automated DESCHRAMBLER RACFs (74 at aMAM, 63 at aTHE) vs manually curated complete chromosomes (20 at aMAM, 18 at aTHE)",
+        "decision": "dual_lens_with_no_forced_closure",
+        "rationale": "Damas et al. (2022) Table S1 explicitly reports that automated 300-Kbp DESCHRAMBLER reconstruction yields 74 RACFs at aMAM (177 Mya) and 63 RACFs at aTHE (159 Mya) before manual cytogenetic/Zoo-FISH curation merges them into 19+X and 17+X chromosomes, while crown nodes aEUT-aEUC converge closely (26-35 RACFs vs 20-24 curated chromosomes). Per Hard Rule #7 (never force closure), D2.1 evaluates deep aMAM/aTHE via a dual lens (60% raw RACF + 40% curated chromosome) and D5.1 awards full CAR-count credit across [18, 80] at aMAM and [18, 45] at aEUT.",
+        "citations": [
+          "Damas et al. (2022) PNAS 119(40):e2209139119 Table S1 & Dataset S3"
+        ]
+      },
+      {
+        "claim": "Table S7 ancestral syntenies are stage-specific: HSA 1-6, 5-18, and 7-17 are Mammalia/Theria associations that fissioned before aEUT",
+        "decision": "stage_specific_association_and_fission_scoring",
+        "rationale": "Direct audit of Damas et al. (2022) Dataset S12 + S3 (paper_human_to_ancestors.tsv) confirms that HSA 1-6, 5-18, and 7-17 are present at aMAM (all 10 Table S7 pairs) and fissioned along aTHE->aEUT so that only 7 pairs (3-21, 4-8, 12-22, 14-15, 16-19, 7-16, 10-12) remain at aEUT and aBOR. Testing 1-6 and 5-18 as required associations at aEUT/aBOR (as in the legacy diagnostic) was erroneous; D4.1 evaluates the 10 aMAM associations, the 7 retained aEUT/aBOR associations, and verifies separation of 1-6, 5-18, and 7-17 at aEUT/aBOR.",
+        "citations": [
+          "Damas et al. (2022) PNAS 119(40):e2209139119 Table S7, Dataset S3 & Dataset S12"
+        ]
+      },
+      {
+        "claim": "Table 1 single-GGA conserved chromosome MAM19 = GGA32 has only 10 annotated genes in GRCg7b (dot microchromosome) but 398 GRCh38 genes in aMAM",
+        "decision": "evaluate_all_11_single_gga_chromosomes_via_aMAM_human_genes",
+        "rationale": "In GRCg7b (Gallus_gallus.bed), avian dot microchromosome GGA32 carries only 10 annotated protein-coding genes, and outgroup-excluded ancestral gene lists (e.g., AGORA aMAM HOGs) do not embed outgroup Gallus genes inside aMAM blocks. Evaluating all 11 Table 1 single-GGA 320-Mya conserved chromosomes (MAM 7, 8, 9, 11, 12, 14, 15, 16, 17, 19, X) via their 290-709 GRCh38 genes mapped in Damas 2022 Dataset S12 is both pipeline-agnostic and free of GRCg7b microchromosome annotation dropout.",
+        "citations": [
+          "Damas et al. (2022) PNAS 119(40):e2209139119 Table 1 & Dataset S12",
+          "Huang et al. (2023) PNAS 120:e2216641120 (avian dot microchromosomes)"
+        ]
+      },
+      {
+        "claim": "GRCh38 HSA 2A/2B ancestral separation breakpoint at 2q13 (~113.40-113.62 Mb GRCh38)",
+        "decision": "exact_grch38_2q13_breakpoint",
+        "rationale": "Damas et al. (2022) Dataset S12 places aPRT chromosome 13 (HSA 2A) at GRCh38 chr2:10,845-113,404,812 and aPRT chromosome 11 (HSA 2B) at chr2:113,624,423-242,105,657, matching the 2q13 telomeric fusion site (IJdo et al. 1991). D4.4 verifies HSA 2A (<113.40 Mb) vs 2B (>113.62 Mb) separation across all present human-lineage ancestors aMAM..aPRT.",
+        "citations": [
+          "IJdo et al. (1991) PNAS 88:9051-9055",
+          "Damas et al. (2022) PNAS 119(40):e2209139119 Dataset S12"
+        ]
+      }
+    ]
+  },
+  "gate0": {
+    "G1_graph_invariants": {
+      "required_core_nodes": ["aMAM", "aTHE", "aEUT", "aBOR", "aEUA", "aEUC", "aPRT"],
+      "optional_full_nodes": ["aPMT"],
+      "require_directed": true,
+      "max_car_block_duplicates": 0,
+      "max_state_view_block_mismatch": 0
+    },
+    "G2_extant_chromosomes": {
+      "expected_min_chrom_genomes": {
+        "Homo_sapiens": 21,
+        "Pan_troglodytes": 22,
+        "Tupaia_tana": 25,
+        "Oryctolagus_cuniculus": 20,
+        "Mus_musculus": 18,
+        "Rattus_norvegicus": 19,
+        "Bos_taurus": 28,
+        "Capra_hircus": 26,
+        "Monodon_monoceros": 20,
+        "Sus_scrofa": 18,
+        "Canis_lupus_familiaris": 34,
+        "Felis_catus": 17,
+        "Manis_pentadactyla": 18,
+        "Equus_caballus": 28,
+        "Ceratotherium_simum": 36,
+        "Rhinolophus_ferrumequinum": 24,
+        "Sorex_araneus": 10,
+        "Choloepus_didactylus": 25,
+        "Dasypus_novemcinctus": 28,
+        "Loxodonta_africana": 25,
+        "Heterohyrax_brucei": 24,
+        "Monodelphis_domestica": 8,
+        "Sarcophilus_harrisii": 7,
+        "Ornithorhynchus_anatinus": 25,
+        "Gallus_gallus": 26
+      }
+    },
+    "G3_min_anchor_coverage": {
+      "min_aeut_human_gene_coverage": 0.50,
+      "min_amam_human_gene_coverage": 0.45
+    }
+  },
+  "dimensions": {
+    "D1_block_purity": {
+      "max_points": 20.0,
+      "D1_1_chrom25_extant_block_purity": {
+        "points": 12.0,
+        "excluded_in_RI_100": true,
+        "scale_range": [0.85, 0.99]
+      },
+      "D1_2_four_clade_coassignment": {
+        "points": 8.0,
+        "clades": ["Monotremata", "Metatheria", "Atlantogenata", "Boreoeutheria"]
+      }
+    },
+    "D2_ancestral_partition": {
+      "max_points": 25.0,
+      "D2_1_deep_mammalian_aMAM_aTHE_dual_lens": 7.0,
+      "D2_2_eutherian_core_aEUT_aBOR": 8.0,
+      "D2_3_crown_euarchontoglires_primate_aEUA_to_aPRT": 6.0,
+      "D2_4_inter_chromosome_false_merge_safety": 4.0
+    },
+    "D3_adjacency_and_orientation": {
+      "max_points": 25.0,
+      "resolution_independent_mshsb_order": true,
+      "D3_1_certified_mshsb_adjacency_f1": 12.0,
+      "D3_2_orientation_fidelity": 5.0,
+      "D3_3_edge_safety": 8.0
+    },
+    "D4_evolutionary_landmarks_and_conservation": {
+      "max_points": 20.0,
+      "D4_1_stage_specific_table_s7_syntenies": 6.0,
+      "D4_2_amniote_320mya_table1_single_gga": 5.0,
+      "D4_3_mshsb_1215_car_integrity": 5.0,
+      "D4_4_hsa2_2A_2B_ancestral_separation": 4.0
+    },
+    "D5_cohesion_and_robustness": {
+      "max_points": 10.0,
+      "D5_1_substantial_car_cohesion_and_band": {
+        "points": 4.0,
+        "aeut_car_band_full_credit": [18, 45],
+        "abor_car_band_full_credit": [20, 48],
+        "amam_car_band_full_credit": [18, 80]
+      },
+      "D5_2_scaffold_drop_stability_n24_chr": 4.0,
+      "D5_3_determinism": 2.0
+    }
+  },
+  "common_comparison_v1": {
+    "metric": "RI_100",
+    "excluded_submetrics": ["D1_1_chrom25_extant_block_purity"],
+    "max_evaluable_full": 88.0,
+    "max_evaluable_n24_chr": 84.0
+  }
+}
